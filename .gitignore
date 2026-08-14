@@ -1,0 +1,26 @@
+# Python / test debris
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp_*/
+.pytest_tmp_*/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Secrets / env
+.env
+.env.*
+*.pem
+*.key
+
+# Local scratch
+_tmp_*/
+/.tmp/
+/tmp/

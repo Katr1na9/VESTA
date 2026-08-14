@@ -1,0 +1,1 @@
+{"environment_wrapper_classification_for_these_changes":"INSUFFICIENT","implemented_changes":[],"required_future_entries":["replacement for pre-reconstruction evaluator dependency","replacement for node_evaluation GT dependency","replacement for depimpact in-reconstruction GT dependency"],"status":"REQUIRED_FOR_FUTURE_IMPLEMENTATION"}

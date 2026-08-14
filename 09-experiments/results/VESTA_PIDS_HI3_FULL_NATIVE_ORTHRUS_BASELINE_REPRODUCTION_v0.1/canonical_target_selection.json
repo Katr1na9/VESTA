@@ -1,0 +1,31 @@
+{
+  "schema_version": "vesta.pids.hi3.canonical-target-selection.v0.1",
+  "target_id": "CADETS_E3",
+  "selection_rule_applied": "HI1 contained no explicit canonical full-path target; pinned ORTHRUS README documented multiple pretrained full-path experiments; choose lexicographically first stable target identifier",
+  "selection_evidence_paths": [
+    "https://api.github.com/repos/ubc-provenance/orthrus/contents/README.md?ref=e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+    "09-experiments/results/VESTA_PIDS_HI1_SHARED_RECONSTRUCTION_INTERFACE_ORTHRUS_BASELINE_CHARTER_v0.1/orthrus_version_pin.json",
+    "09-experiments/results/VESTA_PIDS_HI1_SHARED_RECONSTRUCTION_INTERFACE_ORTHRUS_BASELINE_CHARTER_v0.1/baseline_reproduction_report.json"
+  ],
+  "selection_evidence_readme_sha256": "513ad70beed467ffd4a5519bde626f2242be25aebd6c25c03f34d7766db3de37",
+  "qualifying_official_targets_sorted": [
+    "CADETS_E3",
+    "CADETS_E5",
+    "CLEARSCOPE_E3",
+    "CLEARSCOPE_E5",
+    "THEIA_E3",
+    "THEIA_E5"
+  ],
+  "dataset_id": "DARPA_TC_CADETS_E3",
+  "dataset_partition": "OFFICIAL_ORTHRUS_CADETS_E3_FULL_PATH",
+  "attack_case_or_scenario": "CADETS_E3",
+  "native_entry_command_source": "pinned ORTHRUS README.md / Experiments / CADETS_E3",
+  "native_reconstruction_command_source": "src/orthrus.py default task chain including attack_reconstruction, configured by config/orthrus.yml",
+  "detector_mode": "OFFICIAL_PRETRAINED",
+  "frozen_command": "PYTHONHASHSEED=0 python src/orthrus.py CADETS_E3 --from_weights --detection.gnn_training.encoder.graph_attention.dropout=0.25 --detection.gnn_training.node_hid_dim=256 --detection.gnn_training.node_out_dim=256 --detection.gnn_training.lr=0.001 --detection.gnn_training.num_epochs=20 --seed=4",
+  "selection_timestamp": "2026-08-05T23:26:36.2412459+08:00",
+  "metrics_observed_before_selection": false,
+  "reconstruction_output_observed_before_selection": false,
+  "target_selected_outcome_blind": true,
+  "target_switching_after_selection": "FORBIDDEN"
+}

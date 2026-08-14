@@ -1,0 +1,1 @@
+{"ac_hibernate_disabled":true,"ac_standby_disabled":true,"gpu_cuda_compute_healthy":true,"hyperv_wsl_surface_healthy":true,"journal_persistence_applied":true,"platform_reaffirmed":true,"postgres_healthy_and_counts_unchanged":true,"scientific_surface_unchanged":true,"status":"PASS","work_order":"vesta-pids-ns2-wsl-platform-stabilization-branch-b-v0.1","wsl_restart_succeeded":true}

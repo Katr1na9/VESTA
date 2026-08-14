@@ -1,0 +1,1 @@
+{"protocol_version":"ht1.competition.v0.1","requirements":["same canonical slot","EXACTLY_ONE or AT_MOST_ONE","valid GT-independent authority","all COMPLETE","distinct answer signatures","all pairs COMPETING_EXCLUSIVE","deduplicated member count >=2","same visibility contract","no Track N private state"],"status":"FROZEN"}

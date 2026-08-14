@@ -1,0 +1,20 @@
+{
+  "all_registered_tables_nonempty": true,
+  "comparison_scores_harvested": false,
+  "database": "cadets_e3",
+  "database_bytes": 11558841691,
+  "ingest_command": "PYTHONHASHSEED=0 /opt/vesta-orthrus-py39/bin/python src/create_database.py CADETS_E3",
+  "ingest_completed_at": "2026-08-11T10:49:25+08:00",
+  "ingest_started_at": "2026-08-11T10:15:30+08:00",
+  "schema_compatibility_erratum": "crlf_execution_compatibility_erratum.json",
+  "schema_execution_transport": "CRLF normalized in execution stream only; source bytes unchanged",
+  "schema_source": "unmodified official settings/scripts/create_database.sh",
+  "schema_version": "vesta-pids-ne3-cadets-e3-population-report-v0.1",
+  "status": "PASS",
+  "table_counts": {
+    "event_table": 36484667,
+    "file_node_table": 316878,
+    "netflow_node_table": 2143601,
+    "subject_node_table": 224146
+  }
+}

@@ -1,0 +1,1 @@
+{"counts_toward_closed_scope_candidates":false,"disposition":"EXCLUDED_NOT_CONCLUSION_BEARING","finite_values":["AMBIGUOUS","EXACT_ONE_TO_ONE","ONE_TO_MANY","UNMAPPED"],"query_family":"PROCESS_ALIAS_MAPPING_CLASS","reason":"identity comparability is not an attack-trace sufficiency conclusion","rescues_b9":false,"source":"S5B10_ALIAS_REGISTRY"}

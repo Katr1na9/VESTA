@@ -1,0 +1,1 @@
+{"card_level_union_histogram_allowed_as_CONTROL_ONLY":true,"card_level_union_histogram_allowed_as_SOLE_OUTCOME_CELL":false,"primary_partition_requires_candidate_keyed_observation":true,"results_observed_before_freeze":false,"schema_version":"vesta.r2a1.union-histogram-control-policy.v0.1","using_control_as_primary_partition":"PROTOCOL_FAIL"}

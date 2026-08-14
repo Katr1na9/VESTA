@@ -1,0 +1,17 @@
+{
+  "schema_version": "vesta.m0.paper-patent-disposition.v0.1",
+  "paper_outlets": [
+    "TECHNICAL_REPORT",
+    "WORKSHOP",
+    "METHODOLOGY_AND_NEGATIVE_RESULT",
+    "SHORT_JOURNAL"
+  ],
+  "patent": {
+    "narrow_mechanism_claims": "MAY_REMAIN",
+    "effect_advantage_independent_claims": "DELETE",
+    "effect_superiority_authorized": false
+  },
+  "route_p_status": "OPTIONAL_SEPARATE_NOT_ESTABLISHED_BY_THIS_FREEZE",
+  "x4_status": "OPTIONAL_MECHANISM_DOES_NOT_ALTER_X3",
+  "unfinished_parallel_results_cited_as_evidence": false
+}

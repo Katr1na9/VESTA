@@ -1,0 +1,54 @@
+{
+  "schema_version": "vesta.e4.truth-grounded-execution.v0.1",
+  "work_order": "vesta-e4-truth-grounded-execution-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "RESULT_FIELDS_PRESENT_BEFORE_RUN": false,
+  "results_observed_before_freeze": false,
+  "post_hoc_arm_metric_denominator_changes_forbidden": true,
+  "execution_order": ["G0", "G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8"],
+  "tracks": {
+    "E4-A": {"role": "PRIMARY", "unit_count": 8, "independent_block_count": 1, "arms": ["A0", "A1", "A2", "A3", "A4"]},
+    "E4-B": {"role": "SECONDARY_SEPARATE", "unit_count": 3, "independent_block_count": 1, "arms": ["A1", "A2", "A4"], "pooled_with_track_a": false},
+    "E4-C": {"role": "EVENT_LOCATOR_ONLY", "unit_count": 2, "independent_block_count": 1, "arms": ["M0", "M1", "M2", "M3"]}
+  },
+  "track_a_output_domain": ["EXCLUDED", "RETAINED", "UNKNOWN_OR_ABSTAIN"],
+  "track_c_output_domain": ["CONSISTENT", "INCONSISTENT", "ABSTAIN_NOT_COMPARABLE"],
+  "cost_partitions": ["query", "issuer", "verifier", "total_e2e"],
+  "missing_denominator_rule": "NOT_EVALUABLE_NEVER_ZERO",
+  "firewall": {
+    "seal_before_evaluator_join": true,
+    "public_analyzer_forbidden_roots": ["VESTA_E3C2_INDEPENDENT_EVALUATOR_v0.1", "VESTA_E3D1_IDENTITY_TRUTH_AVAILABILITY_v0.1", "ground_truth", "evaluator_only"],
+    "evaluator_writeback": false,
+    "public_reexecution_after_join": false,
+    "leakage_action": "INVALIDATE_RUN"
+  },
+  "bc_ablations": ["B9-ABL-COMP", "B9-ABL-FAM", "B9-ABL-HEUR", "B9-ABL-SCOPE", "B9-ABL-VER", "B9-ABL-XFER"],
+  "registered_trqs": ["TRQ1", "TRQ2", "TRQ3", "TRQ4", "TRQ5", "TRQ6"],
+  "holds": {
+    "E2": "SUCCESS-B_FROZEN",
+    "E2_REWRITE": false,
+    "E3D2_REQUIRED": false,
+    "OBJECT_LEVEL_FALSE_COMPARABLE": "OUT_OF_SCOPE",
+    "H1_FULL": "STILL_FAIL_OPEN",
+    "P_CROSS_UP": "BLOCKED",
+    "C3": "NOT_AUTHORIZED",
+    "SUPERIORITY_AUTHORIZED": false
+  },
+  "entry_pins": [
+    {"pin_id": "E4-CHARTER-PKT", "path": "08-writing/vesta-e4-truth-grounded-charter-review-packet-v0.1-20260803.md", "sha256": "8c3e6a8fbd1caedb92390ca6bf6dcc283fb4d97c822eeefcfe29f77dfef80031"},
+    {"pin_id": "E4-CHARTER-GOV", "path": "09-experiments/governance/gate2-vesta-e4-truth-grounded-charter-v0.1.json", "sha256": "de9f264683bf6c95ea4c64cf14fa02123f34fa78d504a232546beea302a69860"},
+    {"pin_id": "E4-CHARTER-SUM", "path": "09-experiments/results/VESTA_E4_TRUTH_GROUNDED_CHARTER_v0.1/sha256sums.json", "sha256": "1c51c39e5918d5696a9bd994af66fca25ebedadfe70e442cc6f8dca4de3260af"},
+    {"pin_id": "E2-PKT", "path": "08-writing/vesta-e2-comparative-execution-review-packet-v0.1-20260803.md", "sha256": "f3785d9d6c67bee6da75c12f6c167ceb55564cce9a691fac46ddb1e390707d85"},
+    {"pin_id": "E2-SUM", "path": "09-experiments/results/VESTA_E2_COMPARATIVE_EXECUTION_v0.1/sha256sums.json", "sha256": "401b7dba818bde572adaddbaadd61a817cfb0ead78beff127370dd50ad60192e"},
+    {"pin_id": "E3C2-LABELS", "path": "09-experiments/results/VESTA_E3C2_INDEPENDENT_EVALUATOR_v0.1/cell_labels.json", "sha256": "a6d46367f42aba382ffc81a78b6013f1b10498fd18d36c68610289a15a35056e"},
+    {"pin_id": "E3B-REG", "path": "09-experiments/results/VESTA_E3B_JOINABILITY_CENSUS_v0.1/joinable_unit_registry.json", "sha256": "b3ae1990f0c176f8cb0c93c1edd92e8e4319554407ce6945d793943d43bf9ad9"},
+    {"pin_id": "B9-UNITS", "path": "09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/unit_registry.json", "sha256": "da92364971c1ac32ec17cc344658a82baa391155829b9f5832ddc410b5996514"},
+    {"pin_id": "B9-PUBLIC-STATUS", "path": "09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/support_and_alternative_status_before_after.json", "sha256": "cd857fdaa260914e0503b10aad1d76b24318c13e3b90a90353d1ad5f43ae9078"},
+    {"pin_id": "B10-REGISTRY", "path": "09-experiments/results/S5B10_CROSS_LINEAGE_ALIAS_v0.1/alias_registry.jsonl", "sha256": "0703ca4bbab5fac0d44022fb2eaa90e8f257373569d92ee3e4f9baacf7c27958"},
+    {"pin_id": "B10-AMBIGUOUS-CONTROL", "path": "09-experiments/results/S5B10_CROSS_LINEAGE_ALIAS_v0.1/forced_ambiguous_control.json", "sha256": "b55b1babc0676a7920d0cf3c11068a1095a04d1e28fabea4581aa319f2e77453"},
+    {"pin_id": "U3-SIDECAR", "path": "09-experiments/results/UPSTREAM_REPRO_U3_R02_v0.1/public_export/edge_uuid_sidecar.jsonl", "sha256": "9afc1785325d22064bb67d1d2080691496e97e04be7564039930ab624fe261b8"},
+    {"pin_id": "E3A-COST", "path": "09-experiments/results/VESTA_E3A_COST_INSTRUMENTATION_v0.1/cost_summary.json", "sha256": "c8a7a917d4797da89e14117bff3b3b2294b7197b31c770bbea2930cb38973e82"},
+    {"pin_id": "E3D1-LOCATORS", "path": "09-experiments/results/VESTA_E3D1_IDENTITY_TRUTH_AVAILABILITY_v0.1/raw_record_locator_audit.json", "sha256": "6055f397a57d690d136e995af7efce3ecbe9ec7603fec233f1ffc9c520a29cfb"}
+  ]
+}

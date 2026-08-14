@@ -1,0 +1,1 @@
+{"fixtures":"SYNTHETIC_UNIT_TEST_ONLY","green":"61 scoped tests passed","red":"FileNotFoundError: vesta_p32_selective_completeness_decision_effect_charter.py","red_command":"python -m unittest 09-experiments/tests/test_vesta_p32_selective_completeness_decision_effect_charter.py","red_then_green":true}

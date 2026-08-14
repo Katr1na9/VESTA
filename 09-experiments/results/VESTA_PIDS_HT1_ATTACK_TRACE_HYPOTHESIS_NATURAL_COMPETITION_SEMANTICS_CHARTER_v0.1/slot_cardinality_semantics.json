@@ -1,0 +1,1 @@
+{"classes":{"AT_MOST_ONE":"zero or one complete answer","EXACTLY_ONE":"one and only one complete answer","MULTI_ALLOWED":"multiple complete answers may jointly be true","UNKNOWN":"no adequate non-GT authority; fail closed"},"status":"FROZEN","unknown_defaults_to_exclusive":false}

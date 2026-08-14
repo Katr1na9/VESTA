@@ -1,0 +1,90 @@
+{
+  "schema_version": "vesta.sds3.pre-u4-reaffirmation.governance.v0.1",
+  "work_order": "vesta-sds3-post-ri-pre-u4-freeze-reaffirmation-v0.1",
+  "system_name": "VESTA",
+  "governance_frozen_at": "2026-08-04T23:25:54.9824079+08:00",
+  "authoritative_freeze_declaration_time": "2026-08-04T23:25:54.9824079+08:00",
+  "work_order_started_at": "2026-08-04T23:19:57.2805837+08:00",
+  "iso_postri_accept_order_evidence": "ACCEPT_PRECEDES_THIS_WORK_ORDER",
+  "t0_assignment_rule": "ACTUAL_GOVERNANCE_FREEZE_WALL_CLOCK_NOT_BACKDATED",
+  "timeline_authority": "DECLARED_GOVERNANCE_TIMESTAMPS_PRIMARY",
+  "applies_to": "FUTURE_CAPTURES_ONLY",
+  "results_observed_before_freeze": false,
+  "deterministic": true,
+  "stack_id": "VESTA-POST-RI-STACK-v1",
+  "stack_manifest_hash": "6731b3ca7e08201adbc0f976fc9bfac5c2343f011961ebe9fdb7ce3ec2048816",
+  "STACK_CONTENT_CHANGED": false,
+  "historical_timeline": {
+    "psf_declared_frozen_at": "2026-08-04T23:00:00+08:00",
+    "u3_protocol_freeze_at": "2026-08-04T22:39:28.1938709+08:00",
+    "u3_capture_at": "2026-08-04T14:40:48.775286+00:00",
+    "u3_raw_seal_at": "2026-08-04T14:40:48.952667+00:00",
+    "iso_governance_freeze_at": "2026-08-04T23:01:25.8137920+08:00",
+    "iso_failure_code": "STACK_DECLARED_FREEZE_NOT_BEFORE_U3_PROTOCOL_FREEZE"
+  },
+  "entry_pins": [
+    {"pin_id":"ISO-PKT","path":"08-writing/vesta-sds3-iso-postri-held-out-confirmatory-isolation-review-packet-v0.1-20260804.md","sha256":"322010f0e050465eb72f3043411387f7f57cd2f93cd983bd4f1930a1df18d858"},
+    {"pin_id":"ISO-GOV","path":"09-experiments/governance/gate2-vesta-sds3-iso-postri-held-out-confirmatory-isolation-v0.1.json","sha256":"f56cf890abe66cf00b4489fe9fc449f6649cdd5aad12d318572d8da82ac31d96"},
+    {"pin_id":"ISO-SUM","path":"09-experiments/results/VESTA_SDS3_ISO_POSTRI_HELD_OUT_CONFIRMATORY_ISOLATION_v0.1/sha256sums.json","sha256":"b754896ba5e18fca8361c0b64131d2efe60f28ba4e08c4d5b7e498650d71f3eb"},
+    {"pin_id":"ISO-GATE","path":"09-experiments/results/VESTA_SDS3_ISO_POSTRI_HELD_OUT_CONFIRMATORY_ISOLATION_v0.1/sds3_iso_postri_gate_decision.json","sha256":"86d3a3e732f182e0040d5026249de4f90f081a2359dc0d160a3c6a89bc7bf5f8"},
+    {"pin_id":"ISO-TL","path":"09-experiments/results/VESTA_SDS3_ISO_POSTRI_HELD_OUT_CONFIRMATORY_ISOLATION_v0.1/timeline_integrity_report.json","sha256":"7533ed2c23a0849b8f184264a94abd58e22d25f2ee8de19d14a32a905e24a677"},
+    {"pin_id":"PSF-PKT","path":"08-writing/vesta-sds3-post-ri-stack-freeze-review-packet-v0.1-20260804.md","sha256":"32a7095790c23805100071ce7ddefef150f2762a6c5984871deb5ace00055d78"},
+    {"pin_id":"PSF-GOV","path":"09-experiments/governance/gate2-vesta-sds3-post-ri-stack-freeze-v0.1.json","sha256":"adc9bdf02c61f1302785414eb10b1ff695147010ff08515cdb38b15ec9b8e31a"},
+    {"pin_id":"PSF-MAN","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_ri_stack_manifest.json","sha256":"6731b3ca7e08201adbc0f976fc9bfac5c2343f011961ebe9fdb7ce3ec2048816"},
+    {"pin_id":"PSF-SUM","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/sha256sums.json","sha256":"bc8da10d9f1d99c6fa2564c59d73cd56caf9811e7527650762a40c0364f9f19f"},
+    {"pin_id":"U3-PKT","path":"08-writing/vesta-sds3-u3-post-ri-held-out-controlled-naturalistic-capture-review-packet-v0.1-20260804.md","sha256":"cdd208e15973f6c185a4dcf8323881f8ca9d595d27608b3d1df374646898a315"},
+    {"pin_id":"U3-SUM","path":"09-experiments/results/VESTA_SDS3_U3_POST_RI_HELD_OUT_CONTROLLED_NATURALISTIC_CAPTURE_v0.1/sha256sums.json","sha256":"618bc4e14a3f69d9d3bdc2385ae82d50fb53a96eb5c312c9a1eae513b3641b20"},
+    {"pin_id":"U3-RAW","path":"09-experiments/results/VESTA_SDS3_U3_POST_RI_HELD_OUT_CONTROLLED_NATURALISTIC_CAPTURE_v0.1/acquired_raw/SDS3U3-POSTRI-CTRL-BLOCK-0001.audit.jsonl","sha256":"ff660b2689fb1e7d8347e2e2ff68ca2619596754c5c3fc07805b9d67eeccb3ce"},
+    {"pin_id":"SDS2-EXE","path":"09-experiments/scripts/vesta_sds2_support_discrimination_mechanism.py","sha256":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349"},
+    {"pin_id":"SDS2-VER","path":"09-experiments/scripts/vesta_sds2_independent_verifier.py","sha256":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5"},
+    {"pin_id":"RI2-EXE","path":"09-experiments/scripts/vesta_sds3_ri2_natural_rule_instance_compiler.py","sha256":"b47b621178bb2cc74be17aa0edc9dc4542c738ce949d0d750d07f8ea1504051b"},
+    {"pin_id":"RI2-VER","path":"09-experiments/scripts/vesta_sds3_ri2_independent_verifier.py","sha256":"faeadb71339772807791dc110f2dbfc9adab01825f087447d0d3cf24f43527a2"}
+  ],
+  "implementation_pins": {
+    "issuer_sha256": "8b93b1925502beb2cbe3fc615f1f5df0fc8adefb3c42def3f5b6b15c86522cc5",
+    "auditor_sha256": "55136998b149d12e53db375adb81c5a729c83ce7ce0dd57eb3f6155a8dc95e4d",
+    "test_sha256": "a75a2a61cedb863e96c22dab72c2e5ab967ebafc1d3b70802e531cad5b24ecd4"
+  },
+  "future_timeline_constraints": {
+    "required_order": ["T0", "T1_U4_PROTOCOL_FREEZE", "T2_U4_CAPTURE", "T3_U4_RAW_SEAL"],
+    "U4_PROTOCOL_FREEZE_MUST_BE_AFTER_T0": true,
+    "U4_CAPTURE_MUST_BE_AFTER_PROTOCOL_FREEZE": true,
+    "U4_RAW_SEAL_MUST_BE_AFTER_CAPTURE": true
+  },
+  "u3_nonrehabilitation": {
+    "unit_id": "SDS3U3-POSTRI-CTRL-BLOCK-0001",
+    "raw_sha256": "ff660b2689fb1e7d8347e2e2ff68ca2619596754c5c3fc07805b9d67eeccb3ce",
+    "status": ["ACQUIRED_CLEAN", "ISOLATION_REJECTED_TIMELINE"],
+    "POST_RI_CONFIRMATORY_CREDIT": false,
+    "U3_CONFIRMATORY_REHABILITATION_FORBIDDEN": true,
+    "U3_RAW_REUSE_FOR_U4_FORBIDDEN": true,
+    "U3_BLOCK_RECUT_FORBIDDEN": true,
+    "U3_RENAME_REREGISTER_FORBIDDEN": true,
+    "allowed_roles": ["ENGINEERING_REGRESSION", "DIAGNOSTIC", "PROCESS_FIXTURE"]
+  },
+  "fences": {
+    "PSF_HISTORICAL_DECLARED_TIMESTAMP_REWRITTEN": false,
+    "FILE_MTIME_USED_TO_OVERRIDE_DECLARED_TIMELINE": false,
+    "U3_REHABILITATED": false,
+    "U3_RAW_REUSED_AS_U4": false,
+    "STACK_CONTENT_CHANGED": false,
+    "ENGINE_RETUNED": false,
+    "FIFTH_CHANNEL_STARTED": false,
+    "U4_PROTOCOL_FREEZE_PERFORMED": false,
+    "U4_CAPTURE_PERFORMED": false,
+    "CANDIDATES_MATERIALIZED": false,
+    "RULE_INSTANCES_MATERIALIZED": false,
+    "SDS_ENGINE_RUN": false,
+    "CHANNEL_APPLICABILITY_INSPECTED": false,
+    "SAT_SETS_RESCORED": false,
+    "CARD_SHRINK_SCORED": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "authorization": {
+    "U4_AUTHORIZED_BY_THIS_RESULT": false,
+    "EXEC_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "SUPERIORITY_AUTHORIZED": false
+  }
+}

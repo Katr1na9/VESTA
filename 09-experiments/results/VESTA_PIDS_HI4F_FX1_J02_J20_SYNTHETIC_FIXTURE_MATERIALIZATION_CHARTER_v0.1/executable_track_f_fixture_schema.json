@@ -1,0 +1,1 @@
+{"required_fields":["fixture_id","fixture_version","source_contract","materialization","synthetic_provenance","raw_track_f_input","expected_semantics_reference","canonical_input_sha256"],"runtime_wrapper_metadata_injected":false,"status":"FROZEN_STATIC_SCHEMA_NOT_INSTANTIATED"}

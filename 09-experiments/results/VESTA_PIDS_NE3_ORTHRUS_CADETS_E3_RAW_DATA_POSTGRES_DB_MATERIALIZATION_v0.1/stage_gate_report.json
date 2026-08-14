@@ -1,0 +1,63 @@
+{
+  "gates": [
+    {
+      "evidence": "entry_pin_validation.json; archive pins and ORTHRUS commit MATCH",
+      "gate": "NE3-G0",
+      "status": "PASS"
+    },
+    {
+      "evidence": "materialization_plan.json SHA 8abeb6f1... frozen before first host write",
+      "gate": "NE3-G1",
+      "status": "PASS"
+    },
+    {
+      "evidence": "mutations limited to raw_root, /data, hostname persistence, local PostgreSQL credential/schema/population",
+      "gate": "NE3-G2",
+      "status": "PASS"
+    },
+    {
+      "evidence": "three archive hashes MATCH; exactly ten frozen JSON members",
+      "gate": "NE3-G3",
+      "status": "PASS"
+    },
+    {
+      "evidence": "/data resolves to /opt/vesta-cadets-e3-raw-v0.1",
+      "gate": "NE3-G4",
+      "status": "PASS"
+    },
+    {
+      "evidence": "postgres resolves locally; pinned credential smoke MATCH; four populated tables",
+      "gate": "NE3-G5",
+      "status": "PASS"
+    },
+    {
+      "evidence": "listen_addresses=localhost; only 127.0.0.1/[::1] pg_hba host ranges",
+      "gate": "NE3-G6",
+      "status": "PASS"
+    },
+    {
+      "evidence": "accepted ORTHRUS manifest 65/65 MATCH before and after",
+      "gate": "NE3-G7",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Track N comparison=0; Track O=0; paired evaluator=0",
+      "gate": "NE3-G8",
+      "status": "PASS"
+    },
+    {
+      "evidence": "all INGEST_READY conjuncts independently MATCH",
+      "gate": "NE3-G9",
+      "status": "PASS"
+    },
+    {
+      "evidence": "SUCCESS-A fail-closed classification",
+      "gate": "NE3-G10",
+      "status": "PASS"
+    }
+  ],
+  "n_fail": 0,
+  "n_pass": 11,
+  "schema_version": "vesta-pids-ne3-stage-gates-v0.1",
+  "status": "PASS"
+}

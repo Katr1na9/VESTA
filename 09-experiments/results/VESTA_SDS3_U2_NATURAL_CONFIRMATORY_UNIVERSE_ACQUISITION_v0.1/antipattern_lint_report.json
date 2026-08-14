@@ -1,0 +1,1 @@
+{"checks":{"acquired_clean_not_isolated":true,"acquisition_universe_not_confirmatory_denominator":true,"engine_frozen":true,"existing_13_never_clean":true,"future_card_shrink_not_success_condition":true,"unknown_fail_closed":true},"n_checks":6,"n_pass":6,"pass":true,"schema_version":"vesta.sds3.u2-antipattern-lint.v0.1"}

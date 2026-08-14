@@ -1,0 +1,199 @@
+{
+  "schema_version": "vesta.pids.hi4f-t.governance.v0.1",
+  "work_order": "vesta-pids-hi4f-t-track-f-ht2-synthetic-integration-replay-v0.1",
+  "authorized_for_this_work_order_only": true,
+  "governance_frozen_at": "2026-08-07",
+  "entry_evidence_inspected_before_freeze": true,
+  "integration_outputs_observed_before_freeze": false,
+  "ht2_outputs_observed_before_freeze": false,
+  "fixture_outcomes_observed_before_freeze": false,
+  "replay_outcomes_observed_before_freeze": false,
+  "downstream_decisions_observed_before_freeze": false,
+  "deterministic": true,
+  "track_id": "F",
+  "track_f_system_id": "ORTHRUS-DERIVED-GT-BLIND-COMPARATOR",
+  "track_f_official_orthrus": false,
+  "track_f_semantically_equivalent_to_official_orthrus": false,
+  "integration_scope": [
+    "TRACK_F_F0_TO_F6",
+    "HT2_RUNTIME_EXECUTION",
+    "F7_INTEGRATED_OUTPUT_SEAL_IF_PRECONDITIONS_PASS"
+  ],
+  "entry_pin_validation": {
+    "direct_anchors": 26,
+    "direct_mismatch": 0,
+    "manifest_counts": [210, 118, 140, 80, 53, 59, 64, 53, 45, 33],
+    "manifest_missing": 0,
+    "manifest_mismatch": 0
+  },
+  "git_status_before": {
+    "entries": 5057,
+    "sha256": "0ad9485848910f06d7c8689df6aea96b6f4f0228dda5b7b38558ff402468bfea",
+    "preexisting_dirty_tree_preserved": true
+  },
+  "frozen_stacks": {
+    "track_f": {
+      "stack_id": "VESTA-TRACK-F-GT-BLIND-CORE-STACK-v1",
+      "manifest_sha256": "972fce3cd8c07cc37d90e2500b323bab75b29e8b1adeb4628420d1cc415aee6c",
+      "immutable": true,
+      "required_callable": "vesta_pids_hi4f_i.run_track_f_core"
+    },
+    "ht2": {
+      "stack_id": "VESTA-HT2-HYPOTHESIS-COMPETITION-STACK-v1",
+      "manifest_sha256": "7ffe3011c5da71bd44b5b00b2b527028fe66dd15475e7b0e7e0ede9811b99367",
+      "immutable": true,
+      "required_callable": "vesta_pids_ht2.compile_contract_batch"
+    },
+    "ht1_semantics_manifest_sha256": "772990ad120b90178f0f7a0b276f610d1db1234fcae6487d060c651b3cd66304",
+    "hi4f_charter_package_sha256": "20d13db182796d22d5435a0adb2572a5da868553424be94684916dd43bbb10af"
+  },
+  "frozen_interface_observations_before_execution": {
+    "source": "READ_ONLY_PUBLIC_API_AND_CONTRACT_INSPECTION",
+    "track_f_f6_requested_operations": [
+      "COMPILE_INVESTIGATION_SLOTS",
+      "COMPILE_TRACE_HYPOTHESES"
+    ],
+    "ht2_required_requested_operations": [
+      "BUILD_COMPETITION_SETS",
+      "CLASSIFY_PAIRS",
+      "COMPILE_HYPOTHESES",
+      "COMPILE_SLOTS"
+    ],
+    "track_f_identity_lineage_shape": "LIST_OF_EXPLICIT_MAPPING_ROWS",
+    "ht2_identity_lineage_shape": "OBJECT_WITH_NODE_EDGE_EVENT_SETS_AND_SOURCE_MAPPING",
+    "track_f_visibility_provenance_has_contract_id": false,
+    "ht2_visibility_provenance_requires_contract_id": true,
+    "track_f_trace_step_schema": [
+      "step_index",
+      "source_identity",
+      "target_identity",
+      "edge_identity",
+      "event_identity",
+      "event_type",
+      "timestamp"
+    ],
+    "ht2_trace_step_required_schema": [
+      "step_index",
+      "step_role",
+      "subject_id",
+      "event_or_edge_id",
+      "object_id",
+      "timestamp_or_interval",
+      "edge_or_event_type",
+      "support_witness_refs",
+      "lineage_status"
+    ],
+    "outcome_not_inferred_as_fact": true
+  },
+  "execution_chronology": [
+    "S0_ENTRY_PIN_VALIDATION",
+    "S1_STACK_BYTE_VALIDATION",
+    "S2_SYNTHETIC_INPUT_PATH_AND_PROVENANCE_VALIDATION",
+    "S3_TRACK_F_F0_F6_EXECUTION",
+    "S4_PRE_HT2_TRACK_F_SEAL",
+    "S5_HT2_RUNTIME_INVOCATION",
+    "S6_HT2_OUTPUT_CONTRACT_VALIDATION_IF_OUTPUT_EXISTS",
+    "S7_NO_BACKFLOW_VALIDATION",
+    "S8_F7_INTEGRATED_OUTPUT_SEAL_IF_S6_S7_PASS",
+    "S9_POST_RUN_STACK_IMMUTABILITY_VALIDATION",
+    "S10_REPLAY_AND_INDEPENDENT_VERIFICATION_IF_EXECUTION_CONTINUES"
+  ],
+  "failure_and_blocker_policy": {
+    "exact_f6_batch_must_not_be_changed": true,
+    "ht2_batch_rejection": "BLOCKED_HT2_BATCH_REJECTION_WITHOUT_REPAIR_PATH",
+    "accepted_but_semantically_incompatible": "BLOCKED_TRACK_F_HT2_CONTRACT_INCOMPATIBILITY_REQUIRES_SEPARATE_REVISION",
+    "stack_identity_unresolved": "BLOCKED_STACK_IMPORT_IDENTITY_UNRESOLVED",
+    "no_f7_on_batch_rejection": true,
+    "no_fixture_or_expected_result_rewrite_after_observation": true,
+    "success_b_is_acceptable_scientific_exit": true
+  },
+  "authority_profiles": {
+    "EXCLUSIVE_CAUSAL_ROUTE": {
+      "CAUSAL_ROUTE": {
+        "authority_type": "FROZEN_SCENARIO_CHARTER",
+        "authority_reference": "HI4F-T-SYNTHETIC-SCENARIO-EXCLUSIVE-v0.1",
+        "authority_hash": "preregistered-exclusive-authority",
+        "scope_of_authority": "SYNTHETIC_CONTRACT_FIXTURES_ONLY",
+        "cardinality_statement": "EXACTLY_ONE",
+        "result_blind": true,
+        "ground_truth_independent": true
+      }
+    },
+    "MULTI_CAUSAL_ROUTE": {
+      "CAUSAL_ROUTE": {
+        "authority_type": "FROZEN_SCENARIO_CHARTER",
+        "authority_reference": "HI4F-T-SYNTHETIC-SCENARIO-MULTI-v0.1",
+        "authority_hash": "preregistered-multi-authority",
+        "scope_of_authority": "SYNTHETIC_CONTRACT_FIXTURES_ONLY",
+        "cardinality_statement": "MULTI_ALLOWED",
+        "result_blind": true,
+        "ground_truth_independent": true
+      }
+    },
+    "UNKNOWN": {}
+  },
+  "fixture_registry": [
+    {"fixture_id": "J01_complete_single", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "COMPLETE_SINGLE_NO_SET"},
+    {"fixture_id": "J02_exclusive_competitors", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "COMPETING_EXCLUSIVE_SET_FORMED"},
+    {"fixture_id": "J03_duplicate_equivalent", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "DUPLICATE_EQUIVALENT_NO_SET"},
+    {"fixture_id": "J04_multi_allowed", "authority_profile": "MULTI_CAUSAL_ROUTE", "expected": "COMPATIBLE_COEXISTENT_NO_SET"},
+    {"fixture_id": "J05_unknown_cardinality", "authority_profile": "UNKNOWN", "expected": "UNKNOWN_CARDINALITY_NO_SET"},
+    {"fixture_id": "J06_partial_candidate", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "INCOMPLETE_FAIL_CLOSED"},
+    {"fixture_id": "J07_no_minimum_witness", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "EMPTY_COLLECTION_NO_FABRICATION"},
+    {"fixture_id": "J08_one_subgraph_multiple_slots", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "INDEPENDENT_DIFFERENT_SLOT"},
+    {"fixture_id": "J09_same_evidence_different_questions", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "NOT_COMPETING_EXCLUSIVE"},
+    {"fixture_id": "J10_explicit_alias_lineage", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "EXPLICIT_LINEAGE_RECOMPUTABLE"},
+    {"fixture_id": "J11_excluded_outputs_absent", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "EXPLICIT_ABSENCE_RETAINED"},
+    {"fixture_id": "J12_evaluator_deferrals", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "DEFERRED_UNCHANGED_F8_ZERO"},
+    {"fixture_id": "J13_incomplete_no_backflow", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "INCOMPLETE_NO_BACKFLOW"},
+    {"fixture_id": "J14_noncompetition_no_backflow", "authority_profile": "MULTI_CAUSAL_ROUTE", "expected": "NONCOMPETITION_NO_BACKFLOW"},
+    {"fixture_id": "J15_competition_set_no_backflow", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "SET_FORMED_NO_BACKFLOW"},
+    {"fixture_id": "J16_ht2_batch_rejection", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "EXPLICIT_REJECTION_NO_REPAIR_NO_F7"},
+    {"fixture_id": "J17_unknown_boundary_field", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "UNKNOWN_FIELD_REJECTED"},
+    {"fixture_id": "J18_post_ht2_mutation_rejected", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "BACKFLOW_MUTATION_DETECTED"},
+    {"fixture_id": "J19_permuted_order", "authority_profile": "EXCLUSIVE_CAUSAL_ROUTE", "expected": "BYTE_IDENTICAL_CANONICAL_F7"},
+    {"fixture_id": "J20_mixed_diagnostic_batch", "authority_profile": "UNKNOWN", "expected": "DETERMINISTIC_FULL_DIAGNOSTIC_MATRIX"}
+  ],
+  "hard_fences": {
+    "track_f_core_logic_copy": "FORBIDDEN",
+    "ht2_logic_copy": "FORBIDDEN",
+    "ht2_monkey_patch": "FORBIDDEN",
+    "ht2_result_conditioned_repair": "FORBIDDEN",
+    "f8_evaluator_execution": "FORBIDDEN",
+    "ground_truth_access": "FORBIDDEN",
+    "natural_data_access": "FORBIDDEN",
+    "cadets_e3_access": "FORBIDDEN",
+    "u5_record_access": "FORBIDDEN",
+    "track_n_runtime": "FORBIDDEN",
+    "official_orthrus_runtime": "FORBIDDEN",
+    "ht2_to_track_f_backflow": "FORBIDDEN",
+    "silent_defaults": "FORBIDDEN",
+    "silent_field_drops": "FORBIDDEN",
+    "silent_type_coercion": "FORBIDDEN",
+    "silent_identity_repair": "FORBIDDEN",
+    "favorable_subset_selection": "FORBIDDEN",
+    "network_access": "FORBIDDEN",
+    "new_dependency_installation": "FORBIDDEN",
+    "vesta_policy_implementation": "FORBIDDEN",
+    "ha1_implementation": "FORBIDDEN",
+    "hm1_implementation": "FORBIDDEN",
+    "comparative_ab": "FORBIDDEN",
+    "superiority_claim": "FORBIDDEN"
+  },
+  "downstream_authorization": {
+    "natural_input_readiness_authorized_by_this_result": false,
+    "natural_audit_authorized_by_this_result": false,
+    "ha1_authorized_by_this_result": false,
+    "hm1_authorized_by_this_result": false,
+    "hb_authorized_by_this_result": false,
+    "authority_witness_authorized_by_this_result": false,
+    "u6_authorized_by_this_result": false,
+    "r13_authorized_by_this_result": false,
+    "r30_authorized_by_this_result": false
+  },
+  "git_policy": {
+    "commit": false,
+    "push": false,
+    "pull_request": false
+  }
+}

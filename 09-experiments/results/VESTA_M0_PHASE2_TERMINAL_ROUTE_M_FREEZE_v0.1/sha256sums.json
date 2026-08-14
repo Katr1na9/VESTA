@@ -1,0 +1,23 @@
+{
+  "schema_version": "vesta.m0.sha256sums.v0.1",
+  "entries": [
+    {"bytes":3072,"path":"08-writing/vesta-m0-phase2-terminal-route-m-freeze-review-packet-v0.1-20260803.md","sha256":"7e3b0b2ef84711d65c817c07c9b38cb5cb92d7e4c4d08a4ebe8ef95d5d05cd57"},
+    {"bytes":1451,"path":"09-experiments/governance/gate2-vesta-m0-phase2-terminal-route-m-freeze-v0.1.json","sha256":"80101beea2d4c660b97774140d9f83d0efe7131b335cfd12c3d2a99966aba49e"},
+    {"bytes":915,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/closed_question_register.json","sha256":"fb39e66ab22fc04316e60b072a4ca596ff589bda54e0c3505eab4deef955bff0"},
+    {"bytes":669,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/contribution_sentence_freeze.md","sha256":"2e4b487cc81e3050e8baa199efd17cc533a308c87b0afbf2febbd0be71c55e13"},
+    {"bytes":863,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/dual_regime_boundary_register.json","sha256":"1c5f93c1d2f7299c549b5c00e58ef83508208356b0c4d453cff125f2fd0fc0cf"},
+    {"bytes":374,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/gate_report.json","sha256":"21c0c37472ecb708e662a0692405c4050152a85cd983e52dd45895323426df62"},
+    {"bytes":458,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/immutability_report.json","sha256":"0e929f85d7d60255d3e22980b85cf9296e487a4619d0f22c6614ef97005d5d26"},
+    {"bytes":777,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/lint_report.json","sha256":"80b7319a467b5e43e5db82d5cd3dece49ecef85cacd66b90775b68e682692caf"},
+    {"bytes":535,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/paper_patent_disposition.json","sha256":"92f266c64f8848928ef0620b788fa7df0aaecb4d99c1488b10a4b544079a6269"},
+    {"bytes":584,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/parallel_fence_report.json","sha256":"98e95d20303cdda1aae54f0bb0b64f1f52e0cd72fda22dd407f94e005ef09dfd"},
+    {"bytes":8563,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/pin_validation.json","sha256":"9cbaa15ce0f172ca2206ffd05c47b347b1cbff4cff9f4f8009bea60409fb9196"},
+    {"bytes":515,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/replay_report.json","sha256":"61c4410a1a3d4f1356efcd54bc5a7601c3f7501aa1781c010bed05f83729a112"},
+    {"bytes":831,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/replay_run1/freeze_bundle.json","sha256":"fda3db043aeccc695f2a78325c424ec4213d98c3cd96a6545bd1ba5f47ae8ef7"},
+    {"bytes":831,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/replay_run2/freeze_bundle.json","sha256":"fda3db043aeccc695f2a78325c424ec4213d98c3cd96a6545bd1ba5f47ae8ef7"},
+    {"bytes":916,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/route_m_claim_ceiling.json","sha256":"462a86ff44e04d496eb7bb35465f06c8cb3c2f6a7263ce7952f95992fc64e4e8"},
+    {"bytes":359,"path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/validation_report.json","sha256":"f9f54c2d9fbb8d26f17ac6821ae807ec1c9d4e9b723acf5d59abd69b7c4b14f3"}
+  ],
+  "entry_count": 16,
+  "self_excluded": true
+}

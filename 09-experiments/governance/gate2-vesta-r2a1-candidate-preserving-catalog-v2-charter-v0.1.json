@@ -1,0 +1,133 @@
+{
+  "schema_version": "vesta.r2a1.candidate-preserving-catalog-v2-charter.v0.1",
+  "work_order": "vesta-r2a1-candidate-preserving-catalog-v2-charter-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "charter_only": true,
+  "r22_direct_pins": [
+    {"pin_id":"R22-PKT","path":"08-writing/vesta-r22-observational-distinguishability-catalog-gap-audit-review-packet-v0.1-20260804.md","sha256":"bcb409f1bffb4830f7c3ac0eba33e506429b7deb8ae68aeb3c566e9c8baa56f4"},
+    {"pin_id":"R22-GOV","path":"09-experiments/governance/gate2-vesta-r22-observational-distinguishability-catalog-gap-audit-v0.1.json","sha256":"12dc014bf8143d6391dea65915dd9eadfc73fe550aae11231a69adacb0bd49c1"},
+    {"pin_id":"R22-SUM","path":"09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/sha256sums.json","sha256":"584094a5d8ae6534f0508bd20bdd1edf0284d70f545a73c1ff17a5fc62ef7d32"},
+    {"pin_id":"R22-GATE","path":"09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/r22_gate_decision.json","sha256":"85e0b4d2fe5483b1327a87c91e0d835da055412498f8e854b58df20e127dc99f"},
+    {"pin_id":"R22-PAIRS","path":"09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/per_pair_audit.jsonl","sha256":"bdc19169fe54029ddc0143ae207154cfb3f2c08ea1d7a06fb9802653fa2bd38d"},
+    {"pin_id":"R22-LAYER","path":"09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/mindiff_layer_registry.json","sha256":"4ece54b3074cd5393e0005da24d5b2d427d863fb1bdaa3c85c268017c923b2fe"},
+    {"pin_id":"R22-HINT","path":"09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/route_hint_register.json","sha256":"d53af45c1c9020a931790327fa39e07cb8c291c105e12e4074212e8aa3b2f126"},
+    {"pin_id":"R22-EXE","path":"09-experiments/scripts/vesta_r22_observational_distinguishability_catalog_gap_audit.py","sha256":"13611bc176186edb6416dd1dfea454e5c64089b21d95cf7f407b18c74ffd31d8"},
+    {"pin_id":"R22-AUD","path":"09-experiments/scripts/vesta_r22_independent_auditor.py","sha256":"09597c569f63bff0770cf95b59b617cacb27e79715e6ee824c030d4ace7084ce"}
+  ],
+  "inherited_pin_rule": {
+    "source": "09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/pin_validation.json",
+    "expected_rows": 72,
+    "path_override_by_pin_id": {
+      "SCIENCE-CONTRACT": "08-writing/研究考察报告v0.2.md"
+    },
+    "reason": "The accepted R2.2 JSON contains a display-encoding-corrupted path for this pin; the pin ID and expected bytes remain unchanged."
+  },
+  "primary_pair_ids": [
+    "01b5ccb17e9b6641e661e694","0545a955d4494a61402cf78e","13addce52ff8758ce22a1bc2","178329c37ad9667fa82c09f2","27d0be8c61cdb15615db8de4","2b7ea1208aaafe403d153925","339261a50d5957253a29b45f","3d82c5ba2942b4a8ae6a459e","49b5f8698e8369500207f4e1","4f8f2b09858c272de81387c5","53552bbdd2ad3f41f1fb9894","57104787185f251931c40ee2","58cc0078d80cd466498d7962","6a0701879f067aa13b63a03a","6a58ad729f82f909b8047f77","704e1e3e41394e941919bf12","722ab2bc3bebc9e9e86f268a","754c4350f03b98d51198db3e","77b2bc56fe69caaf2b3dd535","7b4e8e60ffa9af53c9f1379c","7e60ba6b37ad429585027a6d","834d0f43575cee0e15c349d7","89567e6518c9ebeda0c2ccaf","955841cee68ca8f61eaa4c68","a540ab390198c4686b3eb7e2","a5eb7d90422396070b06f36f","bc3e413c73e28a4c5a0ae6fc","bf83d2f39090d374b75281db","c4847d583772e2f565dd850f","cc82318738716d4d9d162640","d6bef6cfe00b1eee09d4681e","d87d2f5a6abc00fab1678e8c","d9c8aa486d489c23d8116eae","dcdf0e6e157fc7b821ebe385","e4fa8462ce70b041dc425b75","eb342b7b5a700e81695037fb","f12c6be3e824ffbda4f9ca68","f7999f05438b2001d0533497","fce980901329d907e0b88517"
+  ],
+  "secondary_equivalence_pairs": [
+    {"pair_id":"712c51456c64f99da6c03f1c","candidate_id":"R11-Q-B9-U01"},
+    {"pair_id":"2824eb0853823da32c595ab6","candidate_id":"R11-Q-B9-U02"},
+    {"pair_id":"8e9a71c48c65b8bc2aa54130","candidate_id":"R11-Q-B9-U03"},
+    {"pair_id":"28636941041c3c0434a03021","candidate_id":"R11-Q-B9-U04"},
+    {"pair_id":"3cb669d51da005997fd92f34","candidate_id":"R11-Q-B9-U05"},
+    {"pair_id":"d3afed43f45df8d3bcecbe82","candidate_id":"R11-Q-B9-U06"},
+    {"pair_id":"e582f4c0c1486acfcd851f2f","candidate_id":"R11-Q-B9-U07"},
+    {"pair_id":"e72eaafc8480b33b765d3161","candidate_id":"R11-Q-B9-U08"}
+  ],
+  "catalog_v2_action_templates": [
+    {
+      "action_id": "candidate_claim_pointer_partition_read_v2",
+      "applicable_readiness": ["COMPONENT_LEVEL_READY"],
+      "scope_binding": {"candidate_card_id":"required","pair_id":"required","q_scope_hash":"required"},
+      "predicate_family": ["C.REQUIRED_CLAIM_ID_SET","C.SOURCE_POINTER_SET"],
+      "source_pointer_binding_rule": "dereference only exact public artifact_id::record_id pointers already bound to required claims in pinned evidence_claims.json",
+      "query_binding": "same frozen pair_id and candidate card; q_i/q_j are compared symmetrically",
+      "required_sources": ["PINNED_REAL_CASE_CONFIG","PINNED_EVIDENCE_CLAIMS"],
+      "observation_fields_required": ["hit_claim_ids","hit_stages","hit_source_pointers","subject_object_bindings","support_class","zero_hit_legality"],
+      "read_only": true,
+      "deterministic": true,
+      "truth_blind": true,
+      "candidate_keyed_observation": true
+    },
+    {
+      "action_id": "candidate_stage_dependency_partition_read_v2",
+      "applicable_readiness": ["COMPONENT_LEVEL_READY"],
+      "scope_binding": {"candidate_card_id":"required","pair_id":"required","q_scope_hash":"required"},
+      "predicate_family": ["C.STAGE","C.DEPENDENCY_RELATION"],
+      "source_pointer_binding_rule": "read only registered cti_nodes/cti_edges and retain the candidate endpoint plus the supporting public claim pointers",
+      "query_binding": "same frozen pair_id and candidate card; no graph widening",
+      "required_sources": ["PINNED_REAL_CASE_CONFIG","PINNED_EVIDENCE_CLAIMS"],
+      "observation_fields_required": ["hit_claim_ids","hit_stages","hit_source_pointers","subject_object_bindings","support_class","zero_hit_legality"],
+      "read_only": true,
+      "deterministic": true,
+      "truth_blind": true,
+      "candidate_keyed_observation": true
+    },
+    {
+      "action_id": "candidate_subject_object_binding_partition_read_v2",
+      "applicable_readiness": ["COMPONENT_LEVEL_READY"],
+      "scope_binding": {"candidate_card_id":"required","pair_id":"required","q_scope_hash":"required"},
+      "predicate_family": ["C.SUBJECT_BINDING_SET","C.OBJECT_BINDING_SET"],
+      "source_pointer_binding_rule": "read subject/object fields only from exact public claim rows reached through registered required_claim_ids",
+      "query_binding": "same frozen pair_id and candidate card; preserve claim_id and source-pointer association",
+      "required_sources": ["PINNED_EVIDENCE_CLAIMS"],
+      "observation_fields_required": ["hit_claim_ids","hit_stages","hit_source_pointers","subject_object_bindings","support_class","zero_hit_legality"],
+      "read_only": true,
+      "deterministic": true,
+      "truth_blind": true,
+      "candidate_keyed_observation": true
+    },
+    {
+      "action_id": "candidate_claim_source_type_partition_read_v2",
+      "applicable_readiness": ["COMPONENT_LEVEL_READY"],
+      "scope_binding": {"candidate_card_id":"required","pair_id":"required","q_scope_hash":"required"},
+      "predicate_family": ["C.CLAIM_TYPE_SET","C.SOURCE_TYPE_SET"],
+      "source_pointer_binding_rule": "read claim_type/source_type from registered public claim rows without reducing them to a card-level histogram",
+      "query_binding": "same frozen pair_id and candidate card; retain per-claim association",
+      "required_sources": ["PINNED_EVIDENCE_CLAIMS"],
+      "observation_fields_required": ["hit_claim_ids","hit_stages","hit_source_pointers","subject_object_bindings","support_class","zero_hit_legality"],
+      "read_only": true,
+      "deterministic": true,
+      "truth_blind": true,
+      "candidate_keyed_observation": true
+    }
+  ],
+  "costs": [
+    {"action_id":"candidate_claim_pointer_partition_read_v2","cost_units":4},
+    {"action_id":"candidate_claim_source_type_partition_read_v2","cost_units":4},
+    {"action_id":"candidate_subject_object_binding_partition_read_v2","cost_units":4},
+    {"action_id":"candidate_stage_dependency_partition_read_v2","cost_units":5}
+  ],
+  "claim_fences": {
+    "EXECUTION_PERFORMED": false,
+    "CATALOG_V2_ACTIONS_EXECUTED": false,
+    "SAT_SETS_RESCORED": false,
+    "OBSERVATIONS_MATERIALIZED_ON_CORPUS": false,
+    "R23_STARTED": false,
+    "R2A2_STARTED": false,
+    "R30_STARTED": false,
+    "R3_STARTED": false,
+    "R13_STARTED": false,
+    "R2E_STARTED": false,
+    "U_LINE_STARTED": false,
+    "QUERY_EQUIVALENCE_MERGED": false,
+    "R21_GATE_REWRITTEN": false,
+    "R22_GATE_REWRITTEN": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "immutable_ledger": {
+    "R12_GATE": "FAIL_NO_CERTIFIED_STOP",
+    "R21_GATE": "FAIL_NO_ACTIONABLE_DISTINCTION",
+    "R22_GATE": "DIAGNOSIS_COMPLETE",
+    "P33_GATE": "FAIL_NO_NONTRIVIAL_EFFECT",
+    "R21_DELTA_STRUCT": 47,
+    "R21_DELTA_ACTIONABLE": 0,
+    "R22_DELTA_OBSERVABLE": 47,
+    "R22_CATALOG_MISSING": 39,
+    "R22_OBSERVATIONALLY_EQUIVALENT": 8
+  }
+}

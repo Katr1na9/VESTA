@@ -1,0 +1,1 @@
+{"identity_lineage_required":true,"required_identity_classes":["node_ids","edge_ids","event_ids","source_identity_mapping","recomputable"],"same_seed_not_slot_identity":true,"selected_subgraph_not_identity":true,"status":"FROZEN"}

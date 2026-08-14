@@ -1,0 +1,1 @@
+{"command":"python -m unittest 09-experiments/tests/test_vesta_sds3_q2_natural_evaluable_unit_materialization.py","exit_code":0,"output_tail":"..........\n----------------------------------------------------------------------\nRan 10 tests in 0.405s\n\nOK\n","schema_version":"vesta.sds3.q2.test-report.v0.1","status":"PASS","tests_passed":10}

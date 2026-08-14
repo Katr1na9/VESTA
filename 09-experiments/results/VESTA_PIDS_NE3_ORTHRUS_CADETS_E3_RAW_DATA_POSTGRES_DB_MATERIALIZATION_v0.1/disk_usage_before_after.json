@@ -1,0 +1,24 @@
+{
+  "deltas": {
+    "cadets_e3_database_bytes": 11558841691,
+    "postgres_tree_bytes": 12659448452,
+    "raw_member_bytes": 38337204163,
+    "raw_root_du_bytes": 38337208259,
+    "windows_c_used_bytes": 53240901632,
+    "wsl_root_used_bytes": 51006005248
+  },
+  "initial_pre_materialization_observation": {
+    "windows_c_available_bytes": 570351267840,
+    "windows_c_used_bytes": 452685611008,
+    "wsl_root_available_bytes": 1016385372160,
+    "wsl_root_used_bytes": 9723449344
+  },
+  "post_materialization_observation": {
+    "windows_c_available_bytes": 517110366208,
+    "windows_c_used_bytes": 505926512640,
+    "wsl_root_available_bytes": 965379366912,
+    "wsl_root_used_bytes": 60729454592
+  },
+  "schema_version": "vesta-pids-ne3-disk-usage-v0.1",
+  "status": "PASS"
+}

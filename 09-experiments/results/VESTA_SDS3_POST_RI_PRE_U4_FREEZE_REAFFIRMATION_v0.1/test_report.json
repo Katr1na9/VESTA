@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.sds3.pre-u4-reaffirmation.test-report.v0.1","status":"PASS","stderr":"..........\n----------------------------------------------------------------------\nRan 10 tests in 0.089s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_sds3_post_ri_pre_u4_freeze_reaffirmation.py","tests":10}

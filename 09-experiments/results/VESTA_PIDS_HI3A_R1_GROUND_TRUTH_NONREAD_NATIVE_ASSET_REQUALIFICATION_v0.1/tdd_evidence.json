@@ -1,0 +1,1 @@
+{"green":{"effective_passes":28,"junction_fallback":"PASS","native_symlink_variant":"SKIP_PRIVILEGE_UNAVAILABLE","skipped":1,"tests_run":29},"red":{"cause":"FileNotFoundError: vesta_pids_hi3a_r1_native_asset_requalifier.py","observed":true},"schema_version":"vesta.pids.hi3a-r1.tdd-evidence.v0.1","status":"RED_TO_GREEN"}

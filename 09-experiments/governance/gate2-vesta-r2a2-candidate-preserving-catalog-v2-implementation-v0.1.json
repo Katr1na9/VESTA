@@ -1,0 +1,125 @@
+{
+  "schema_version": "vesta.r2a2.candidate-preserving-catalog-v2-implementation.v0.1",
+  "work_order": "vesta-r2a2-candidate-preserving-catalog-v2-implementation-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "implementation_and_lineage_only": true,
+  "r2a1_direct_pins": [
+    {"pin_id":"R2A1-PKT","path":"08-writing/vesta-r2a1-candidate-preserving-catalog-v2-charter-review-packet-v0.1-20260804.md","sha256":"c9825404df639f7d0d37ddf99a49ed18b743e751440ff8b66257194ccfe6d34d"},
+    {"pin_id":"R2A1-GOV","path":"09-experiments/governance/gate2-vesta-r2a1-candidate-preserving-catalog-v2-charter-v0.1.json","sha256":"9259c471d028c0058cd30d3a8a66e32cf71a13b5c3d2671565d0232dae6adc8c"},
+    {"pin_id":"R2A1-SUM","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/sha256sums.json","sha256":"af2716ff6f5a521ca37f32c05ba9b6447940428f40004a43d0cbbe8537c18f1a"},
+    {"pin_id":"R2A1-GATE","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/r2a1_gate_decision.json","sha256":"6e8f6c32bd1664a582e47219d5edceff0c37b557be15ed21ab04fac36b677e56"},
+    {"pin_id":"R2A1-PRI","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json","sha256":"51ca848b034b69a9f1410e7770296ca220890defdd877a744fecfd28a6e3d7f5"},
+    {"pin_id":"R2A1-SEC","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/secondary_equivalence_register.json","sha256":"ba2b797553a268bb29cf72f54a6c25417c59bf3564e0d609aa419d8bc4451442"},
+    {"pin_id":"R2A1-ACT","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/catalog_v2_action_schema.json","sha256":"a340211aa1c524935e8f99866323c26d652b0c5d9bbeb29ca8735cb205dc478d"},
+    {"pin_id":"R2A1-OBS","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/observation_canonicalization_v2.json","sha256":"c1c2f669b309660e602bfd5911b33c5d0f7c1d9b06e80e7344719493eb8dfeaf"},
+    {"pin_id":"R2A1-PART","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/outcome_partition_schema_v2.json","sha256":"314b591b11473e16f87dde4997cdb1468dad1ea40cb2eeb6acbb8b0ba81621a8"},
+    {"pin_id":"R2A1-COST","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/cost_model_v2.json","sha256":"5a352625ee442ea1bbe43dceb521f308b040bf2cdd1fcb33dd7a96e19b70cda8"},
+    {"pin_id":"R2A1-TB","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/truth_blind_generation_rules.json","sha256":"d47997dbd1fffb7784c0c7bf60b3218d5664867808854e2e8abe0b47f348eea0"},
+    {"pin_id":"R2A1-CTRL","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/union_histogram_control_policy.json","sha256":"769cae68525f255d7c39e9a4dae652a9d6765342f9210cf9f362bf3cbecf8c28"},
+    {"pin_id":"R2A1-REC","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/actionability_recovery_predicates.json","sha256":"a92355c257c95442a283d72f8b268811fe667ab3db2f57fbf8ebf1a3a1f70b98"},
+    {"pin_id":"R2A1-EXE","path":"09-experiments/scripts/vesta_r2a1_catalog_v2_charter.py","sha256":"54c86f26ddd77d2c9a11413bb8af4c4b2fa7942ca2de625885e8edd879afec3f"},
+    {"pin_id":"R2A1-AUD","path":"09-experiments/scripts/vesta_r2a1_independent_auditor.py","sha256":"792641b948e939f712ca68ad9625d84b6a077810de8d3fc0cbff38ee49ed3364"}
+  ],
+  "inherited_pin_rule": {
+    "source": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/pin_validation.json",
+    "expected_rows": 81,
+    "path_field": "resolved_path",
+    "science_contract_pin_id": "SCIENCE-CONTRACT",
+    "science_contract_resolved_path": "08-writing/研究考察报告v0.2.md"
+  },
+  "primary_register_path": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json",
+  "secondary_register_path": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/secondary_equivalence_register.json",
+  "template_schema_path": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/catalog_v2_action_schema.json",
+  "cost_model_path": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/cost_model_v2.json",
+  "recovery_predicates_path": "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/actionability_recovery_predicates.json",
+  "template_ids": [
+    "candidate_claim_pointer_partition_read_v2",
+    "candidate_stage_dependency_partition_read_v2",
+    "candidate_subject_object_binding_partition_read_v2",
+    "candidate_claim_source_type_partition_read_v2"
+  ],
+  "scope_freeze": {
+    "primary_pair_count": 39,
+    "secondary_pair_count": 8,
+    "primary_cross_template_expected_instances": 156,
+    "post_hoc_selection_forbidden": true,
+    "secondary_observations_allowed": false,
+    "secondary_merge_allowed": false,
+    "fifth_template_allowed": false
+  },
+  "materialization_protocol": {
+    "case_id_rule": "remove the R11-C- prefix from candidate_card_id",
+    "case_config_path_rule": "09-experiments/real_cases/{case_id}/case_config.json",
+    "evidence_claims_path_rule": "09-experiments/real_cases/{case_id}/evidence_claims.json",
+    "query_binding_payload": ["pair_id","candidate_card_id","qi","qj"],
+    "q_scope_payload": ["pair_id","candidate_card_id","qi","qj","case_config_sha256","evidence_claims_sha256"],
+    "source_pointer_binding_payload": "candidate-keyed exact artifact_id::record_id sets for qi and qj",
+    "candidate_bundle_rule": "resolve cti_node by candidate value, then every required_claim_id to one public claim row, and retain incident cti_edges",
+    "template_hit_rules": {
+      "candidate_claim_pointer_partition_read_v2": "nonempty required claim IDs and exact source pointers",
+      "candidate_stage_dependency_partition_read_v2": "nonempty registered stage and at least one incident dependency edge",
+      "candidate_subject_object_binding_partition_read_v2": "at least one subject or object binding in required public claim rows",
+      "candidate_claim_source_type_partition_read_v2": "at least one claim_type or source_type in required public claim rows"
+    },
+    "support_partition_rule": "qi hit only=>QI_ONLY; qj hit only=>QJ_ONLY; both=>BOTH; neither with complete readable bindings=>ZERO_HIT_LEGAL; otherwise MALFORMED",
+    "candidate_id_may_bind_query_but_may_not_determine_hit": true,
+    "not_applicable_allowed_only_for_missing_frozen_source_binding": true
+  },
+  "lineage_protocol": {
+    "artifact_fields": ["path","artifact_sha256","record_collection","record_id","record_content_sha256"],
+    "artifact_sha256_rule": "sha256 of exact file bytes",
+    "record_content_sha256_rule": "sha256 of canonical UTF-8 JSON for the uniquely addressed public record",
+    "node_record_id_rule": "cti_nodes::{node_id}",
+    "edge_record_id_rule": "cti_edges::{edge_id}",
+    "claim_record_id_rule": "evidence_claims::{claim_id}",
+    "all_required_claims_must_resolve_uniquely": true,
+    "all_lineage_records_independently_recomputed": true
+  },
+  "observation_seal": {
+    "canonicalization_rule": "recursive key sort; list deduplicate and sort by canonical bytes",
+    "observation_sha256_rule": "sha256(canonical observation record excluding observation_sha256)",
+    "action_instance_identity_fields": ["action_template_id","q_scope_hash","predicate_family_hash","source_pointer_binding_hash","query_binding_hash"],
+    "action_instance_id_rule": "sha256(canonical JSON list of identity fields)"
+  },
+  "control_policy": {
+    "emit_union_histogram_controls": false,
+    "control_file_still_required": true,
+    "control_only_if_emitted": true,
+    "control_may_be_sole_outcome": false
+  },
+  "claim_fences": {
+    "SAT_SETS_RESCORED": false,
+    "ACTIONABILITY_EVALUATED": false,
+    "PAIR_ACTIONABLE_COUNTED": false,
+    "CARD_PLANNING_ELIGIBLE_COUNTED": false,
+    "ACTIONABLE_MULTI_ACTION_COUNTED": false,
+    "R23_STARTED": false,
+    "R30_STARTED": false,
+    "R3_STARTED": false,
+    "R13_STARTED": false,
+    "R2E_STARTED": false,
+    "QUERY_EQUIVALENCE_MERGED": false,
+    "R21_GATE_REWRITTEN": false,
+    "R22_GATE_REWRITTEN": false,
+    "R2A1_CHARTER_REWRITTEN": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "immutable_ledger": {
+    "R12_GATE": "FAIL_NO_CERTIFIED_STOP",
+    "R21_GATE": "FAIL_NO_ACTIONABLE_DISTINCTION",
+    "R22_GATE": "DIAGNOSIS_COMPLETE",
+    "R2A1_GATE": "PASS_READY_FOR_R2A2_IMPLEMENTATION_CHARTER_COMPLETE",
+    "P33_GATE": "FAIL_NO_NONTRIVIAL_EFFECT"
+  },
+  "success_gate": {
+    "success_a_requires_all_g0_to_g5": true,
+    "n_malformed_required": 0,
+    "n_protocol_failure_required": 0,
+    "success_b_only_for_explicit_missing_frozen_source_bindings": true,
+    "readiness_gate": "PASS_READY_FOR_R23_SAT_SHRINKAGE_CHARTER",
+    "readiness_is_non_authorizing": true
+  }
+}

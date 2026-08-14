@@ -1,0 +1,1 @@
+{"green":{"pass":true,"returncode":0,"tests":12},"method":"RED_THEN_GREEN","red":{"expected_failure":"FileNotFoundError: vesta_pids_hi2_orthrus_shared_reconstruction_adapter.py","recorded_before_implementation":true,"returncode":1,"tests":0},"schema_version":"vesta.pids.hi2.tdd.v0.1"}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "vesta.x1.independent-block-incompleteness-census.v0.1",
+  "work_order": "vesta-x1-independent-block-incompleteness-census-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "RESULT_FIELDS_PRESENT_BEFORE_RUN": false,
+  "results_observed_before_freeze": false,
+  "inventory_scope": {
+    "registered_case_root": "09-experiments/real_cases",
+    "registered_case_glob": "C*/case_config.json",
+    "standalone_collection_root": "09-experiments/real_data/witfoo_precinct6/raw",
+    "standalone_rule": "paired incident JSON and GraphML not already represented by a registered case",
+    "phase1_historical_source_case_id": "R02"
+  },
+  "independent_block_rules": {
+    "IB-1": "DISTINCT_CAPTURE_OR_ATTACK_OR_COLLECTION_ID",
+    "IB-2": "NON_ALIAS_OF_PHASE1_R02_BLOCK",
+    "IB-3": "AUDITABLE_RAW_OR_PINNED_ARCHIVE",
+    "IB-4": "NO_RESULT_LOOKAHEAD"
+  },
+  "feasibility_rules": {
+    "T_PASS": ["T0", "T1", "T2", "T3", "T4"],
+    "M_PASS": ["M0", "M1", "M2", "M3", "M4"],
+    "ND_PASS": ["ND-1", "ND-2", "ND-3", "ND-4", "ND-5_PASS_OR_PARTIAL_DISCLOSED"]
+  },
+  "mask_selection_rule": "M_CRITICAL_EDGE_SYSTEMATIC_DROP on the lexicographically first registered critical support boundary; for standalone GraphML, the lexicographically first canonical edge; never retune after a probe",
+  "masking_operators": [
+    {"operator_id": "M_TIME_WINDOW_TRUNCATE", "primary_threat": true, "threat_story": "collector begins after or stops before a registered evidence interval", "parameters_domain": {"boundary": ["PREFIX", "SUFFIX"], "fraction": [0.1, 0.25, 0.5]}, "forbidden_adaptive_tuning": true, "determinism": "canonical timestamp then record id", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT"]},
+    {"operator_id": "M_EVENT_FAMILY_DROP", "primary_threat": true, "threat_story": "one registered sensor/event family is unavailable", "parameters_domain": {"family_rule": "registered literal family only"}, "forbidden_adaptive_tuning": true, "determinism": "exact family equality", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT"]},
+    {"operator_id": "M_HOST_OR_PARTITION_DROP", "primary_threat": true, "threat_story": "one host or collection partition is missing", "parameters_domain": {"partition_rule": "registered host/provider partition"}, "forbidden_adaptive_tuning": true, "determinism": "exact partition id", "applicable_block_types": ["ECAR", "WINDOWS_EVENT", "SOC_INCIDENT"]},
+    {"operator_id": "M_RETENTION_BOUNDARY_TRUNCATE", "primary_threat": true, "threat_story": "retention policy removes records beyond a fixed boundary", "parameters_domain": {"keep_fraction": [0.25, 0.5, 0.75]}, "forbidden_adaptive_tuning": true, "determinism": "canonical order prefix", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT", "SOC_INCIDENT"]},
+    {"operator_id": "M_FUSION_IRREVERSIBLE_ID", "primary_threat": true, "threat_story": "privacy or upstream fusion removes reversible entity identity", "parameters_domain": {"identity_class": ["PROCESS", "HOST", "ACCOUNT"]}, "forbidden_adaptive_tuning": true, "determinism": "registered one-way projection", "applicable_block_types": ["CDM", "PGDMP", "SOC_INCIDENT"]},
+    {"operator_id": "M_CRITICAL_EDGE_SYSTEMATIC_DROP", "primary_threat": true, "threat_story": "a sensor boundary systematically omits all records supporting one preregistered critical dependency", "parameters_domain": {"selection_rule": "lexicographically first registered critical support boundary"}, "forbidden_adaptive_tuning": true, "determinism": "case config then claim id; GraphML canonical edge fallback", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT", "SOC_INCIDENT"]},
+    {"operator_id": "M_COVERAGE_MANIFEST_MISMATCH", "primary_threat": true, "threat_story": "declared sensor coverage does not match materialized partitions", "parameters_domain": {"mismatch": ["DECLARED_NOT_MATERIALIZED", "MATERIALIZED_NOT_DECLARED"]}, "forbidden_adaptive_tuning": true, "determinism": "manifest set difference", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT", "SOC_INCIDENT"]},
+    {"operator_id": "M_RANDOM_EDGE_SUBSAMPLE", "primary_threat": false, "sensitivity_only": true, "threat_story": "non-systematic packet or record loss sensitivity", "parameters_domain": {"keep_probability": [0.5, 0.75, 0.9], "seeds": [11, 23, 37]}, "forbidden_adaptive_tuning": true, "determinism": "sha256(seed, edge-id)", "applicable_block_types": ["CDM", "PGDMP", "ECAR", "WINDOWS_EVENT", "SOC_INCIDENT"]}
+  ],
+  "hard_boundaries": {
+    "X1_RUNS_COMPARATIVE_ARMS": false,
+    "X1_COMPUTES_FALSE_EXCLUSION": false,
+    "X1_CLAIMS_SAFER_EXCLUSION": false,
+    "X1_CLAIMS_SUPERIORITY": false,
+    "X1_REWRITES_E2_OR_E4": false,
+    "X1_CHERRYPICKS_UNITS_TO_BREAK_A3": false,
+    "RELATED_QUERIES_COUNT_AS_BLOCKS": false,
+    "RANDOM_EDGE_DELETION_AS_PRIMARY_THREAT": false,
+    "C3_PLANNER_LEARNING": "NOT_AUTHORIZED",
+    "OBJECT_LEVEL_FALSE_COMPARABLE": "OUT_OF_SCOPE",
+    "EMPIRICAL_SAFETY_GAIN": "NOT_CLAIMED_BY_THIS_WO"
+  },
+  "entry_pins": [
+    {"pin_id": "E4X-PKT", "path": "08-writing/vesta-e4-truth-grounded-execution-review-packet-v0.1-20260803.md", "sha256": "a2c7cbd3598896e6c99ebecaee43069bf63c6450ffe3fc5526e5c92d4594c3b3"},
+    {"pin_id": "E4X-GOV", "path": "09-experiments/governance/gate2-vesta-e4-truth-grounded-execution-v0.1.json", "sha256": "22d8c2b3721d8ddc56c87f4fddf83a2fc3c6febfff04a44b43848bc78e09758b"},
+    {"pin_id": "E4X-SUM", "path": "09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/sha256sums.json", "sha256": "ea94a4faeab26098a011ac6c687407a6b63584c24ce3a707129c0bfd461976b2"},
+    {"pin_id": "E4X-ADJ", "path": "09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/trq_machine_adjudication.json", "sha256": "c93a587d2a3fdd206c9c73119bc6ae2f529e140b3b8830b1a697a8dda8a0cace"},
+    {"pin_id": "E4C-PKT", "path": "08-writing/vesta-e4-truth-grounded-charter-review-packet-v0.1-20260803.md", "sha256": "8c3e6a8fbd1caedb92390ca6bf6dcc283fb4d97c822eeefcfe29f77dfef80031"},
+    {"pin_id": "E4C-GOV", "path": "09-experiments/governance/gate2-vesta-e4-truth-grounded-charter-v0.1.json", "sha256": "de9f264683bf6c95ea4c64cf14fa02123f34fa78d504a232546beea302a69860"},
+    {"pin_id": "E2-PKT", "path": "08-writing/vesta-e2-comparative-execution-review-packet-v0.1-20260803.md", "sha256": "f3785d9d6c67bee6da75c12f6c167ceb55564cce9a691fac46ddb1e390707d85"},
+    {"pin_id": "E2-SUM", "path": "09-experiments/results/VESTA_E2_COMPARATIVE_EXECUTION_v0.1/sha256sums.json", "sha256": "401b7dba818bde572adaddbaadd61a817cfb0ead78beff127370dd50ad60192e"},
+    {"pin_id": "E3C2-LABELS", "path": "09-experiments/results/VESTA_E3C2_INDEPENDENT_EVALUATOR_v0.1/cell_labels.json", "sha256": "a6d46367f42aba382ffc81a78b6013f1b10498fd18d36c68610289a15a35056e"},
+    {"pin_id": "B9-UNITS", "path": "09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/unit_registry.json", "sha256": "da92364971c1ac32ec17cc344658a82baa391155829b9f5832ddc410b5996514"},
+    {"pin_id": "SCIENCE-CONTRACT", "path": "08-writing/研究考察报告v0.2.md", "sha256": "6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ]
+}

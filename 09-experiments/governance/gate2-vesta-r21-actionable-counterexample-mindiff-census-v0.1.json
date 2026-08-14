@@ -1,0 +1,68 @@
+{
+  "schema_version": "vesta.r21.actionable-counterexample-mindiff-census.v0.1",
+  "work_order": "vesta-r21-actionable-counterexample-mindiff-census-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "r12_card_set_mutation_allowed": false,
+  "alternative_merge_allowed": false,
+  "action_catalog_path": "09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/action_catalog.json",
+  "cost_model_path": "09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/cost_model.json",
+  "observable_vocabulary_path": "09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/observable_predicate_vocabulary.json",
+  "r12_direct_pins": [
+    {"pin_id":"R12-PKT","path":"08-writing/vesta-r12-closed-scope-certified-stop-execution-review-packet-v0.1-20260804.md","sha256":"c9136b589405e2702373c8f4d25842d96577d89b15f8fafdbe3f5dccd09349f9"},
+    {"pin_id":"R12-GOV","path":"09-experiments/governance/gate2-vesta-r12-closed-scope-certified-stop-execution-v0.1.json","sha256":"e0c7f26717bfc4a7b52ea0bbe624eaee42c1e436f911bebaba8bb864542c4648"},
+    {"pin_id":"R12-SUM","path":"09-experiments/results/VESTA_R12_CLOSED_SCOPE_CERTIFIED_STOP_EXECUTION_v0.1/sha256sums.json","sha256":"1e231cb281badda34c46e8caa2ee6aa80bc70af63d88f74e8e9858590ad91bed"},
+    {"pin_id":"R12-GATE","path":"09-experiments/results/VESTA_R12_CLOSED_SCOPE_CERTIFIED_STOP_EXECUTION_v0.1/r12_gate_decision.json","sha256":"f474297a3129c0e55afd70bfc89ee41414732452ed63f6822a050d32289f0e6e"},
+    {"pin_id":"R12-ADJ","path":"09-experiments/results/VESTA_R12_CLOSED_SCOPE_CERTIFIED_STOP_EXECUTION_v0.1/per_card_stop_adjudication.jsonl","sha256":"62f25479ae3c032c46e67ccbe8ba84d5e01e4a8c35afbf01586f2ee496d9b903"},
+    {"pin_id":"R12-SOL","path":"09-experiments/results/VESTA_R12_CLOSED_SCOPE_CERTIFIED_STOP_EXECUTION_v0.1/per_card_solver_witness_report.jsonl","sha256":"ae7c504aa58ebb136e3ed2edd72765290fefb6ac5be6d48cc82a5c7a333613fd"},
+    {"pin_id":"R12-VER","path":"09-experiments/scripts/vesta_r12_independent_verifier.py","sha256":"06e568483ca162cbe21b141bbab4878ddf6d9a7009876fc3eecc1df5d78f342c"},
+    {"pin_id":"R12-EXE","path":"09-experiments/scripts/vesta_r12_closed_scope_certified_stop_execution.py","sha256":"6c7254b9b1ac309ef0562f5c210e43c9067a4615337b3c4a8aa0caf893b04ed7"}
+  ],
+  "inherited_pin_sets": [
+    {"path":"09-experiments/governance/gate2-vesta-r12-closed-scope-certified-stop-execution-v0.1.json","field":"entry_pins","expected_count":9,"pin_source":"R12_INHERITED"},
+    {"path":"09-experiments/governance/gate2-vesta-r11-closed-scope-sufficiency-census-v0.1.json","field":"entry_pins","expected_count":42,"pin_source":"R11_INHERITED"}
+  ],
+  "corpus_law": {
+    "source": "R12-ADJ",
+    "required_card_count": 16,
+    "required_primary_failure": "ALTERNATIVE_REMAINS_SAT",
+    "required_stop_label": "STOP_NOT_ISSUED",
+    "sat_sets_must_match_r12_solver": true,
+    "card_replacement_forbidden": true,
+    "post_hoc_merge_forbidden": true
+  },
+  "conclusion_change_rule": {
+    "same_card_required": true,
+    "different_sealed_query_value_required": true,
+    "candidate_id_only_difference_is_not_conclusion_change": true,
+    "all_unordered_sat_pairs_are_enumerated": true
+  },
+  "actionability_rule": {
+    "multi_action_minimum": 2,
+    "requires_observable_mindiff": true,
+    "requires_distinct_candidate_outcome_partitions": true,
+    "requires_cost_difference_or_order_dependency": true,
+    "requires_realized_observation_to_shrink_r12_sat_set": true,
+    "truth_blind_required": true,
+    "mindiff_json_alone_is_not_success": true
+  },
+  "route_gate": {
+    "PASS_READY_FOR_R30_ORACLE_GAP_AUDIT": "N_ACTIONABLE_MULTI_ACTION >= 3",
+    "PARTIAL_ACTIONABLE_CORPUS": "N_ACTIONABLE_MULTI_ACTION + N_ACTIONABLE_SINGLE_ACTION >= 1",
+    "FAIL_NO_ACTIONABLE_DISTINCTION": "N_UNRESOLVABLE_UNDER_CATALOG + N_NO_KNOWN_DISTINGUISHING_ACTION == 16",
+    "fallback": "PARTIAL_MIXED_OR_FLAGGED",
+    "R30_AUTHORIZED_BY_THIS_RESULT": false
+  },
+  "claim_fences": {
+    "R12_FAIL_NO_CERTIFIED_STOP_UNCHANGED": true,
+    "P33_FAIL_NO_NONTRIVIAL_EFFECT_UNCHANGED": true,
+    "SUPERIORITY_AUTHORIZED": false,
+    "CERTIFIED_STOP_ISSUED": false,
+    "R13_STARTED": false,
+    "R30_STARTED": false,
+    "R3_PLANNER_STARTED": false,
+    "U_LINE_STARTED": false,
+    "COMMIT_PUSH_PR": false
+  }
+}

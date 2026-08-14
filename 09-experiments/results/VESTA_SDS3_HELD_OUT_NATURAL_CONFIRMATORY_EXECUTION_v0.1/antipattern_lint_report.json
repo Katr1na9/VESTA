@@ -1,0 +1,1 @@
+{"checks":{"applicability_not_primary":true,"fixture_not_natural":true,"no_auto_authorization":true,"no_closed_world":true,"single_denominator":true,"zero_hit_not_c3":true,"zero_sat_sentinel_not_uniqueness":true},"n_checks":7,"n_pass":7,"pass":true,"schema_version":"vesta.sds3.exec.antipattern-lint.v0.1"}

@@ -1,0 +1,1 @@
+{"green":{"exit_code":0,"tests":66},"red":{"exit_code":1,"expected_failure":"FileNotFoundError: vesta_sds3_cs1_natural_candidate_competition_semantics_audit_charter.py","recorded_before_implementation":true,"tests":0},"red_then_green":true,"schema_version":"vesta.sds3.cs1.tdd-evidence.v0.1"}

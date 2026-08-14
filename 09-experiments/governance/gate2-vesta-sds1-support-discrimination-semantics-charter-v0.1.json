@@ -1,0 +1,122 @@
+{
+  "schema_version":"vesta.sds1.governance.v0.1",
+  "work_order":"vesta-sds1-support-discrimination-semantics-charter-v0.1",
+  "system_name":"VESTA",
+  "frozen_at":"2026-08-04T00:00:00+08:00",
+  "results_observed_before_freeze":false,
+  "charter_only":true,
+  "scientific_target":"Define evidence-safe channels such that a sealed observation may imply not-q without post-hoc Catalog-v3, evaluator labels, or rewriting R2.3.",
+  "direct_pins":[
+    {"pin_id":"R23-PKT","path":"08-writing/vesta-r23-candidate-set-shrinkage-actionability-review-packet-v0.1-20260804.md","sha256":"60699d7e1ab2873d39103bc86cf7e32464e1df1da565b41c59b56a4808ab5f63"},
+    {"pin_id":"R23-GOV","path":"09-experiments/governance/gate2-vesta-r23-candidate-set-shrinkage-actionability-v0.1.json","sha256":"2d910391191318217cd2a1a2f16487fd4e047c372670ca32f27105c5c947c70b"},
+    {"pin_id":"R23-SUM","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/sha256sums.json","sha256":"15d0b185aa707917f825d9338393e0a12ea72ad8b7f160e356a2f7c21e900b51"},
+    {"pin_id":"R23-GATE","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/r23_gate_decision.json","sha256":"729a1816ba01c7002f356a1af207dc19eebea1effafcedaae79973cec94cfd4b"},
+    {"pin_id":"R23-H","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/h_hypothesis_adjudication.json","sha256":"775abbea21a82e1d792b87e43d7e481c8f7de36b8ea7ca65cd722d56e537713a"},
+    {"pin_id":"R23-PAIR","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/pair_label_histogram.json","sha256":"5e28744e2eeea5de45e23bfc1982df093f86ad5ce38e9642aafd703a60ee676b"},
+    {"pin_id":"R23-CARD","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/card_label_histogram.json","sha256":"1153e7d93ab89a0eff3af3eada616035d4ea222a6940e36ea4dd6a75541abc38"},
+    {"pin_id":"R23-PINS","path":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/pin_validation.json","sha256":"cdc967c19bf00e8aae1d3db1c965dfa0148e80a2ddbfa36e00faec22b4c70905"},
+    {"pin_id":"R23-EXE","path":"09-experiments/scripts/vesta_r23_candidate_set_shrinkage_actionability.py","sha256":"a8c446e0ea4fc71f1839d76c9ec08b65c9e3d719286139fd07857e8e2931af17"},
+    {"pin_id":"R23-AUD","path":"09-experiments/scripts/vesta_r23_independent_auditor.py","sha256":"9440343acfcb2153daff50bbb1ce69bcace850707b65248524a5ea0977e6e33a"},
+    {"pin_id":"R2A1-PRIMARY","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json","sha256":"51ca848b034b69a9f1410e7770296ca220890defdd877a744fecfd28a6e3d7f5"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"},
+    {"pin_id":"BC-QUERY-SCHEMA","path":"09-experiments/governance/gate2-s5b2-query-bc-schema-v0.1.json","sha256":"da777d36b9100d047311014db54a103f36d3c45474a6d35e45eccc2c010bc294"},
+    {"pin_id":"BC-GRAPH-SCHEMA","path":"09-experiments/governance/gate2-s5b3-graph-observable-bc-schema-v0.1.json","sha256":"f417bc63e3412ee3943ef1291e9c2f06186249eca64200af934b7a9a466cf9f1"},
+    {"pin_id":"BC-ADJ-SCHEMA","path":"09-experiments/governance/gate2-s5b4-adjacency-bc-schema-v0.1.json","sha256":"ff7363225a0cb992899472a6a44afb2ee072c08da74ae7f1d40ea191338e80eb"}
+  ],
+  "nested_pin_source":"09-experiments/results/VESTA_R23_CANDIDATE_SET_SHRINKAGE_ACTIONABILITY_v0.1/pin_validation.json",
+  "immutable_baseline":{
+    "R23_RESULT_IMMUTABLE":true,
+    "POSITIVE_PRESENCE_ONLY_BASELINE_PINNED":true,
+    "r23_h_result":"H_B_SUPPORTED",
+    "r23_observation_separated":156,
+    "r23_pair_distinguished_no_card_shrink":39,
+    "r23_cards_no_shrink":8
+  },
+  "allowed_effect_channels":[
+    {
+      "channel_id":"C1","name":"EXCLUSIVE_BINDING","priority":2,
+      "formal_rule":"Bind(e,q_i) AND Exclusive(e,Q) => for all j != i: NOT q_j",
+      "applicability":"A pre-registered exclusive relation binds one sealed evidence item to exactly one query value within an unchanged Q and scope.",
+      "authorized_sources":["SCHEMA_UNIQUE_KEY","REGISTERED_TYPE_CONSTRAINT","REGISTERED_TEMPORAL_EXCLUSIVITY_WINDOW","REGISTERED_ONE_TO_ONE_ENTITY_EVENT_BINDING"],
+      "required_refs":["query_ref","candidate_obligation_ref","sealed_observation_ref","exclusive_authority_ref","scope_ref"],
+      "failure_codes":["EXCL_NOT_REGISTERED","EXCL_BINDING_AMBIGUOUS","EXCL_SCOPE_WIDENED","EXCL_CANDIDATE_IDENTITY_USED_AS_ANSWER"]
+    },
+    {
+      "channel_id":"C2","name":"EXPLICIT_CONTRADICTION","priority":1,
+      "formal_rule":"PinnedObligation(q,O) AND Obs entails F AND RegisteredMutex(O,F) => NOT q",
+      "applicability":"Both the candidate obligation and contradiction rule predate the sealed observation outcome; entailment of F is independently replayable.",
+      "authorized_sources":["REGISTERED_MUTEX_RULE","REGISTERED_TYPE_CONTRADICTION","REGISTERED_TEMPORAL_CONTRADICTION","REGISTERED_DIRECTION_CONTRADICTION"],
+      "required_refs":["candidate_obligation_ref","sealed_observation_ref","entailed_fact_ref","contradiction_rule_ref","scope_ref"],
+      "failure_codes":["CONTRA_RULE_NOT_REGISTERED","CONTRA_OBLIGATION_NOT_PINNED","CONTRA_OBS_DOES_NOT_ENTALL_F","CONTRA_TRUTH_LEAK"]
+    },
+    {
+      "channel_id":"C3","name":"BC_AUTHORIZED_REQUIRED_ABSENCE","priority":4,
+      "formal_rule":"Required(q,r) AND BC(scope,r) AND NOT Observed(r) => NOT q",
+      "applicability":"Absence has force only under a valid, hash-pinned, query-scoped bounded-completeness certificate for evidence class r.",
+      "authorized_sources":["PINNED_QUERY_BC_CERTIFICATE","PINNED_GRAPH_OBSERVABLE_BC_CERTIFICATE","PINNED_ADJACENCY_BC_CERTIFICATE"],
+      "required_refs":["candidate_obligation_ref","required_evidence_class_ref","bc_certificate_ref","coverage_manifest_ref","sealed_zero_hit_observation_ref","scope_ref"],
+      "failure_codes":["ABS_NO_BC","ABS_REQUIRED_NOT_PINNED","ABS_SCOPE_NOT_EXHAUSTIVE","ABS_ZERO_HIT_SMUGGLED_AS_EXCLUSION"]
+    },
+    {
+      "channel_id":"C4","name":"NONTRANSFERABLE_SUPPORT","priority":3,
+      "formal_rule":"Support(e,q_i) does not imply Support(e,q_j) when a pre-registered binding limit blocks transfer",
+      "applicability":"A positive observation may support only its bound candidate; failure of another candidate still requires its own pinned positive obligation under the same registered non-transfer rule.",
+      "authorized_sources":["CLAIM_ID_BINDING","STAGE_BINDING","ENTITY_BINDING","TIME_BINDING","SOURCE_POINTER_BINDING"],
+      "required_refs":["candidate_obligation_ref","sealed_observation_ref","nontransfer_rule_ref","binding_limit_ref","scope_ref"],
+      "failure_codes":["NT_BINDING_MISSING","NT_SUPPORT_STILL_SHAREABLE_UNDER_RULE","NT_USED_TO_ENCODE_EVALUATOR_PREFERENCE"]
+    }
+  ],
+  "no_effect_rules":[
+    "PAYLOAD_DIFFERENCE_ALONE","SOURCE_POINTER_DIFFERENCE_ALONE","OBS_SEPARATED_ALONE","BOTH_ASYMMETRY_ALONE","ZERO_HIT_WITHOUT_BC"
+  ],
+  "forbidden_rules":["RULE_CREATED_FROM_EVALUATOR_LABEL","RULE_CREATED_FROM_FINAL_SAT_TAG","RULE_CREATED_FROM_ATTACK_CLASS_LABEL"],
+  "query_equivalence_pairs":"UNTOUCHED",
+  "audit_chain":{
+    "required_order":["candidate_id","frozen_obligation_ref","sealed_observation_ref","sealed_observation_sha256","registered_discrimination_rule_id","channel","authority_or_bc_justification","unsat_result"],
+    "missing_link_effect":"NO_SHRINKAGE_OR_ACTIONABILITY_CREDIT"
+  },
+  "bounded_completeness":{
+    "default_status":"NO_BC_NO_NEGATIVE_FORCE",
+    "silent_completeness_forbidden":true,
+    "accepted_certificate_schema_pins":["BC-QUERY-SCHEMA","BC-GRAPH-SCHEMA","BC-ADJ-SCHEMA"],
+    "required_scope_dimensions":["corpus","partition","query","evidence_class","time_window","event_family","direction","depth"],
+    "required_integrity_refs":["coverage_manifest_sha256","query_definition_sha256","implementation_sha256","scan_log_sha256","result_sha256"]
+  },
+  "corpus_split":{
+    "diagnostic_pair_source":"R2A1-PRIMARY",
+    "diagnostic_expected_pairs":39,
+    "diagnostic_role":["REQUIREMENT_MINING","SDS2_DRY_DEBUG_ONLY"],
+    "diagnostic_is_confirmatory_denominator":false,
+    "confirmatory_set":"PLACEHOLDER_REQUIRES_SDS3_CHARTER",
+    "confirmatory_status":"UNEVALUATED",
+    "post_hoc_move_diagnostic_to_confirmatory":"PROTOCOL_FAIL"
+  },
+  "sds2_exit_predicates":[
+    "RULES_IMPLEMENTABLE_TRUTH_BLIND","BINDINGS_RECOMPUTABLE_FROM_PUBLIC_BYTES","BC_CERTIFICATES_VALIDATE_WHEN_CLAIMED","INDEPENDENT_VERIFIER_PASS","SAT_SETS_RESCORED_FALSE"
+  ],
+  "sds3_exit_predicates":{
+    "status":"UNEVALUATED",
+    "confirmatory_card_shrink_gt_zero":"MAY_REQUEST_R13_CHARTER",
+    "confirmatory_actionable_multi_action_gt_zero":"MAY_REQUEST_R30_CHARTER",
+    "both_zero":"SDS_HYPOTHESIS_FAIL_IN_SEPARATE_WORK_ORDER",
+    "diagnostic_only_shrink":"NOT_CONFIRMATORY_SUCCESS"
+  },
+  "claim_ledger":{
+    "R1.2":"FAIL_NO_CERTIFIED_STOP; ALTERNATIVE_REMAINS_SAT x16",
+    "R2.1":"FAIL_NO_ACTIONABLE_DISTINCTION; delta_struct=47; delta_actionable=0",
+    "R2.2":"AGGREGATION_GAP_DIAGNOSIS; EQUIV=8 untouched",
+    "R2A.1/R2A.2":"CATALOG_V2_INTERFACE_LINEAGE_ESTABLISHED; BOTH=156",
+    "R2.3":"OBS_SEPARATED=156; DISTINGUISHED_NO_SHRINK=39; N_CARDS_SHRINK=0; H_B_SUPPORTED",
+    "P3.3":"FAIL"
+  },
+  "fences":{
+    "EXECUTION_PERFORMED":false,"RULES_FIRED_ON_CORPUS":false,"SAT_SETS_RESCORED":false,"CARD_SHRINK_SCORED":false,
+    "CATALOG_V3_STARTED":false,"R13_STARTED":false,"R30_STARTED":false,"R3_STARTED":false,"R2E_STARTED":false,
+    "QUERY_EQUIVALENCE_MERGED":false,"R23_GATE_REWRITTEN":false,"R21_GATE_REWRITTEN":false,
+    "POST_HOC_RULE_FITTED_TO_39_PAIRS":false,"SUPERIORITY_AUTHORIZED":false,"COMMIT_PUSH_PR":false
+  },
+  "authorization":{
+    "SDS2_AUTHORIZED_BY_THIS_RESULT":false,"SDS3_AUTHORIZED_BY_THIS_RESULT":false,
+    "R13_AUTHORIZED_BY_THIS_RESULT":false,"R30_AUTHORIZED_BY_THIS_RESULT":false
+  }
+}

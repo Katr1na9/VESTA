@@ -1,0 +1,1 @@
+{"mutation_forbidden":true,"protected_fields":["cost_counters","focal_triggers","ht2_batch_input","raw_hypotheses","raw_slots","selected_subgraph","stage_status","trace_proposals"],"status":"FROZEN"}

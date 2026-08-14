@@ -1,0 +1,1 @@
+{"ONE_CAPTURE_ONE_BLOCK_FIXED_BEFORE_CAPTURE":true,"partition_rule":"ALL_EVENTS_FROM_THE_SINGLE_AUTHORIZED_CAPTURE_ATTEMPT_FORM_ONE_BLOCK","protocol_id":"VESTA-SDS3-U5-ONE-CAPTURE-ONE-BLOCK-v1","reserved_unit_id":"SDS3U5-ESAWARE-CTRL-BLOCK-0001","schema_version":"vesta.sds3.u5.block-partition.v0.1","split_merge_recut_rename_reregister_after_observation":"FORBIDDEN"}

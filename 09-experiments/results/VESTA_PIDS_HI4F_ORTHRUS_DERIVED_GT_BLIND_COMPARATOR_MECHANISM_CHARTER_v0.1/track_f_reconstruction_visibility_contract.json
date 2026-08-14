@@ -1,0 +1,1 @@
+{"allowed_registry":"track_f_allowed_input_registry.json","evaluator_visible_f0_f7":false,"forbidden_registry":"track_f_forbidden_input_registry.json","ground_truth_visible_f0_f7":false,"official_orthrus":false,"schema_version":"vesta.pids.hi4f.v0.1","status":"FROZEN","system_id":"ORTHRUS-DERIVED-GT-BLIND-COMPARATOR","track_n_private_state_visible":false}

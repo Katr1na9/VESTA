@@ -1,0 +1,92 @@
+{
+  "schema_version": "vesta.r21.action-catalog.v0.1",
+  "catalog_id": "VESTA-R21-READONLY-ACTIONS-v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "catalog_role": "truth-blind deterministic read-only access units",
+  "actions": [
+    {
+      "action_id": "anchor_terminal_direct_slice",
+      "applicable_readiness": ["QUERY_LEVEL_READY"],
+      "required_sources": ["B9_UNIT_REGISTRY", "P_CDM_RAW_EDGE_INDEX"],
+      "observation_rule": "filter the pinned window for source_entity_uuid=seed and destination_entity_uuid=terminal; return canonical direct event UUID/type/time tuples and whether the registered anchor UUID is among them",
+      "observable_predicate_ids": ["Q.ANCHOR_EVENT_UUID", "Q.DIRECT_EVENT_UUID_SET", "Q.EVENT_FAMILY_SET", "Q.TIME_INTERVAL", "Q.SEED_TERMINAL_BINDING"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "source_subject_binding_check",
+      "applicable_readiness": ["QUERY_LEVEL_READY", "COMPONENT_LEVEL_READY"],
+      "required_sources": ["P_CDM_RAW_EDGE_INDEX_OR_PINNED_EVIDENCE_CLAIMS"],
+      "observation_rule": "return canonical source/destination bindings for query direct rows or canonical subject/object bindings for each registered component claim",
+      "observable_predicate_ids": ["Q.SEED_TERMINAL_BINDING", "C.SUBJECT_BINDING_SET", "C.OBJECT_BINDING_SET"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "event_family_index_enumeration",
+      "applicable_readiness": ["QUERY_LEVEL_READY", "COMPONENT_LEVEL_READY"],
+      "required_sources": ["P_CDM_RAW_EDGE_INDEX_OR_PINNED_EVIDENCE_CLAIMS"],
+      "observation_rule": "return a canonical histogram of direct CDM event types or registered claim/source types",
+      "observable_predicate_ids": ["Q.EVENT_FAMILY_SET", "C.CLAIM_TYPE_SET", "C.SOURCE_TYPE_SET"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "time_window_neighborhood",
+      "applicable_readiness": ["QUERY_LEVEL_READY"],
+      "required_sources": ["B9_UNIT_REGISTRY", "P_CDM_RAW_EDGE_INDEX"],
+      "observation_rule": "return canonical rows incident to seed or terminal inside the frozen query window without changing the window",
+      "observable_predicate_ids": ["Q.TIME_INTERVAL", "Q.NEIGHBOR_EVENT_UUID_SET", "Q.EVENT_FAMILY_SET"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "registered_component_claim_partition_read",
+      "applicable_readiness": ["COMPONENT_LEVEL_READY"],
+      "required_sources": ["PINNED_REAL_CASE_CONFIG", "PINNED_EVIDENCE_CLAIMS"],
+      "observation_rule": "return every registered critical component, its required claim IDs, and the exact matching public claim records",
+      "observable_predicate_ids": ["C.REQUIRED_CLAIM_ID_SET", "C.STAGE", "C.SOURCE_POINTER_SET", "C.DEPENDENCY_RELATION"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "bounded_path_slice",
+      "applicable_readiness": ["QUERY_LEVEL_READY", "COMPONENT_LEVEL_READY"],
+      "required_sources": ["P_CDM_RAW_EDGE_INDEX_OR_PINNED_CASE_GRAPH"],
+      "observation_rule": "return the complete registered depth-at-most-two query slice or the registered component dependency edges; never widen the frozen scope",
+      "observable_predicate_ids": ["Q.DEPENDENCY_RELATION", "Q.DIRECT_EVENT_UUID_SET", "Q.VIA_MEDIATOR_SET", "C.DEPENDENCY_RELATION"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "raw_archive_vs_sidecar_parse_layer",
+      "applicable_readiness": ["QUERY_LEVEL_READY"],
+      "required_sources": ["P_CDM_RAW_EDGE_INDEX", "PINNED_SIDECAR_MANIFEST"],
+      "observation_rule": "report parse-layer availability and exact event UUID overlap only; sidecar absence has no exclusion authority",
+      "observable_predicate_ids": ["Q.PARSE_LAYER_MEMBERSHIP"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "alias_registry_section_read",
+      "applicable_readiness": ["QUERY_LEVEL_READY"],
+      "required_sources": ["PINNED_ALIAS_REGISTRY"],
+      "observation_rule": "return only exact one-to-one registered aliases relevant to query entities; ambiguous or unmapped rows remain non-comparable",
+      "observable_predicate_ids": ["Q.ALIAS_CLASS"],
+      "read_only": true,
+      "deterministic": true
+    },
+    {
+      "action_id": "retention_shard_read",
+      "applicable_readiness": ["QUERY_LEVEL_READY", "COMPONENT_LEVEL_READY"],
+      "required_sources": ["REGISTERED_RETENTION_SHARD"],
+      "observation_rule": "read one separately registered immutable shard; unavailable when no shard binding is frozen for the card",
+      "observable_predicate_ids": ["Q.RETENTION_SHARD_MEMBERSHIP", "C.RETENTION_SHARD_MEMBERSHIP"],
+      "read_only": true,
+      "deterministic": true
+    }
+  ],
+  "unavailable_action_rule": "missing frozen source binding makes an action infeasible, never silently empty and never exclusionary",
+  "equivalence_rule": "flag only; no candidate merge is permitted in R2.1"
+}

@@ -1,0 +1,1 @@
+{"command":"python -m unittest POSTRI-QR POSTRI-CIM RI2 Q2 POST-RI-stack U4 ISO-v0.2 suites","elapsed_seconds":2.164,"returncode":0,"schema_version":"vesta.sds3.postri-qr.test-report.v0.1","status":"PASS","tests_passed":82}

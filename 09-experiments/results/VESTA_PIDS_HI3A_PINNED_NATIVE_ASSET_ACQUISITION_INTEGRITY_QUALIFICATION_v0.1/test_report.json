@@ -1,0 +1,1 @@
+{"errors":0,"failed":0,"passed":22,"schema_version":"vesta.pids.hi3a.test-report.v0.1","status":"PASS_BEFORE_PROCESS_FAILURE","test_file":"09-experiments/tests/test_vesta_pids_hi3a_native_asset_acquisition_integrity.py","test_scope":"HI3A acquisition helper unit tests T1-T22"}

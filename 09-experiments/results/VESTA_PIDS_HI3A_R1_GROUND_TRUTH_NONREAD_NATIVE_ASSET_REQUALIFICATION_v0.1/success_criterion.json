@@ -1,0 +1,1 @@
+{"SUCCESS_CRITERION":"SUCCESS-A","all_gates_pass":true,"gate":"PASS_NATIVE_ASSETS_REQUALIFIED_READY_FOR_HI3R_REQUEST","gates":{"HI3A-R1-G0":true,"HI3A-R1-G1":true,"HI3A-R1-G2":true,"HI3A-R1-G3":true,"HI3A-R1-G4":true,"HI3A-R1-G5":true,"HI3A-R1-G6":true,"HI3A-R1-G7":true},"schema_version":"vesta.pids.hi3a-r1.success-criterion.v0.1"}

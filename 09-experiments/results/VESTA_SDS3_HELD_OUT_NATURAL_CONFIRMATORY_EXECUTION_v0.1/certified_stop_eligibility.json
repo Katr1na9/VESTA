@@ -1,0 +1,1 @@
+{"CERTIFIED_STOP_ELIGIBLE":false,"paper_level_stop_issued":false,"predicates":{"all_registered_alternatives_unsat":false,"base_sat":"NOT_EVALUABLE","domain_exhaustive_or_solver_complete":false,"no_unknown_timeout_scope_or_authority_defect":false,"support_sat":"NOT_EVALUABLE","unique_candidate":false},"schema_version":"vesta.sds3.exec.certified-stop.v0.1"}

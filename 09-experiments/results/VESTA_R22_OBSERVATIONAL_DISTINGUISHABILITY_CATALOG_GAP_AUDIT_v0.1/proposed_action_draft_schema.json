@@ -1,0 +1,21 @@
+{
+  "schema_version": "vesta.r22.proposed-action-draft-schema.v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "required_fields": [
+    "draft_action_id",
+    "pair_id",
+    "public_input_pin_paths",
+    "deterministic_read_rule",
+    "observable_predicate_ids",
+    "outcome_partition_schema",
+    "cost_units",
+    "truth_blind_lint_status",
+    "authorized_for_execution"
+  ],
+  "cost_units_type": "positive_integer_registered_read_cost_unit",
+  "authorized_for_execution_must_equal": false,
+  "eligible_final_label": "DISTINGUISHING_ACTION_FEASIBLE_WITH_COST",
+  "draft_counted_as_actionable": false,
+  "post_hoc_catalog_execution_forbidden": true
+}

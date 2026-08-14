@@ -1,0 +1,1 @@
+{"green":{"returncode":0,"tests":8,"u3_real_capture_invoked_by_tests":false},"method":"RED_THEN_GREEN","pass":true,"red":{"expected_failure":"FileNotFoundError: vesta_sds3_u3_post_ri_held_out_controlled_naturalistic_capture.py absent","ran_tests":0,"recorded_before_implementation":true,"returncode":1},"schema_version":"vesta.sds3.u3-tdd-evidence.v0.1"}

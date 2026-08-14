@@ -1,0 +1,1 @@
+{"command":["wsl.exe","--install","--distribution","Ubuntu-22.04","--no-launch"],"elevated_process_requested":false,"exit_code":0,"mutation":true,"network":true,"status":"PASS","stderr_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","stdout_sha256":"52659eb36277bfd7961c122afd950af99c70e1e2c5b312d870123a69f394bafa"}

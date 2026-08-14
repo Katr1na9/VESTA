@@ -1,0 +1,80 @@
+{
+  "schema_version": "vesta-pids-ne3-entry-pin-validation-v0.1",
+  "validated_at": "2026-08-11T09:40:03.9266086+08:00",
+  "status": "MATCH",
+  "checks": [
+    {
+      "name": "NE2-R2 gate",
+      "path": "09-experiments/results/VESTA_PIDS_NE2_R2_TRACK_N_OFFICIAL_UBUNTU2204_WSL_ENVIRONMENT_PROVISIONING_AND_READINESS_RETRY_v0.1/vesta_pids_ne2r2_gate_decision.json",
+      "expected_sha256": "0e2714d30864a455d885decff1cffa963bd8c99f69952f62f2ea6931cd5e8f89",
+      "actual_sha256": "0e2714d30864a455d885decff1cffa963bd8c99f69952f62f2ea6931cd5e8f89",
+      "match": true
+    },
+    {
+      "name": "NE2-R2 sums",
+      "path": "09-experiments/results/VESTA_PIDS_NE2_R2_TRACK_N_OFFICIAL_UBUNTU2204_WSL_ENVIRONMENT_PROVISIONING_AND_READINESS_RETRY_v0.1/sha256sums.json",
+      "expected_sha256": "c7b46bb0c93ea4b79b11258e3dcebc697b18247301d585bcd799de6372a91190",
+      "actual_sha256": "c7b46bb0c93ea4b79b11258e3dcebc697b18247301d585bcd799de6372a91190",
+      "match": true
+    },
+    {
+      "name": "NE2-R2 target",
+      "path": "09-experiments/results/VESTA_PIDS_NE2_R2_TRACK_N_OFFICIAL_UBUNTU2204_WSL_ENVIRONMENT_PROVISIONING_AND_READINESS_RETRY_v0.1/track_n_target_environment_identity.json",
+      "expected_sha256": "52fd9fd525a0bceda229d64efdf35db305cc42265b49eef7bfb48d0746aece08",
+      "actual_sha256": "52fd9fd525a0bceda229d64efdf35db305cc42265b49eef7bfb48d0746aece08",
+      "match": true
+    },
+    {
+      "name": "NE2-R2 census",
+      "path": "09-experiments/results/VESTA_PIDS_NE2_R2_TRACK_N_OFFICIAL_UBUNTU2204_WSL_ENVIRONMENT_PROVISIONING_AND_READINESS_RETRY_v0.1/required_stack_satisfaction_census.json",
+      "expected_sha256": "eadf79708eb4b063ddb684dba48ae2da753ec895690f3d50bfc403e307fe3a80",
+      "actual_sha256": "eadf79708eb4b063ddb684dba48ae2da753ec895690f3d50bfc403e307fe3a80",
+      "match": true
+    },
+    {
+      "name": "TO1 gate",
+      "path": "09-experiments/results/VESTA_PIDS_TO1_TRACK_O_CADETS_E3_NATURAL_RUNTIME_EXECUTABLE_QUALIFICATION_v0.1/vesta_pids_to1_gate_decision.json",
+      "expected_sha256": "4291ac09eba2a3893ec1a311e28c63373f3edcd01773ade399f676e060a7da13",
+      "actual_sha256": "4291ac09eba2a3893ec1a311e28c63373f3edcd01773ade399f676e060a7da13",
+      "match": true
+    },
+    {
+      "name": "NB1 gate",
+      "path": "09-experiments/results/VESTA_PIDS_NB1_CADETS_E3_NATURAL_COMMON_CORPUS_PROTOCOL_BRIDGE_v0.1/vesta_pids_nb1_gate_decision.json",
+      "expected_sha256": "fa162d056db1c477413615326e537acfe972147900aa3d693e14bf5995e0583e",
+      "actual_sha256": "fa162d056db1c477413615326e537acfe972147900aa3d693e14bf5995e0583e",
+      "match": true
+    },
+    {
+      "name": "HI3R official command",
+      "path": "09-experiments/results/VESTA_PIDS_HI3R_FULL_NATIVE_ORTHRUS_BASELINE_REPRODUCTION_REPLAY_v0.1/frozen_native_commands.json",
+      "expected_sha256": "6882e8cb8ee3b262e5f975fd311c3f68bef148accee393015757cb0e716dd982",
+      "actual_sha256": "6882e8cb8ee3b262e5f975fd311c3f68bef148accee393015757cb0e716dd982",
+      "match": true
+    },
+    {
+      "name": "research contract v0.2",
+      "path": "08-writing/研究考察报告v0.2.md",
+      "expected_sha256": "6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4",
+      "actual_sha256": "6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4",
+      "match": true
+    }
+  ],
+  "archive_sha256_checks": [
+    {
+      "name": "ta1-cadets-e3-official.json.tar.gz",
+      "sha256": "e2a81cb467a3097ba09ebea60db47b2250bd2bb9413b562ed397a41fc871911e",
+      "match": true
+    },
+    {
+      "name": "ta1-cadets-e3-official-1.json.tar.gz",
+      "sha256": "fb5258950521fc0fec6f503480ee690cc779dffd19793cf87e1d62c461f9686e",
+      "match": true
+    },
+    {
+      "name": "ta1-cadets-e3-official-2.json.tar.gz",
+      "sha256": "8d2f090d372cfb0d21bfb72dba6824884ce7870b5c8d24df34e9081b9b09c793",
+      "match": true
+    }
+  ]
+}

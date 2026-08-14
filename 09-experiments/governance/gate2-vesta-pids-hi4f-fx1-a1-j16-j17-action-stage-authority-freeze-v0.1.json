@@ -1,0 +1,58 @@
+{
+  "schema_version": "v0.1",
+  "work_order": "vesta-pids-hi4f-fx1-a1-j16-j17-action-stage-authority-freeze-v0.1",
+  "system_name": "VESTA",
+  "authorized_for_this_work_order_only": true,
+  "governance_frozen_at": "2026-08-07T00:00:00+08:00",
+  "entry_evidence_inspected_before_freeze": true,
+  "authority_objects_written_before_freeze": false,
+  "future_runtime_outcomes_observed_before_freeze": false,
+  "AUTHORITY_CLASS": "OWNER_POST_HOC_CLARIFICATION_FOR_FUTURE_EXECUTION_ONLY",
+  "HISTORICAL_FIXTURES_IMMUTABLE": true,
+  "HISTORICAL_EXPECTATIONS_IMMUTABLE": true,
+  "NO_HISTORICAL_INTENT_RETROACTIVE_CLAIM": true,
+  "J16_NEW_AUTHORITY_ALLOWED": true,
+  "J17_NEW_AUTHORITY_ALLOWED": true,
+  "J16_AUTHORIZED_DECISION": {
+    "source_object_class": "C1_CANONICAL_DERIVED_HT2_REQUEST",
+    "test_object_class": "DERIVED_HT2_REQUEST_TEST_MUTANT",
+    "mutation_stage": "HT2_BOUNDARY_PRE_INVOCATION",
+    "mutation_type": "APPEND_INVALID_REQUESTED_OPERATION",
+    "target_field_path": "$.requested_operations",
+    "invalid_operation_appended": "COMPILE_ATTACK_PATHS"
+  },
+  "J17_AUTHORIZED_DECISION": {
+    "source_object_class": "C1_CANONICAL_DERIVED_HT2_REQUEST",
+    "test_object_class": "DERIVED_HT2_REQUEST_TEST_MUTANT",
+    "injection_stage": "HT2_BOUNDARY_PRE_INVOCATION",
+    "injection_type": "ADD_UNKNOWN_TOP_LEVEL_FIELD",
+    "target_field_path": "$.fx1_unknown_boundary_field",
+    "injected_value": "SYNTHETIC_UNKNOWN_FIELD_SENTINEL_v1"
+  },
+  "TRACK_F_RUNTIME": "FORBIDDEN",
+  "C1_LIVE_RUNTIME": "FORBIDDEN",
+  "HT2_RUNTIME": "FORBIDDEN",
+  "FIXTURE_MATERIALIZATION": "FORBIDDEN",
+  "F7": "FORBIDDEN",
+  "F8": "FORBIDDEN",
+  "NATURAL_DATA": "FORBIDDEN",
+  "CADETS_E3": "FORBIDDEN",
+  "GROUND_TRUTH": "FORBIDDEN",
+  "U5": "FORBIDDEN",
+  "RESULT_CONDITIONED_AUTHORITY_CHANGE": "FORBIDDEN",
+  "FUTURE_RUNTIME_CONDITIONED_AUTHORITY_CHANGE": "FORBIDDEN",
+  "AUTHORITY_REOPEN_AFTER_FUTURE_EXECUTION": "FORBIDDEN_WITHOUT_NEW_WO",
+  "downstream_fences": {
+    "HI4F_FX1_R_AUTO_AUTHORIZATION": "FORBIDDEN",
+    "HI4F_T_R2_REQUESTABILITY": "FORBIDDEN",
+    "NATURAL_READINESS": "FORBIDDEN",
+    "HA1_HM1_HB_REQUESTABILITY": "FORBIDDEN"
+  },
+  "git_policy": {
+    "stage": false,
+    "commit": false,
+    "push": false,
+    "pull_request": false,
+    "preserve_preexisting_dirty_worktree": true
+  }
+}

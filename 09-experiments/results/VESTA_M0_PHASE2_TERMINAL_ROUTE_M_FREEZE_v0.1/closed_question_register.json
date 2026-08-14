@@ -1,0 +1,26 @@
+{
+  "schema_version": "vesta.m0.closed-question.v0.1",
+  "closed_question_id": "PHASE2_CRITICAL_EDGE_SYSTEMATIC_DROP",
+  "operator": "M_CRITICAL_EDGE_SYSTEMATIC_DROP",
+  "terminal_adjudication": {
+    "phase": "X.3",
+    "scientific_case": "B",
+    "xtrq1": "NOT_SUPPORTED_TRIVIAL",
+    "interpretation": "The apparent safety difference was explained by universal no-authority retention and did not establish a non-trivial decision advantage."
+  },
+  "e4_complement": {
+    "trq3": "NOT_SUPPORTED",
+    "scope": "friendly complete evaluator-world",
+    "interpretation": "A3 and A4 had equal factual correctness on the registered complete world."
+  },
+  "forbidden_continuations": [
+    "MORE_BLOCKS_SAME_THREAT",
+    "MASK_RETUNE",
+    "TRIVIALITY_EDIT",
+    "AGGREGATION_RESCUE",
+    "CASE_B_RELABEL_AS_WIN"
+  ],
+  "status": "TERMINAL",
+  "new_comparative_arms_executed": false,
+  "new_masks_introduced": false
+}

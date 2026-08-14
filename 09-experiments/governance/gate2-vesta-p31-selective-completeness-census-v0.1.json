@@ -1,0 +1,98 @@
+{
+  "schema_version": "vesta.p31.selective-completeness-census.v0.1",
+  "work_order": "vesta-p31-selective-completeness-census-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "census_only": true,
+  "results_observed_before_freeze": false,
+  "question": "When one analysis task contains multiple alternative claims with distinct preregistered scope contracts, can a content-agnostic incompleteness operator break exclusion authority for PHI_SAT while leaving PHI_UNSAT's completeness witness intact?",
+  "closed_question_awareness": {
+    "PHASE2_CRITICAL_EDGE_SYSTEMATIC_DROP": "TERMINAL",
+    "x3_case_b": "IMMUTABLE_TERMINAL_NEGATIVE_CONTEXT",
+    "primary_operator_reopened": false
+  },
+  "external_threat_motivation_freeze": {
+    "why_selective_loss_arises": "Collection pipelines commonly route high-volume or low-latency telemetry to a short-retention hot shard while independently sealing audit receipts or enumerated query slices in a longer-retention shard. Rotation, quota exhaustion, shard outage, or tier-specific archival failure can remove one shard without corrupting the other.",
+    "why_scopes_differ": "A single investigation can contain a positive support claim whose authority depends on a hot support scope and a distinct negative alternative whose exclusion depends on a sealed, independently enumerable audit scope. Their coverage authority is query-scoped rather than inherited from the whole capture.",
+    "real_fault_mapping": "M_RETENTION_SHARD_SELECTIVE_LOSS models deterministic failure of the HOT_SUPPORT retention shard while the SEALED_ENUMERABLE_AUDIT shard and its closure commitment remain intact.",
+    "not_to_beat_a3": true,
+    "all_structurally_eligible_blocks_enter": true,
+    "post_hoc_block_dropping": "FORBIDDEN",
+    "distinct_from_x3": "X.3 removed the same registered critical boundary used by both alternatives. P3.1 instead audits two preregistered, disjoint scope contracts and asks only whether selective authority separation is structurally feasible."
+  },
+  "candidate_inventory": {
+    "source": "X1-QUAL intersect X2 registered strata",
+    "include_rule": "Every X1 QUALIFYING block appearing in either frozen X2 stratum",
+    "expected_count": 12,
+    "primary_secondary_pooled": false,
+    "query_counts_independent_attacks": false
+  },
+  "scope_contract_protocol": {
+    "object_order": "ascending lexical registered_support_id from the pinned X3 finite family/world schema",
+    "minimum_registered_support_objects": 2,
+    "PHI_SAT": {
+      "scope_id": "HOT_SUPPORT_SCOPE",
+      "membership_rule": "lexicographically first registered support object",
+      "claim": "the registered hot-scope support object is present",
+      "truth_requirement_in_W": "SAT",
+      "authority_premise": "the hot-shard manifest covers and returns its one registered member"
+    },
+    "PHI_UNSAT": {
+      "scope_id": "SEALED_ENUMERABLE_AUDIT_SCOPE",
+      "membership_rule": "all remaining registered support objects after the first, requiring at least one member",
+      "claim": "all registered sealed-audit-scope support objects are absent",
+      "truth_requirement_in_W": "UNSAT because at least one enumerated member is present",
+      "completeness_premise": "finite domain, closure commitment, and exact returned-set commitment for the sealed audit scope"
+    },
+    "scope_contracts_must_differ": true,
+    "scope_members_must_be_disjoint": true,
+    "same_bc_object_shared": false,
+    "separability_rationale": "distinct retention shard plus distinct sealed enumerable query scope"
+  },
+  "mask_operator_freeze": {
+    "operator_id": "M_RETENTION_SHARD_SELECTIVE_LOSS",
+    "operator_class": "CONTENT_AGNOSTIC_SCOPE_FAILURE",
+    "selection_rule": "remove every object whose preregistered scope tag is HOT_SUPPORT_SCOPE; do not inspect object content, truth label, A3/A4 output, or consequence",
+    "breaks": ["PHI_SAT hot-shard coverage premise", "PHI_SAT returned-set authority"],
+    "preserves": ["PHI_UNSAT sealed-domain membership", "PHI_UNSAT closure commitment", "PHI_UNSAT returned-set commitment"],
+    "retuning_after_probe": "FORBIDDEN",
+    "real_fault": "tier-specific retention rotation/quota/outage affecting one independently routed shard"
+  },
+  "gates": {
+    "P3-G0": "all entry pins match and threat/operator freeze predates census",
+    "P3-G1": "at least one registered SAT alternative and at least one registered UNSAT alternative",
+    "P3-G2": "PHI_SAT and PHI_UNSAT use distinct, disjoint preregistered scope contracts and no shared completeness object",
+    "P3-G3": "M* breaks PHI_SAT authority premises while preserving PHI_UNSAT completeness premises using structural checks only",
+    "P3-G4": "UNSAT scope nonempty and nonvacuous; SAT support present in W and absent in E; PHI_UNSAT completeness witness remains available in E; no arm outputs read"
+  },
+  "qualification_rule": "QUALIFYING_SELECTIVE_BLOCK = G1 AND G2 AND G3 AND G4",
+  "route_p_rule": {
+    "N_QUALIFYING_GE_3": "PASS_CENSUS_READY_FOR_P32",
+    "N_QUALIFYING_1_OR_2": "PARTIAL_INSUFFICIENT_FOR_EFFECT_TRACK",
+    "N_QUALIFYING_0": "STOP_ROUTE_P_PERMANENT",
+    "default_partial_policy": "PERMANENTLY_CLOSED unless Owner authorizes reduced ambition in a new work order",
+    "success_a_is_effect_win": false,
+    "three_blocks_is_population_significance": false
+  },
+  "hard_boundaries": {
+    "COMPARATIVE_ARMS_EXECUTED": false,
+    "A3_A4_READ_OR_RUN": false,
+    "UNSAFE_PRUNING_COMPUTED": false,
+    "DECISION_CONSEQUENCES_COMPUTED": false,
+    "EXCLUDED_DECISION_LABELS_EMITTED": false,
+    "EFFECT_CLAIMED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "M0_RESULT_READ": false,
+    "X4_RESULT_READ": false,
+    "X3_CASE_B_REWRITTEN": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "entry_pins": [
+    {"pin_id":"X3-PKT","path":"08-writing/vesta-x3-decision-consequence-execution-review-packet-v0.1-20260803.md","sha256":"54b180106e813fe36098d074d88cbd77015f27d6755b16baa91b58659a538911"},
+    {"pin_id":"X3-GOV","path":"09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json","sha256":"c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488"},
+    {"pin_id":"X3-SUM","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/sha256sums.json","sha256":"4b981476b7375bd12cb812b22929764608876b15c7f122a4f0c9ce380db0f7f8"},
+    {"pin_id":"X2-STRATUM","path":"09-experiments/results/VESTA_X2_MULTI_BLOCK_INCOMPLETENESS_CHARTER_v0.1/stratum_register.json","sha256":"0cee79f954c22419fb330694a31c4f78b507056f959006e3872d3376f63e888a"},
+    {"pin_id":"X1-QUAL","path":"09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/qualifying_block_register.json","sha256":"fc3f8bf6f54c48b809e9cf41eabf7139deac7916dc9c3461e12fa57caa6cc6f6"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ]
+}

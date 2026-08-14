@@ -1,0 +1,89 @@
+{
+  "schema_version": "vesta.pids.hi1.governance.v0.1",
+  "work_order": "vesta-pids-hi1-shared-reconstruction-interface-orthrus-baseline-charter-v0.1",
+  "system_name": "VESTA",
+  "build_ledger": "INTEGRATION_BENCHMARK_NEW",
+  "frozen_at": "2026-08-05T22:27:00+08:00",
+  "positioning": "VESTA is a detector-agnostic, budgeted, counterexample-guided attack reconstruction and certification layer for PIDS. ORTHRUS is the primary reconstruction/QoA anchor baseline; PIDSMaker is a host/framework pin candidate.",
+  "results_observed_before_freeze": {
+    "comparative_superiority": false,
+    "vesta_policy_output": false,
+    "baseline_metrics": false
+  },
+  "heritage_pins": [
+    {"pin_id":"SCIENCE","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4","status_semantics":"AUTHORITATIVE_SCIENCE_CONTRACT"},
+    {"pin_id":"ORTHRUS-NOTE","path":"02-literature-notes/2025-Jiang-ORTHRUS.md","sha256":"ff9f200f9f3351d7388c5b3577d16462182adbedb29d1da010c2f288c3e70847","status_semantics":"LITERATURE_NOTE"},
+    {"pin_id":"PRIOR-U0","path":"08-writing/project05-pidsmaker-orthrus-reproduction-unblock-u0-blocked-review-packet-v0.1-20260801.md","sha256":"05fe33505d156750e0278ac3c4f0a5f83becf9c09f820d4f4ac3f4440a5afcbb","status_semantics":"HISTORICALLY_BLOCKED_PROVISIONAL_NOT_SUCCESS"},
+    {"pin_id":"PRIOR-U3","path":"08-writing/project05-pidsmaker-orthrus-u3-public-export-review-packet-v0.1-20260801.md","sha256":"42db52ff1e66c8f44a80c2cc029793c5dd0ea4f27a559f0ce477531d344ccb4d","status_semantics":"ACCEPTED_PUBLIC_REPRODUCTION_EXPORT"},
+    {"pin_id":"U5M-GATE","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/sds3_u5_es_mat_gate_decision.json","sha256":"ef6d3d6ea407ad87a2e286938fe04c868a32df24ed9accaf7a207b4e710f5e47","status_semantics":"ACCEPTED_NARROW_NEGATIVE_COMPLETE_UNITS_ZERO"},
+    {"pin_id":"U3-MANIFEST","path":"09-experiments/results/UPSTREAM_REPRO_U3_R02_v0.1/public_export/manifest.json","sha256":"5a97c9420ebca181b02e9adec89d97c5508bdf2b496a46e979c72dacb04807f5","status_semantics":"PUBLIC_PARTIAL_BASELINE_EVIDENCE_NOT_FULL_CHECKOUT"}
+  ],
+  "external_anchor_observation": {
+    "method": "GITHUB_AUTHORITATIVE_API_AND_RAW_CONTENT_SHA256",
+    "observed_at": "2026-08-05T22:19:01.8650132+08:00",
+    "network_used_by_finalizer": false,
+    "orthrus": {
+      "repo_url": "https://github.com/ubc-provenance/orthrus",
+      "commit": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+      "tree_sha1": "38ad007d037d3ff3577b9e9739a27a59ea2ac39f",
+      "commit_url": "https://github.com/ubc-provenance/orthrus/commit/e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+      "commit_author_date": "2026-05-11T11:38:10Z",
+      "github_verification": false,
+      "role": "PRIMARY_RECONSTRUCTION_QOA_BASELINE",
+      "files": [
+        {"path":"README.md","bytes":5509,"sha256":"513ad70beed467ffd4a5519bde626f2242be25aebd6c25c03f34d7766db3de37"},
+        {"path":"src/orthrus.py","bytes":2901,"sha256":"3a63a38c1eb0e1f6bb977c3560326da1850ddb2dfbf9e7806cc2a6ec3b14737d"},
+        {"path":"src/attack_reconstruction/tracing.py","bytes":5042,"sha256":"7ba184ac47d07d062be017b90aa32e775b48a714e0ae0fe279b8eca727d4d6fc"},
+        {"path":"src/attack_reconstruction/tracing_methods/depimpact.py","bytes":6481,"sha256":"3d7331465f93e812ca729d445c092684265165ffae7422e75128888597b9aa1c"},
+        {"path":"src/detection/orthrus_gnn_testing.py","bytes":4740,"sha256":"6b3503c8ee85badf97f6b4c28f452c7da349d9cff503310812e929e0800cecc5"},
+        {"path":"src/graph_construction/build_orthrus_graphs.py","bytes":10053,"sha256":"1e7ceda0287e814a8377fdbc97a4bb6309b44e1678020d10eb0bdba52b584e36"},
+        {"path":"config/orthrus.yml","bytes":1834,"sha256":"ca6200fcd76a5bde47a44fee741601443a50fe02fa41c86842da08aa714220cb"},
+        {"path":"Dockerfile","bytes":2168,"sha256":"61916f6375061cc8cfd08f575e4f9b70bc75146966b60709d5b62789e8f7a298"}
+      ]
+    },
+    "pidsmaker": {
+      "repo_url": "https://github.com/ubc-provenance/PIDSMaker",
+      "commit": "32602734bc9f896be5fc0f03f0a185c967cd6624",
+      "tree_sha1": "f94d337f855a86a9ad9761a7196ce17db0cc9f09",
+      "commit_url": "https://github.com/ubc-provenance/PIDSMaker/commit/32602734bc9f896be5fc0f03f0a185c967cd6624",
+      "commit_author_date": "2026-05-17T14:19:26Z",
+      "github_verification": true,
+      "role": "PAPER_ERA_HOST_FRAMEWORK_PIN_CANDIDATE",
+      "files": [
+        {"path":"config/orthrus.yml","bytes":2447,"sha256":"58f22301fb809da5dc585bd91d7e3c579a8fe0734a6c659ff83033124bf4f4e3"},
+        {"path":"pidsmaker/config/pipeline.py","bytes":28197,"sha256":"03d1711af5ad03677e41060ba4bc8d09bb15770d02d313c7aca35539018e86b4"},
+        {"path":"pidsmaker/detection/training_methods/inference_loop.py","bytes":11896,"sha256":"fb8b03e6b773ca568b55687330e97ec0aa7282d3705a62ec78b3fa50edb77c28"},
+        {"path":"pidsmaker/preprocessing/build_graph_methods/build_default_graphs.py","bytes":18577,"sha256":"c0b33957b6a08ccfc5ded15f2056b9489a9afc82d58fc4434bd111945d5f042f"},
+        {"path":"Dockerfile","bytes":3790,"sha256":"249a92bcf43a7be5a63ad38424c8e17b85e7990abb26480d660613fa7470a6cb"},
+        {"path":"scripts/apptainer/environment.yaml","bytes":948,"sha256":"978ade03f88ab2ee20ec9c5f7b52e66e3ccac66a6503849a7dad19f5107f87a5"}
+      ]
+    }
+  },
+  "baseline_scope": {
+    "full_offline_run_executed": false,
+    "full_local_checkout_present": false,
+    "full_dataset_bytes_present_locally": false,
+    "gpu_or_container_invoked": false,
+    "metrics_reproduced": false,
+    "equivalent_code_path_contract_extraction": "PASS",
+    "evidence_sources": ["PINNED_UPSTREAM_CODE", "PINNED_UPSTREAM_DOCS", "ACCEPTED_U3_PUBLIC_EXPORT"],
+    "blocker": "No complete local ORTHRUS/PIDSMaker checkout or full CADETS database is present in this workspace; a full baseline run was therefore not attempted."
+  },
+  "fences": {
+    "VESTA_POLICY_IMPLEMENTED": false,
+    "HI2_ADAPTER_IMPLEMENTED": false,
+    "HT1_TRACE_SCHEMA_IMPLEMENTED": false,
+    "HA1_ACTION_CATALOG_IMPLEMENTED": false,
+    "HM1_MECHANISM_IMPLEMENTED": false,
+    "COMPARATIVE_SUPERIORITY_RUN": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "AUTHORITY_WITNESS_BUILT": false,
+    "SDS_ENGINE_RUN": false,
+    "CARD_SHRINK_SCORED": false,
+    "U5_REWRITTEN": false,
+    "U6_CAPTURE_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "COMMIT_PUSH_PR": false
+  }
+}

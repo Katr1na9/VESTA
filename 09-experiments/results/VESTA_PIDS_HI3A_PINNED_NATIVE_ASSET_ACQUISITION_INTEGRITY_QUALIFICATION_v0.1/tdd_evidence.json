@@ -1,0 +1,1 @@
+{"green":{"failed":0,"passed":22},"post_incident_test_rerun":false,"red":{"cause":"FileNotFoundError: vesta_pids_hi3a_native_asset_acquirer.py","exit_code":1},"red_then_green":true,"schema_version":"vesta.pids.hi3a.tdd-evidence.v0.1"}

@@ -1,0 +1,1 @@
+{"after_memory_config":"24GB","after_swap_config":"8GB","auto_memory_reclaim_changed":false,"before_memory_config":"24GB","before_swap_config":"8GB","branch_a_memory_swap_increase_applied":false,"memory_capacity_increase_applied":false,"status":"PASS","swap_capacity_increase_applied":false,"work_order":"vesta-pids-ns2-wsl-platform-stabilization-branch-b-v0.1"}

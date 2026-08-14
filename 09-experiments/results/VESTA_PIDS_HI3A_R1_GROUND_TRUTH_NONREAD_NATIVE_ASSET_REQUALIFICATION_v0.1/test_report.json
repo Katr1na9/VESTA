@@ -1,0 +1,1 @@
+{"effective_passes":90,"errors":0,"failures":0,"native_pipeline_executed":false,"schema_version":"vesta.pids.hi3a-r1.test-report.v0.1","skip_detail":"Redundant Windows native-symlink variant requires privilege; junction fallback T18 PASS","skipped":1,"status":"PASS","tests_run":91}

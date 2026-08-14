@@ -1,0 +1,1 @@
+{"checks":{"binding_not_applicability":true,"ctrl_immutable":true,"frozen_corpus_not_closed_world":true,"no_applicability_peek":true,"no_auto_authorization":true,"no_fifth_channel":true,"no_outcome_conditioning":true,"no_sat_or_shrink":true,"no_sds_execution":true,"no_silent_bc":true},"n_checks":10,"n_pass":10,"pass":true,"schema_version":"vesta.sds3.q2.antipattern-lint.v0.1"}

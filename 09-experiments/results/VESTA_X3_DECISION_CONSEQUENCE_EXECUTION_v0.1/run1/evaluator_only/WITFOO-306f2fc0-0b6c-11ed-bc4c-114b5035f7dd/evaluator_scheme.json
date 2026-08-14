@@ -1,0 +1,1 @@
+{"block_id":"WITFOO-306f2fc0-0b6c-11ed-bc4c-114b5035f7dd","label_domain":["SAT","UNSAT","NOT_EVALUABLE"],"parser":"vesta_x3_independent_evaluator.py","phase1_labels_reused_as_universal_truth":false,"schema_version":"vesta.x3.evaluator-scheme.v0.1","sealed_before_public_arms":true,"truth_ceiling":"EVALUATOR_WORLD_EXHAUSTIVE_TRUTH_ONLY"}

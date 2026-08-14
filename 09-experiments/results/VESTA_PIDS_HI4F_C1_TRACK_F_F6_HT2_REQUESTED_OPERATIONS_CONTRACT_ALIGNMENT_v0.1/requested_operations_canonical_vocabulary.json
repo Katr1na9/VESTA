@@ -1,0 +1,1 @@
+{"operations":["COMPILE_SLOTS","COMPILE_HYPOTHESES","CLASSIFY_PAIRS","BUILD_COMPETITION_SETS"],"source":"09-experiments/scripts/vesta_pids_ht2/constants.py::REQUESTED_OPERATIONS","source_stack_sha256":"7ffe3011c5da71bd44b5b00b2b527028fe66dd15475e7b0e7e0ede9811b99367","status":"FROZEN"}

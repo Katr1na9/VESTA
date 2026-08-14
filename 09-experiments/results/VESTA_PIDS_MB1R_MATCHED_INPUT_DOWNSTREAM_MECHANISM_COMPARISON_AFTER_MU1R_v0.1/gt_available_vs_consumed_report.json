@@ -1,0 +1,1 @@
+{"arm_n_reasoning_gt_available":0,"arm_n_reasoning_gt_consumed":0,"arm_v_reasoning_gt_available":0,"arm_v_reasoning_gt_consumed":0,"availability_and_consumption_separate":true,"paired_evaluator_consumed_surfaces":["OFFICIAL_NODE_GT_CSV","FROZEN_NB1_EVENT_QUERY"],"paired_evaluator_gt_reads_after_dual_seal":true,"status":"COMPLETE"}

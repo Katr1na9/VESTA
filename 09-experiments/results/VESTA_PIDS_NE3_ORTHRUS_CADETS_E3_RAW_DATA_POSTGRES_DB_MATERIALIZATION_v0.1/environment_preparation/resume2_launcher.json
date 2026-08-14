@@ -1,0 +1,7 @@
+﻿{
+    "pid":  24404,
+    "started_at":  "2026-08-11T10:10:54.0807753+08:00",
+    "stdout":  "C:\\Users\\35393\\Desktop\\workspace\\Project05-Zotero\\09-experiments\\results\\VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1\\environment_preparation\\materialization.resume2.stdout.log",
+    "stderr":  "C:\\Users\\35393\\Desktop\\workspace\\Project05-Zotero\\09-experiments\\results\\VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1\\environment_preparation\\materialization.resume2.stderr.log",
+    "hostname_probe_timeout_seconds":  15
+}

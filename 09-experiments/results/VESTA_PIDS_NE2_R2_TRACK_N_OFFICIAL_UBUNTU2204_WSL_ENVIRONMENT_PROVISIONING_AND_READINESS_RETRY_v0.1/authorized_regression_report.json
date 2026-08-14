@@ -1,0 +1,1 @@
+{"command":"python -m pytest -q --basetemp .pytest_tmp_ne2r2_reg <HI3R NB1 NE2-R1 NE2 NE2-R2 NV1 suites>","exclusion_reason":"OWNER_AUTHORIZED_HOST_STATE_TRANSITION_INSTALLS_UBUNTU_NE1_HISTORY_REMAINS_PRESERVED","historical_ne1_current_host_absence_test_excluded":true,"status":"PASS","tests_collected":66,"tests_failed":0,"tests_passed":66}

@@ -1,0 +1,21 @@
+{
+  "failed_attempts": [
+    {
+      "at": "2026-08-11T09:59:41+08:00",
+      "reason": "WSL regenerated /etc/hosts at instance boundary"
+    },
+    {
+      "at": "2026-08-11T10:06:33+08:00",
+      "reason": "getent correct result required about 10 seconds but probe timeout was 5 seconds"
+    }
+  ],
+  "final_getent": "127.0.0.1 postgres",
+  "final_mapping": "127.0.0.1 postgres # VESTA-NE3 official ORTHRUS hostname binding",
+  "initial_state": "postgres unresolved",
+  "persistence_mechanism": "/etc/wsl.conf [network] generateHosts=false",
+  "probe_erratum": "hostname_persistence_erratum.json",
+  "restart_persistence_check": "PASS",
+  "schema_version": "vesta-pids-ne3-hosts-mutation-report-v0.1",
+  "scientific_configuration_changed": false,
+  "status": "PASS_AFTER_FAIL_CLOSED_REMEDIATION"
+}

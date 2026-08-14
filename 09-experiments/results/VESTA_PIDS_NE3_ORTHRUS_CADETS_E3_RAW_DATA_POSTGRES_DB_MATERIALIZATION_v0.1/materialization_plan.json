@@ -1,0 +1,103 @@
+{
+  "schema_version": "vesta-pids-ne3-materialization-plan-v0.1",
+  "work_order": "vesta-pids-ne3-orthrus-cadets-e3-raw-data-postgres-db-materialization-v0.1",
+  "frozen_before_irreversible_writes": true,
+  "frozen_at": "2026-08-11T09:40:03.9266086+08:00",
+  "target": {
+    "distribution": "Ubuntu-22.04",
+    "host": "HPC-Laptop",
+    "target_identity_sha256": "52fd9fd525a0bceda229d64efdf35db305cc42265b49eef7bfb48d0746aece08"
+  },
+  "source": {
+    "orthrus_commit": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+    "orthrus_root": "/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/external/ORTHRUS_e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+    "raw_archive_root": "/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/external/CADETS_E3",
+    "archives": [
+      {
+        "name": "ta1-cadets-e3-official.json.tar.gz",
+        "bytes": 585737522,
+        "sha256": "e2a81cb467a3097ba09ebea60db47b2250bd2bb9413b562ed397a41fc871911e",
+        "members": [
+          "ta1-cadets-e3-official.json",
+          "ta1-cadets-e3-official.json.1",
+          "ta1-cadets-e3-official.json.2"
+        ]
+      },
+      {
+        "name": "ta1-cadets-e3-official-1.json.tar.gz",
+        "bytes": 949955569,
+        "sha256": "fb5258950521fc0fec6f503480ee690cc779dffd19793cf87e1d62c461f9686e",
+        "members": [
+          "ta1-cadets-e3-official-1.json",
+          "ta1-cadets-e3-official-1.json.1",
+          "ta1-cadets-e3-official-1.json.2",
+          "ta1-cadets-e3-official-1.json.3",
+          "ta1-cadets-e3-official-1.json.4"
+        ]
+      },
+      {
+        "name": "ta1-cadets-e3-official-2.json.tar.gz",
+        "bytes": 358244121,
+        "sha256": "8d2f090d372cfb0d21bfb72dba6824884ce7870b5c8d24df34e9081b9b09c793",
+        "members": [
+          "ta1-cadets-e3-official-2.json",
+          "ta1-cadets-e3-official-2.json.1"
+        ]
+      }
+    ],
+    "expected_member_count": 10,
+    "corpus_selection_frozen": true,
+    "alternate_corpus_or_subset_allowed": false
+  },
+  "materialization": {
+    "raw_root": "/opt/vesta-cadets-e3-raw-v0.1",
+    "data_bind_type": "symbolic_link",
+    "data_bind_path": "/data",
+    "data_bind_target": "/opt/vesta-cadets-e3-raw-v0.1",
+    "hostname_entry": "127.0.0.1 postgres # VESTA-NE3 official ORTHRUS hostname binding",
+    "database": {
+      "host": "postgres",
+      "user": "postgres",
+      "password": "postgres",
+      "port": 5432,
+      "name": "cadets_e3",
+      "official_schema_command": "runuser -u postgres -- bash <ORTHRUS_ROOT>/settings/scripts/create_database.sh CADETS_E3",
+      "official_ingest_command": "PYTHONHASHSEED=0 /opt/vesta-orthrus-py39/bin/python src/create_database.py CADETS_E3"
+    }
+  },
+  "security_fence": {
+    "weak_default_password_disclosed": true,
+    "scope": "local WSL research target only",
+    "allowed_listen_addresses": [
+      "localhost",
+      "127.0.0.1",
+      "::1"
+    ],
+    "public_or_nonlocal_exposure_forbidden": true,
+    "cloud_sync_of_database_dumps_authorized": false,
+    "fail_closed_if_listener_nonlocal": true
+  },
+  "execution_order": [
+    "NE3-G0 validate immutable entry pins and source cleanliness",
+    "NE3-G1 validate this plan exists and is hashed before mutation",
+    "NE3-G3 validate all three archive SHA-256 values",
+    "extract exactly the ten frozen JSON members into raw_root",
+    "create /data symbolic link to raw_root",
+    "append the frozen localhost postgres hostname binding if unresolved",
+    "start PostgreSQL and fail closed unless exposure is localhost-only",
+    "set the official local research credential and create cadets_e3 schema if absent",
+    "run the unmodified official ORTHRUS CADETS_E3 ingest path if event_table is empty",
+    "seal table counts, disk delta, exposure evidence, source immutability, and zero-comparison counters"
+  ],
+  "comparison_non_interference": {
+    "track_n_comparison_runtime_authorized": false,
+    "track_o_runtime_authorized": false,
+    "paired_evaluator_authorized": false,
+    "track_n_comparison_runtime_invocations": 0,
+    "track_o_runtime_invocations": 0,
+    "paired_evaluator_runtime_invocations": 0,
+    "superiority_authorized": false
+  },
+  "success_gate": "PASS_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZED iff every INGEST_READY conjunct passes",
+  "alternate_honest_close": "SUCCESS-B with an exact fail-closed blocker; no partial state is reported as ingest-ready"
+}

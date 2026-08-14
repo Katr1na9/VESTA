@@ -1,0 +1,1 @@
+{"COMPETITION_SET_CONDITIONED_RETRY":false,"COMPETITION_SET_PEEK_BEFORE_SEAL":false,"COMPLETENESS_CONDITIONED_RETRY":false,"N_CAPTURE_ATTEMPTS":1,"RECAPTURE_EXECUTED":false,"attempts_allowed":1,"outcome_conditioned_keep_drop":false,"pass":true,"schema_version":"vesta.sds3.u5-capture.anti-retry.v0.1"}

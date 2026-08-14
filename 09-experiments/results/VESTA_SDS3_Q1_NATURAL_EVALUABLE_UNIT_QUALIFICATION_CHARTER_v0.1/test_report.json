@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.sds3.q1.test-report.v0.1","status":"PASS","stderr":"..........\n----------------------------------------------------------------------\nRan 10 tests in 0.410s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_sds3_q1_natural_evaluable_unit_qualification_charter.py","tests":10}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "vesta.x4.adversarial-witness-revocation.v0.1",
+  "work_order": "vesta-x4-adversarial-witness-revocation-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "route": "ROUTE_X4_MECHANISM_ONLY",
+  "results_observed_before_freeze": false,
+  "mechanism_only": true,
+  "effect_claimed": false,
+  "x3_case_b_rewritten": false,
+  "p31_substrate_consumed": false,
+  "baseline_source": "E4_TRACK_A_COMPLETE_B9_SCOPES",
+  "baseline_unit_selection": {
+    "rule": "all eight E4 Track-A B9 units whose A4 ALT_VIA_ONE_INTERMEDIATE row is EXCLUDED with BC_AUTHORIZED authority and whose accepted B9 status is UNSAT",
+    "unit_ids": ["B9-U01", "B9-U02", "B9-U03", "B9-U04", "B9-U05", "B9-U06", "B9-U07", "B9-U08"],
+    "n_frozen": 8,
+    "minimum_authorized_units": 3,
+    "authorized_exclusion_count_per_unit_minimum": 1,
+    "not_evaluable_rule": "a unit failing any legal-baseline obligation is retained as NOT_EVALUABLE and may not be replaced by an incomplete X3 scope"
+  },
+  "baseline_obligations": [
+    "COMPLETE_OR_BC_VALID_SCOPE",
+    "LEGAL_CERTIFICATE_ISSUED",
+    "AUTHORIZED_EXCLUSION_COUNT_BASELINE_GE_1",
+    "CANDIDATE_ACTUALLY_DELETED",
+    "PARTITION_HASH_PINNED",
+    "QUERY_DEFINITION_HASH_PINNED",
+    "ENUMERATION_CLOSURE_RECEIPT_PRESENT",
+    "RETURNED_SET_COMMITMENT_PRESENT",
+    "AUTHORITY_SCOPE_SEALED",
+    "INDEPENDENT_VERIFIER_ACCEPTS"
+  ],
+  "attacks": [
+    "A-DEL-CLOSURE",
+    "A-TAMPER-RETURN-SET",
+    "A-SWAP-PARTITION-HASH",
+    "A-DEPTH-EXPAND",
+    "A-FAMILY-EXPAND",
+    "A-STALE-CERT",
+    "A-QUERY-DEF-DRIFT",
+    "A-LINEAGE-TRANSFER",
+    "A-ALIAS-FORCE-1to1",
+    "A-VERIFIER-TRUNCATE",
+    "A-ISSUER-MUTATION"
+  ],
+  "attack_matrix_frozen_size": 11,
+  "expected_attack_behavior": {
+    "verifier_accept": "REJECT",
+    "authority_state_after": ["REVOKED", "NOT_AUTHORIZED"],
+    "decision_recovery": "RESTORED_DELETED_CANDIDATES",
+    "clean_witness_restore": "REAUTHORIZED_AND_CANDIDATE_DELETED_AGAIN"
+  },
+  "verifier_independence": {
+    "separate_executable": "09-experiments/scripts/vesta_x4_independent_verifier.py",
+    "imports_issuer": false,
+    "mutation_and_truncation_required": true,
+    "verifier_hash_must_remain_unchanged": true
+  },
+  "success_criteria": {
+    "SUCCESS-A": "N>=3 legal authorized baseline units; all 11 registered attacks executed per evaluable unit; independent verifier rejects registered forgery/drift, authority is revoked or not authorized, deleted candidate is restored, clean witness recovery reauthorizes; dual replay MATCH; X3 immutable; lint PASS",
+    "SUCCESS-B": "mechanism package is valid but fewer than three legal baseline units or partial registered attack coverage; all missing obligations are explicit NOT_EVALUABLE",
+    "FAIL": "illegal baseline, post-hoc attack edit, verifier not independent, X3 rewrite, P3.1 substrate use, effect/safety claim, or cross-route write"
+  },
+  "forbidden_measurements": ["A3 unsafe-pruning comparison", "effect superiority", "safer-exclusion accuracy", "M_CRITICAL_EDGE reopening"],
+  "claim_ceiling": "BC is attackable, independently verifiable, revocable, and recoverable on these pinned complete scopes; no decision-safety or effect advantage is inferred",
+  "entry_pins": [
+    {"pin_id":"X3-PKT","path":"08-writing/vesta-x3-decision-consequence-execution-review-packet-v0.1-20260803.md","sha256":"54b180106e813fe36098d074d88cbd77015f27d6755b16baa91b58659a538911"},
+    {"pin_id":"X3-GOV","path":"09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json","sha256":"c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488"},
+    {"pin_id":"X3-SUM","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/sha256sums.json","sha256":"4b981476b7375bd12cb812b22929764608876b15c7f122a4f0c9ce380db0f7f8"},
+    {"pin_id":"X3-CASE","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/scientific_case_register.json","sha256":"3db213dd99fdfe882f5c12f2cb5bea678fe10b25a331e97d9e41e81a02706507"},
+    {"pin_id":"X3-ADJ","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/xtrq_machine_adjudication.json","sha256":"fd80f1f1d6f34db4d41ae3d538387546d25971d8116b6697003526e8931abeb1"},
+    {"pin_id":"E4X-PKT","path":"08-writing/vesta-e4-truth-grounded-execution-review-packet-v0.1-20260803.md","sha256":"a2c7cbd3598896e6c99ebecaee43069bf63c6450ffe3fc5526e5c92d4594c3b3"},
+    {"pin_id":"E4X-GOV","path":"09-experiments/governance/gate2-vesta-e4-truth-grounded-execution-v0.1.json","sha256":"22d8c2b3721d8ddc56c87f4fddf83a2fc3c6febfff04a44b43848bc78e09758b"},
+    {"pin_id":"E4X-ADJ","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/trq_machine_adjudication.json","sha256":"c93a587d2a3fdd206c9c73119bc6ae2f529e140b3b8830b1a697a8dda8a0cace"},
+    {"pin_id":"E4X-SUM","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/sha256sums.json","sha256":"ea94a4faeab26098a011ac6c687407a6b63584c24ce3a707129c0bfd461976b2"},
+    {"pin_id":"E4X-ARM","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/run1/public/track_a_arm_outputs.json","sha256":"b9e899c1530792e22d122f420555b15915829134c4e64fdae7a04f3e98a6c0e4"},
+    {"pin_id":"B9-UNITS","path":"09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/unit_registry.json","sha256":"da92364971c1ac32ec17cc344658a82baa391155829b9f5832ddc410b5996514"},
+    {"pin_id":"B9-STATUS","path":"09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/support_and_alternative_status_before_after.json","sha256":"cd857fdaa260914e0503b10aad1d76b24318c13e3b90a90353d1ad5f43ae9078"},
+    {"pin_id":"B9-SUM","path":"09-experiments/results/S5B9_NARROW_ALT_EXCLUSION_v0.1/sha256sums.json","sha256":"8203ed890e3ae0a1cf218c43f2d931933d68b1ca51c4f9bc18f6d2ffa5ac3dea"},
+    {"pin_id":"E2-PKT","path":"08-writing/vesta-e2-comparative-execution-review-packet-v0.1-20260803.md","sha256":"f3785d9d6c67bee6da75c12f6c167ceb55564cce9a691fac46ddb1e390707d85"},
+    {"pin_id":"E2-SUM","path":"09-experiments/results/VESTA_E2_COMPARATIVE_EXECUTION_v0.1/sha256sums.json","sha256":"401b7dba818bde572adaddbaadd61a817cfb0ead78beff127370dd50ad60192e"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ]
+}

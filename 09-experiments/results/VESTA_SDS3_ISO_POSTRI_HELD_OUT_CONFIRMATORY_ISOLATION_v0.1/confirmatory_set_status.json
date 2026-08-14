@@ -1,0 +1,1 @@
+{"CONFIRMATORY_SET_STATUS":"REJECTED","DENOMINATOR_UNIT":"NONE","N_CONFIRMATORY_UNITS_REGISTERED":0,"candidate_materialization_required_next":false,"candidate_unit":"SDS3U3-POSTRI-CTRL-BLOCK-0001","effect_evaluated":false,"rejection_reasons":["STACK_DECLARED_FREEZE_NOT_BEFORE_U3_PROTOCOL_FREEZE"],"schema_version":"vesta.sds3.iso-postri.confirmatory-set-status.v0.1"}

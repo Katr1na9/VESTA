@@ -1,0 +1,40 @@
+{
+  "schema_version": "vesta.m0.phase2-terminal-route-m-freeze.v0.1",
+  "work_order": "vesta-m0-phase2-terminal-route-m-freeze-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "mode": "FREEZE_AND_DOCUMENT_ONLY",
+  "phase2_critical_edge": "TERMINAL_NEGATIVE_X3_CASE_B",
+  "success_criterion": "SUCCESS-A",
+  "parallel_fence": {
+    "route_m_scope": "PHASE2_TERMINAL_FREEZE_AND_MECHANISM_NEGATIVE_WIND_DOWN",
+    "shared_read_only": ["E.2", "E.4", "X.1", "X.2", "X.3", "SCIENCE_CONTRACT"],
+    "p31_results_read_or_waited": false,
+    "x4_results_read_or_waited": false,
+    "cross_route_write": false,
+    "x3_rewritten": false
+  },
+  "prohibited_actions": {
+    "a3_a4_runs": false,
+    "new_masks": false,
+    "mask_retune": false,
+    "x3_matrix_or_label_edits": false,
+    "comparative_effect_claim": false,
+    "commit_push_pr": false
+  },
+  "claim_control": {
+    "route_m_claim_ceiling_frozen": true,
+    "effect_superiority_authorized": false,
+    "success_a_is_effect_win": false,
+    "x3_case_b_is_terminal": true
+  },
+  "required_objects": [
+    "closed_question_register.json",
+    "dual_regime_boundary_register.json",
+    "route_m_claim_ceiling.json",
+    "contribution_sentence_freeze.md",
+    "paper_patent_disposition.json"
+  ],
+  "entry_pin_policy": "All 5 direct X.3 pins and the 22 inherited accepted-history pins must MATCH; the science-contract path is resolved by its UTF-8 filename.",
+  "entry_pin_count": 27
+}

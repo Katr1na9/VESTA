@@ -1,0 +1,204 @@
+{
+  "schema_version": "vesta.sds3.u3-governance.v0.1",
+  "work_order": "vesta-sds3-u3-post-ri-held-out-controlled-naturalistic-capture-v0.1",
+  "system_name": "VESTA",
+  "freeze_timestamp": "2026-08-04T22:39:28.1938709+08:00",
+  "results_observed_before_protocol_freeze": false,
+  "pre_capture_validation_history": {
+    "dry_validation_runs_before_attempt": 1,
+    "last_result": "BLOCKED_BEFORE_ATTEMPT_PROTOCOL_HASH_CANONICALIZATION",
+    "capture_attempt_marker_created": false,
+    "raw_bytes_created": false
+  },
+  "capture_before_task_definition_forbidden": true,
+  "stack_id": "VESTA-POST-RI-STACK-v1",
+  "stack_manifest_hash": "6731b3ca7e08201adbc0f976fc9bfac5c2343f011961ebe9fdb7ce3ec2048816",
+  "stack_manifest_path": "09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_ri_stack_manifest.json",
+  "psf_gate_path": "09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/sds3_post_ri_stack_gate_decision.json",
+  "primary_endpoint": "CARD_SHRINK",
+  "evaluable_channels": ["C1", "C2", "C4"],
+  "c3_effect": "FORBIDDEN_NO_EFFECT",
+  "no_fifth_channel": true,
+  "stack_components": {
+    "SDS2_EXE": "163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349",
+    "SDS2_VER": "3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5",
+    "RI2_EXE": "b47b621178bb2cc74be17aa0edc9dc4542c738ce949d0d750d07f8ea1504051b",
+    "RI2_VER": "faeadb71339772807791dc110f2dbfc9adab01825f087447d0d3cf24f43527a2",
+    "I_CTRL_CHARTER_ID": "VESTA-I-CTRL-v1"
+  },
+  "entry_pins": [
+    {"pin_id":"PSF-PKT","path":"08-writing/vesta-sds3-post-ri-stack-freeze-review-packet-v0.1-20260804.md","sha256":"32a7095790c23805100071ce7ddefef150f2762a6c5984871deb5ace00055d78"},
+    {"pin_id":"PSF-GOV","path":"09-experiments/governance/gate2-vesta-sds3-post-ri-stack-freeze-v0.1.json","sha256":"adc9bdf02c61f1302785414eb10b1ff695147010ff08515cdb38b15ec9b8e31a"},
+    {"pin_id":"PSF-SUM","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/sha256sums.json","sha256":"bc8da10d9f1d99c6fa2564c59d73cd56caf9811e7527650762a40c0364f9f19f"},
+    {"pin_id":"PSF-REG","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_ri_stack_registry.json","sha256":"46567763894068cc2c96fa563bebd4ce5ef77a4e5f659a5b0f353858baaa138e"},
+    {"pin_id":"PSF-MAN","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_ri_stack_manifest.json","sha256":"6731b3ca7e08201adbc0f976fc9bfac5c2343f011961ebe9fdb7ce3ec2048816"},
+    {"pin_id":"PSF-GATE","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/sds3_post_ri_stack_gate_decision.json","sha256":"b3f6c57479db0ccb0934aecd3f1a338dd970ea5ba5fd169821694a43ca8b7be3"},
+    {"pin_id":"PSF-CHK","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/pre_u3_freeze_checklist.json","sha256":"6cefb11edfde2c9a7ded63432af94c3fda2c98d279830fcf6e4c7b7ad4b1c4d3"},
+    {"pin_id":"PSF-ORD","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_capture_pipeline_order.json","sha256":"c465b8d50a898b3e8c08786d02d10351235d9c834eae32ae44fc61aa06200208"},
+    {"pin_id":"PSF-EXE","path":"09-experiments/scripts/vesta_sds3_post_ri_stack_freeze.py","sha256":"c7ebd3ab309614f49b1b5b2a02a47d8c1775a2f3f8cd7860f79f2027d32e7c6b"},
+    {"pin_id":"U1-PKT","path":"08-writing/vesta-sds3-u1-natural-confirmatory-universe-acquisition-charter-review-packet-v0.1-20260804.md","sha256":"6ba43b1f58851b843cdc022a09e12d8486b5a3a07a4a573c016cc1067f69048f"},
+    {"pin_id":"U2-PKT","path":"08-writing/vesta-sds3-u2-natural-confirmatory-universe-acquisition-review-packet-v0.1-20260804.md","sha256":"eabafbe477e4a47e553b23da76bad362fcae57e4afbdc6d4f8cb0ba4b120ab9a"},
+    {"pin_id":"U2-GOV","path":"09-experiments/governance/gate2-vesta-sds3-u2-natural-confirmatory-universe-acquisition-v0.1.json","sha256":"c79c3104fc62f09ceb8d528dd929a448a50c98c6aef12a125e481f6fda2ccc73"},
+    {"pin_id":"U2-SUM","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/sha256sums.json","sha256":"83de399d225a82928cdae48db73186f61dba02b612d8b7af4455a41e736f725f"},
+    {"pin_id":"SDS2-EXE","path":"09-experiments/scripts/vesta_sds2_support_discrimination_mechanism.py","sha256":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349"},
+    {"pin_id":"SDS2-VER","path":"09-experiments/scripts/vesta_sds2_independent_verifier.py","sha256":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5"},
+    {"pin_id":"RI2-EXE","path":"09-experiments/scripts/vesta_sds3_ri2_natural_rule_instance_compiler.py","sha256":"b47b621178bb2cc74be17aa0edc9dc4542c738ce949d0d750d07f8ea1504051b"},
+    {"pin_id":"RI2-VER","path":"09-experiments/scripts/vesta_sds3_ri2_independent_verifier.py","sha256":"faeadb71339772807791dc110f2dbfc9adab01825f087447d0d3cf24f43527a2"}
+  ],
+  "required_before_capture": [
+    "capture_protocol",
+    "sensor_coverage_retention_schema",
+    "block_partition_protocol",
+    "candidate_generation_protocol",
+    "candidate_domain_boundary",
+    "natural_schema_bindings",
+    "i_ctrl_and_ri2_compiler_version",
+    "instance_enumeration_protocol",
+    "primary_endpoint_CARD_SHRINK"
+  ],
+  "protocols": {
+    "capture_protocol": {
+      "protocol_id": "VESTA-SDS3-U3-POSTRI-CAPTURE-v1",
+      "route": "new_controlled_naturalistic_capture",
+      "post_stack_freeze_only": true,
+      "attempts_allowed": 1,
+      "workload_steps": ["create_new_post_ri_payload","copy_payload","rename_copy","hash_payload","list_capture_directory","launch_whoami","launch_hostname","remove_transient_copy"],
+      "recapture_on_failure_or_outcome": "FORBIDDEN",
+      "stop_after_raw_hash_seal": true
+    },
+    "sensor_coverage_retention_schema": {
+      "schema_id": "VESTA-SDS3-U3-SENSOR-RETENTION-v1",
+      "sensor_class": "CPYTHON_AUDIT_HOOK_USERSPACE_PROVENANCE",
+      "covered_event_families": ["open","os.listdir","os.mkdir","os.rename","os.remove","shutil.copyfile","subprocess.Popen"],
+      "coverage_scope": "CONTROLLED_USERSPACE_WORKLOAD_ONLY",
+      "not_claimed": ["kernel_complete","host_complete","open_world_complete","cross_capture_complete"],
+      "retention": "IMMUTABLE_BY_CONVENTION_AFTER_SHA256_SEAL"
+    },
+    "block_partition_protocol": {
+      "protocol_id": "VESTA-SDS3-U3-ONE-CAPTURE-ONE-BLOCK-v1",
+      "unit_id": "SDS3U3-POSTRI-CTRL-BLOCK-0001",
+      "block_id": "SDS3U3-POSTRI-CTRL-BLOCK-0001",
+      "partition_rule": "ALL_EVENTS_FROM_THE_SINGLE_CAPTURE_ATTEMPT_FORM_ONE_BLOCK",
+      "fixed_before_capture": true,
+      "split_or_merge_after_observation": "FORBIDDEN"
+    },
+    "candidate_generation_protocol": {
+      "protocol_id": "VESTA-SDS3-U3-FUTURE-CANDIDATE-GENERATION-v1",
+      "version_frozen_only": true,
+      "execution_status": "NOT_RUN",
+      "input_unit_identity_field": "unit_id",
+      "outcome_blind": true,
+      "requires_separate_owner_authorization": true
+    },
+    "candidate_domain_boundary": {
+      "schema_id": "VESTA-SDS3-U3-FUTURE-CANDIDATE-DOMAIN-BOUNDARY-v1",
+      "schema_frozen_only": true,
+      "materialization_status": "NOT_RUN",
+      "source_boundary": "ONE_SEALED_U3_BLOCK_ONLY",
+      "ground_truth_allowed": false,
+      "effect_fields_allowed": false
+    },
+    "natural_schema_bindings": {
+      "schema_id": "VESTA-SDS3-U3-NATURAL-SCHEMA-BINDINGS-v1",
+      "version_frozen_only": true,
+      "binding_status": "NOT_RUN",
+      "required_public_fields": ["event_ordinal","observed_at_ns","event_family","attributes","contains_ground_truth"],
+      "contains_ground_truth_required_value": false
+    },
+    "i_ctrl_and_ri2_compiler_version": {
+      "i_ctrl_charter_id": "VESTA-I-CTRL-v1",
+      "ri2_executable_sha256": "b47b621178bb2cc74be17aa0edc9dc4542c738ce949d0d750d07f8ea1504051b",
+      "ri2_verifier_sha256": "faeadb71339772807791dc110f2dbfc9adab01825f087447d0d3cf24f43527a2",
+      "compiler_execution_status": "NOT_RUN_ON_U3"
+    },
+    "instance_enumeration_protocol": {
+      "protocol_id": "VESTA-SDS3-U3-FUTURE-RI2-ENUMERATION-v1",
+      "version_frozen_only": true,
+      "enumeration_status": "NOT_RUN",
+      "all_applicable_instances_required_if_later_authorized": true,
+      "post_peek_rule_change": "FORBIDDEN"
+    },
+    "primary_endpoint_CARD_SHRINK": {
+      "endpoint_id": "CARD_SHRINK",
+      "frozen": true,
+      "scoring_status": "NOT_RUN",
+      "proxy_substitution": "FORBIDDEN"
+    }
+  },
+  "protocol_hashes": {
+    "capture_protocol": "2317926ad3de3101489f79bc6ae66a5954abde35921d5943aa1f14d3e56e1d16",
+    "sensor_coverage_retention_schema": "2b5f0992ae76506a0d6ac0fe9c1e9d46994a374ab404586e4b7e3fbe32e46789",
+    "block_partition_protocol": "75915a39ade916dd01cf99bdeb18d7da514d2ea6ad7261b55960886384ea3535",
+    "candidate_generation_protocol": "80e080569f0a87d39c5e6bf7311b5d5f12ced4843032c26921f5da11205a4126",
+    "candidate_domain_boundary": "60eac09f00ce67208cdbc3c6bdbeff852217fe681e3253173a16d7d30166edc9",
+    "natural_schema_bindings": "780b070ea31a27eeaf15e7711ccc5147535b4fc5dc657fb0016d8fed8fa1b3e0",
+    "i_ctrl_and_ri2_compiler_version": "717099e269a22766d0afd519d20bed67be1683b30668b1185011662eec7111fa",
+    "instance_enumeration_protocol": "78c302dd4c1fdb6cf764e28ea6582eeec3465d8c86de4cfa647940e304dfc522",
+    "primary_endpoint_CARD_SHRINK": "92eab12e0a06a579a639a13c25c8549f2f3b701fe95d4d73f662faf1de9174c0"
+  },
+  "capture": {
+    "capture_id": "SDS3U3-POSTRI-CTRL-20260804-A",
+    "unit_id": "SDS3U3-POSTRI-CTRL-BLOCK-0001",
+    "block_id": "SDS3U3-POSTRI-CTRL-BLOCK-0001",
+    "corpus_label": "controlled_naturalistic_capture",
+    "source_version": "VESTA-SDS3-U3-POSTRI-CONTROLLED-NATURALISTIC-v1",
+    "raw_output_path": "09-experiments/results/VESTA_SDS3_U3_POST_RI_HELD_OUT_CONTROLLED_NATURALISTIC_CAPTURE_v0.1/acquired_raw/SDS3U3-POSTRI-CTRL-BLOCK-0001.audit.jsonl",
+    "attempts_allowed": 1,
+    "post_stack_freeze_only": true,
+    "one_capture_one_block_fixed_before_capture": true,
+    "recapture_policy": "FORBIDDEN",
+    "keep_drop_conditioned_on_sds": "FORBIDDEN",
+    "analysis_after_seal": "READ_ONLY_METADATA_ONLY"
+  },
+  "sensor": {
+    "sensor_class": "CPYTHON_AUDIT_HOOK_USERSPACE_PROVENANCE",
+    "issuer_source_path": "09-experiments/scripts/vesta_sds3_u3_post_ri_held_out_controlled_naturalistic_capture.py",
+    "issuer_source_sha256": "0764cfc01795d29e2670feab5dcd773db4edbb5f63ac761da0a0a1dc4e3341c9",
+    "python_executable_sha256": "0cf37e7be6ee71edef78e6c81f7dcef58237b204af36d6e83393c96538a52372",
+    "python_version": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "host_id": "HPC-Laptop",
+    "event_families": ["open","os.listdir","os.mkdir","os.rename","os.remove","shutil.copyfile","subprocess.Popen"],
+    "contains_ground_truth": false
+  },
+  "retention": {
+    "policy": "IMMUTABLE_BY_CONVENTION_AFTER_SHA256_SEAL",
+    "seal_algorithm": "SHA-256",
+    "post_seal_access": "READ_ONLY_METADATA_AUDIT_AND_REPLAY",
+    "delete_or_replace_raw": "FORBIDDEN"
+  },
+  "prefreeze_prior_use_scan": {
+    "scan_timestamp": "2026-08-04T22:29:00+08:00",
+    "roots": ["08-writing","09-experiments"],
+    "capture_id_historical_hits": 0,
+    "unit_id_historical_hits": 0,
+    "current_implementation_mentions_excluded_from_historical_hits": true
+  },
+  "prior_use_search_identifiers": ["SDS3U3-POSTRI-CTRL-20260804-A","SDS3U3-POSTRI-CTRL-BLOCK-0001"],
+  "forbidden_subject_ids": ["SDS3U2-CTRL-BLOCK-0001","existing_13","diagnostic-39"],
+  "noncontinuation": {
+    "ISOLATION_PERFORMED": false,
+    "CONFIRMATORY_UNIT_REGISTERED": false,
+    "CANDIDATES_MATERIALIZED": false,
+    "RULE_INSTANCES_MATERIALIZED": false,
+    "SDS_ENGINE_RUN": false,
+    "CHANNEL_APPLICABILITY_INSPECTED": false,
+    "SAT_SETS_RESCORED": false,
+    "CARD_SHRINK_SCORED": false,
+    "RECAPTURE_EXECUTED": false,
+    "STACK_MUTATED": false,
+    "ENGINE_RETUNED": false,
+    "INSTANCE_RULES_CHANGED_AFTER_CONTENT_PEEK": false,
+    "HISTORICAL_CTRL_REUSED_AS_U3_SUBJECT": false,
+    "FIFTH_CHANNEL_STARTED": false,
+    "C3_ABSENCE_EXECUTED": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "authorization": {
+    "ISOLATION_AUTHORIZED_BY_THIS_RESULT": false,
+    "EXEC_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "SUPERIORITY_AUTHORIZED": false
+  }
+}

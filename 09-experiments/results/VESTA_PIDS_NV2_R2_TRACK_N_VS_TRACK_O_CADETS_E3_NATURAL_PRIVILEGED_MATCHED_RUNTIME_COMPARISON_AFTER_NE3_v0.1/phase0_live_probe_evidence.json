@@ -1,0 +1,48 @@
+{
+  "ne2_r2_stack": {
+    "status": "READY",
+    "requirements_pass": 11,
+    "requirements_total": 11,
+    "python": "3.9.25",
+    "torch": "1.13.1+cu117",
+    "torch_geometric": "2.5.3",
+    "gensim": "4.3.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "psycopg2": "2.9.10 (dt dec pq3 ext lo64)",
+    "cuda_available": true,
+    "cuda_device_count": 1,
+    "target_instance_id": "Ubuntu-22.04@HPC-Laptop"
+  },
+  "ne3_ingest": {
+    "status": "READY",
+    "data_target": "/opt/vesta-cadets-e3-raw-v0.1",
+    "raw_json_member_count": 10,
+    "completion_marker_count": 2,
+    "postgres_host": "127.0.0.1",
+    "credential_smoke": "cadets_e3|postgres",
+    "listen_addresses": "localhost",
+    "table_counts": {
+      "subject_node_table": 224146,
+      "file_node_table": 316878,
+      "netflow_node_table": 2143601,
+      "event_table": 36484667
+    },
+    "source_manifest_status": "MATCH",
+    "source_manifest_files": 65,
+    "source_manifest_mismatch": 0,
+    "source_manifest_sha256": "12567f008e2eb19e9da9819089541319eb3631630759fd8a3f903aca6d8cf714",
+    "orthrus_commit": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+    "checkpoint_sha256": "71aef0763e4da9b77ef503c40e1eb617e4387ab5767ea4bf8379745f8936e419"
+  },
+  "to1_pipeline": {
+    "status": "NATURAL_EXECUTABLE",
+    "core_script_sha256": "d5ca5666041165ebeed398f6a206135b13566092ee4749e84473314c5c4a26ec",
+    "adapter_attestation_sha256": "20d263ab67c4c313d436c50be7a70dd038daef251a676876e0a834f786764e59",
+    "frozen_runtime_identity": "VESTA_OWN_NATURAL_DIRECT_DEPENDENCY_RECONSTRUCTION"
+  },
+  "probe_scope": "READ_ONLY_PHASE0_REAFFIRMATION",
+  "runtime_arm_invocations_during_probe": 0,
+  "paired_evaluator_invocations_during_probe": 0,
+  "status": "SEALED_EVIDENCE_INPUT"
+}

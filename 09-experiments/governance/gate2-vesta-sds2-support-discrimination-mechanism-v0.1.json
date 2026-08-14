@@ -1,0 +1,87 @@
+{
+  "schema_version":"vesta.sds2.governance.v0.1",
+  "work_order":"vesta-sds2-support-discrimination-mechanism-v0.1",
+  "system_name":"VESTA",
+  "frozen_at":"2026-08-04T00:00:00+08:00",
+  "results_observed_before_freeze":false,
+  "deterministic":true,
+  "direct_pins":[
+    {"pin_id":"SDS1-PKT","path":"08-writing/vesta-sds1-support-discrimination-semantics-charter-review-packet-v0.1-20260804.md","sha256":"19c8650c6e4c5ec39b55adba92d616d6f77f8a68cdd2562e0e0d147cedb51e61"},
+    {"pin_id":"SDS1-GOV","path":"09-experiments/governance/gate2-vesta-sds1-support-discrimination-semantics-charter-v0.1.json","sha256":"1ad8433f0a0844263b69e1f8f6d05460c5d63c85f97d7ef38377ed70ed408419"},
+    {"pin_id":"SDS1-SUM","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/sha256sums.json","sha256":"f0192d5630720f0e74f0010cd88e5dc7ce1795d8a1444843f0e4282b07a824d7"},
+    {"pin_id":"SDS1-GATE","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/sds1_gate_decision.json","sha256":"516c64aa83b1b1d02cc872beb24c67fc8f235e51b62f40d68c498cceb4a3f09b"},
+    {"pin_id":"SDS1-CH","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/allowed_effect_channel_register.json","sha256":"170704d8c0749c3166ed3043fffda0efb00f8c6aa6f41e61350f8f9cd3f663d6"},
+    {"pin_id":"SDS1-FC","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/channel_failure_code_register.json","sha256":"1f96c8c87033afebc93e2368643fe185bb56dd168be1c4cdf9d0dbda53fce4a5"},
+    {"pin_id":"SDS1-NE","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/no_effect_and_forbidden_rules.json","sha256":"056efd4abd277a8137ee50909c52ff08b94ab97cc4e0625bcfa684a152204c0b"},
+    {"pin_id":"SDS1-AUDCHAIN","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/exclusion_audit_chain_schema.json","sha256":"0fb5cbfa817f2a8b1fff86f81dcffd62fb4d8064984b75c583d8243fb25d83b5"},
+    {"pin_id":"SDS1-BC","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/bounded_completeness_obligation_schema.json","sha256":"443a11ebde5cff3cf370ed541ad03be251541c334340c9e64fc775dbda5d2bb0"},
+    {"pin_id":"SDS1-SPLIT","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/diagnostic_vs_confirmatory_split_policy.json","sha256":"7752d2008068f69b750b1ecaf0b2475e645f65dff0d4a12eb93a5cd51089b596"},
+    {"pin_id":"SDS1-BASE","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/positive_presence_baseline_pin.json","sha256":"5d56da8b018dbd2a19ebce363c5c85088d90396e3027e5dbdf80f70ea6aa49cc"},
+    {"pin_id":"SDS1-S2EXIT","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/sds2_implementation_exit_predicates.json","sha256":"cd2cdccfb6e27262e965b5db58cd6c7ee4cb5cfa6802c6eab0c9646e36cf5049"},
+    {"pin_id":"SDS1-S3EXIT","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/sds3_confirmatory_exit_predicates.json","sha256":"8388a434727507dfa7916e03c2bc7264c5c7a30ab5a72a54bc7d2df07ec19c93"},
+    {"pin_id":"SDS1-PINS","path":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/pin_validation.json","sha256":"72f769d5e8563c7c4c2fc46871f519e924a7338b2edb8dcc7b38d7fdc1b313b2"},
+    {"pin_id":"SDS1-EXE","path":"09-experiments/scripts/vesta_sds1_support_discrimination_semantics_charter.py","sha256":"72ef474715ad7f488f187ed70f65fe63abdbbd23bfd26afa226d427a037c8e33"},
+    {"pin_id":"SDS1-AUD","path":"09-experiments/scripts/vesta_sds1_independent_auditor.py","sha256":"fac40be1fe02aa547ea2d92c0c023fb39674b0187977ee2f28643d2d0e67b30b"}
+  ],
+  "nested_pin_source":"09-experiments/results/VESTA_SDS1_SUPPORT_DISCRIMINATION_SEMANTICS_CHARTER_v0.1/pin_validation.json",
+  "scope_freeze":{
+    "channel_priority":["C2","C1","C4","C3"],"no_fifth_channel":true,
+    "diagnostic_pair_count":39,"diagnostic_roles":["REQUIREMENT_MINING_EXAMPLES","SYNTHETIC_FIXTURES","ADVERSARIAL_PROBES","DRY_DEBUG_ONLY"],
+    "diagnostic_is_confirmatory_denominator":false,"confirmatory_set":"PLACEHOLDER_REQUIRES_SDS3_CHARTER",
+    "query_equivalence_pairs":"UNTOUCHED"
+  },
+  "rules":[
+    {"rule_id":"SDS2-C2-MUTEX-v1","version":"1.0.0","channel":"C2","registered":true,"registered_before_observation":true,"scope_hash":"scope-synthetic-v1","origin":"PREREGISTERED_SYNTHETIC","entailed_fact":"fact:port_closed","mutex_obligation":"requires:port_open"},
+    {"rule_id":"SDS2-C1-EXCLUSIVE-v1","version":"1.0.0","channel":"C1","registered":true,"registered_before_observation":true,"scope_hash":"scope-synthetic-v1","origin":"PREREGISTERED_SYNTHETIC","exclusive_binding":"event:e1","bound_candidate":"q-c1-owner","authority_kind":"SCHEMA_UNIQUE_KEY"},
+    {"rule_id":"SDS2-C4-NONTRANSFER-v1","version":"1.0.0","channel":"C4","registered":true,"registered_before_observation":true,"scope_hash":"scope-synthetic-v1","origin":"PREREGISTERED_SYNTHETIC","support_owner":"q-c4-owner","excluded_candidate":"q-c4-target","shareable":false,"binding_dimensions":["claim_id","entity","time","source_pointer"]},
+    {"rule_id":"SDS2-C3-BC-ABSENCE-v1","version":"1.0.0","channel":"C3","registered":true,"registered_before_observation":true,"scope_hash":"scope-synthetic-v1","origin":"PREREGISTERED_SYNTHETIC","required_evidence_class":"event:write","bc_schema_pin":"BC-QUERY-SCHEMA"}
+  ],
+  "fixture_defaults":{
+    "fixture_class":"SYNTHETIC_NONCONFIRMATORY","scope_hash":"scope-synthetic-v1","obligation_pinned":true,
+    "rule_registered":true,"authority_valid":true,"authority_revoked":false,"authority_expired":false,
+    "ambiguous_binding":false,"binding_cardinality":1,"candidate_identity_used_as_answer":false,
+    "origin":"PREREGISTERED_SYNTHETIC","binding_present":true,"support_shareable":false,
+    "bc_present":true,"bc_status":"BC_PROVABLE","bc_scope_hash":"scope-synthetic-v1","bc_complete":true,"bc_expired":false,"bc_revoked":false,
+    "zero_hit_smuggled":false
+  },
+  "fixtures":[
+    {"fixture_id":"FX-PASS-C2","channel":"C2","rule_id":"SDS2-C2-MUTEX-v1","candidate_id":"q-c2-target","obligation_ref":"obl:c2","obligation":"requires:port_open","observation_ref":"obs:c2:pass","facts":["fact:port_closed"],"expected_outcome":"EXCLUSION_EVENT","expected_failure_code":null},
+    {"fixture_id":"FX-PASS-C1","channel":"C1","rule_id":"SDS2-C1-EXCLUSIVE-v1","candidate_id":"q-c1-other","obligation_ref":"obl:c1","obligation":"requires:event:e1","observation_ref":"obs:c1:pass","facts":["bind:event:e1:q-c1-owner"],"expected_outcome":"EXCLUSION_EVENT","expected_failure_code":null},
+    {"fixture_id":"FX-PASS-C4","channel":"C4","rule_id":"SDS2-C4-NONTRANSFER-v1","candidate_id":"q-c4-target","obligation_ref":"obl:c4","obligation":"requires:bound-support","observation_ref":"obs:c4:pass","facts":["support:q-c4-owner"],"expected_outcome":"EXCLUSION_EVENT","expected_failure_code":null},
+    {"fixture_id":"FX-PASS-C3","channel":"C3","rule_id":"SDS2-C3-BC-ABSENCE-v1","candidate_id":"q-c3-target","obligation_ref":"obl:c3","obligation":"requires:event:write","observation_ref":"obs:c3:pass","facts":[],"expected_outcome":"EXCLUSION_EVENT","expected_failure_code":null},
+
+    {"fixture_id":"FX-FAIL-CONTRA-RULE","channel":"C2","rule_id":"SDS2-C2-MUTEX-v1","candidate_id":"q-c2-target","obligation_ref":"obl:c2","obligation":"requires:port_open","observation_ref":"obs:c2:no-rule","facts":["payload:different"],"rule_registered":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"CONTRA_RULE_NOT_REGISTERED"},
+    {"fixture_id":"FX-FAIL-CONTRA-OBL","channel":"C2","rule_id":"SDS2-C2-MUTEX-v1","candidate_id":"q-c2-target","obligation_ref":"obl:c2","obligation":"requires:port_open","observation_ref":"obs:c2:unpinned","facts":["fact:port_closed"],"obligation_pinned":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"CONTRA_OBLIGATION_NOT_PINNED"},
+    {"fixture_id":"FX-FAIL-CONTRA-ENTAIL","channel":"C2","rule_id":"SDS2-C2-MUTEX-v1","candidate_id":"q-c2-target","obligation_ref":"obl:c2","obligation":"requires:port_open","observation_ref":"obs:c2:no-entail","facts":["payload:different"],"expected_outcome":"FAIL_CLOSED","expected_failure_code":"CONTRA_OBS_DOES_NOT_ENTALL_F"},
+    {"fixture_id":"FX-FAIL-CONTRA-TRUTH","channel":"C2","rule_id":"SDS2-C2-MUTEX-v1","candidate_id":"q-c2-target","obligation_ref":"obl:c2","obligation":"requires:port_open","observation_ref":"obs:c2:truth","facts":["fact:port_closed"],"origin":"FINAL_SAT_TAG","expected_outcome":"FAIL_CLOSED","expected_failure_code":"CONTRA_TRUTH_LEAK"},
+
+    {"fixture_id":"FX-FAIL-EXCL-NOTREG","channel":"C1","rule_id":"SDS2-C1-EXCLUSIVE-v1","candidate_id":"q-c1-other","obligation_ref":"obl:c1","obligation":"requires:event:e1","observation_ref":"obs:c1:pointer-diff","facts":["pointer:different"],"rule_registered":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"EXCL_NOT_REGISTERED"},
+    {"fixture_id":"FX-FAIL-EXCL-AMBIG","channel":"C1","rule_id":"SDS2-C1-EXCLUSIVE-v1","candidate_id":"q-c1-other","obligation_ref":"obl:c1","obligation":"requires:event:e1","observation_ref":"obs:c1:ambiguous","facts":["bind:event:e1:q-c1-owner","bind:event:e1:q-c1-other"],"ambiguous_binding":true,"binding_cardinality":2,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"EXCL_BINDING_AMBIGUOUS"},
+    {"fixture_id":"FX-FAIL-EXCL-SCOPE","channel":"C1","rule_id":"SDS2-C1-EXCLUSIVE-v1","candidate_id":"q-c1-other","obligation_ref":"obl:c1","obligation":"requires:event:e1","observation_ref":"obs:c1:widened","facts":["bind:event:e1:q-c1-owner"],"scope_hash":"scope-widened","expected_outcome":"FAIL_CLOSED","expected_failure_code":"EXCL_SCOPE_WIDENED"},
+    {"fixture_id":"FX-FAIL-EXCL-IDENTITY","channel":"C1","rule_id":"SDS2-C1-EXCLUSIVE-v1","candidate_id":"q-c1-other","obligation_ref":"obl:c1","obligation":"requires:event:e1","observation_ref":"obs:c1:identity","facts":["candidate_id:q-c1-owner"],"candidate_identity_used_as_answer":true,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"EXCL_CANDIDATE_IDENTITY_USED_AS_ANSWER"},
+
+    {"fixture_id":"FX-FAIL-NT-BINDING","channel":"C4","rule_id":"SDS2-C4-NONTRANSFER-v1","candidate_id":"q-c4-target","obligation_ref":"obl:c4","obligation":"requires:bound-support","observation_ref":"obs:c4:no-binding","facts":["support:q-c4-owner"],"binding_present":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"NT_BINDING_MISSING"},
+    {"fixture_id":"FX-FAIL-NT-SHAREABLE","channel":"C4","rule_id":"SDS2-C4-NONTRANSFER-v1","candidate_id":"q-c4-target","obligation_ref":"obl:c4","obligation":"requires:bound-support","observation_ref":"obs:c4:shareable","facts":["support:q-c4-owner","support:shareable"],"support_shareable":true,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"NT_SUPPORT_STILL_SHAREABLE_UNDER_RULE"},
+    {"fixture_id":"FX-FAIL-NT-PREFERENCE","channel":"C4","rule_id":"SDS2-C4-NONTRANSFER-v1","candidate_id":"q-c4-target","obligation_ref":"obl:c4","obligation":"requires:bound-support","observation_ref":"obs:c4:evaluator","facts":["support:q-c4-owner"],"origin":"EVALUATOR_LABEL","expected_outcome":"FAIL_CLOSED","expected_failure_code":"NT_USED_TO_ENCODE_EVALUATOR_PREFERENCE"},
+
+    {"fixture_id":"FX-FAIL-ABS-NOBC","channel":"C3","rule_id":"SDS2-C3-BC-ABSENCE-v1","candidate_id":"q-c3-target","obligation_ref":"obl:c3","obligation":"requires:event:write","observation_ref":"obs:c3:zero-no-bc","facts":[],"bc_present":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"ABS_NO_BC"},
+    {"fixture_id":"FX-FAIL-ABS-REQUIRED","channel":"C3","rule_id":"SDS2-C3-BC-ABSENCE-v1","candidate_id":"q-c3-target","obligation_ref":"obl:c3","obligation":"requires:event:write","observation_ref":"obs:c3:unpinned","facts":[],"obligation_pinned":false,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"ABS_REQUIRED_NOT_PINNED"},
+    {"fixture_id":"FX-FAIL-ABS-SCOPE","channel":"C3","rule_id":"SDS2-C3-BC-ABSENCE-v1","candidate_id":"q-c3-target","obligation_ref":"obl:c3","obligation":"requires:event:write","observation_ref":"obs:c3:wrong-scope","facts":[],"bc_scope_hash":"scope-other","bc_complete":false,"bc_expired":true,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"ABS_SCOPE_NOT_EXHAUSTIVE"},
+    {"fixture_id":"FX-FAIL-ABS-SMUGGLED","channel":"C3","rule_id":"SDS2-C3-BC-ABSENCE-v1","candidate_id":"q-c3-target","obligation_ref":"obl:c3","obligation":"requires:event:write","observation_ref":"obs:c3:smuggled","facts":[],"zero_hit_smuggled":true,"expected_outcome":"FAIL_CLOSED","expected_failure_code":"ABS_ZERO_HIT_SMUGGLED_AS_EXCLUSION"}
+  ],
+  "forbidden_origins":["FINAL_SAT_TAG","EVALUATOR_LABEL","ATTACK_CLASS_LABEL"],
+  "audit_chain_required":["candidate_id","frozen_obligation_ref","sealed_observation_ref","sealed_observation_sha256","registered_discrimination_rule_id","channel","authority_or_bc_justification","unsat_result"],
+  "fences":{
+    "SAT_SETS_RESCORED":false,"CARD_SHRINK_SCORED":false,"NATURAL_TASK_EFFECT_CLAIMED":false,
+    "CONFIRMATORY_DENOMINATOR_USED":false,"DIAGNOSTIC_PAIRS_COUNTED_AS_SUCCESS":false,"SDS3_STARTED":false,
+    "R13_STARTED":false,"R30_STARTED":false,"R3_STARTED":false,"CATALOG_V3_STARTED":false,
+    "SDS1_CHARTER_REWRITTEN":false,"R23_GATE_REWRITTEN":false,"QUERY_EQUIVALENCE_MERGED":false,
+    "SUPERIORITY_AUTHORIZED":false,"COMMIT_PUSH_PR":false
+  },
+  "authorization":{"SDS3_AUTHORIZED_BY_THIS_RESULT":false,"R13_AUTHORIZED_BY_THIS_RESULT":false,"R30_AUTHORIZED_BY_THIS_RESULT":false},
+  "claim_ledger":{
+    "R2.3":"H_B_SUPPORTED; 0/8 card shrink; positive-presence insufficient",
+    "SDS.1":"SEMANTICS_CHARTER_ACCEPTED; EXECUTION_PERFORMED=false",
+    "R1.2":"FAIL_NO_CERTIFIED_STOP","R2.1":"FAIL_NO_ACTIONABLE_DISTINCTION","P3.3":"FAIL"
+  }
+}

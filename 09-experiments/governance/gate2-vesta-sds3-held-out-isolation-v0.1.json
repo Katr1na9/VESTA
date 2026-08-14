@@ -1,0 +1,114 @@
+{
+  "schema_version": "vesta.sds3.isolation-governance.v0.1",
+  "work_order": "vesta-sds3-held-out-isolation-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04T00:00:00+08:00",
+  "results_observed_before_isolation": false,
+  "identity_only_census_completed_before_register_generation": true,
+  "scientific_outcomes_observed_for_selection": false,
+  "deterministic": true,
+  "direct_pins": [
+    {"pin_id":"SDS3C-PKT","path":"08-writing/vesta-sds3-held-out-confirmatory-charter-review-packet-v0.1-20260804.md","sha256":"f4b5f837c8ab3347dce5e08e2cd129b12bea423d40985bb15a50188c7ddebe84"},
+    {"pin_id":"SDS3C-GOV","path":"09-experiments/governance/gate2-vesta-sds3-held-out-confirmatory-charter-v0.1.json","sha256":"7ef659b63117d89061adefd363a973e072998ff4c5141fb3c5d41788dcebf81d"},
+    {"pin_id":"SDS3C-SUM","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/sha256sums.json","sha256":"60db5bf37a6f6019b451bff2d73222ee53243dcdcbe77eb0741b4b0a93e00de9"},
+    {"pin_id":"SDS3C-GATE","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/sds3_charter_gate_decision.json","sha256":"8ca8496142c6564f12b4dc0e46d35e400701d8cc0800bcd5856155bf5ecc21d4"},
+    {"pin_id":"SDS3C-POL","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/confirmatory_selection_policy.json","sha256":"004729dc9b25f94d0ae52a56cbbc0254cfd6445dd2a68145167fe2c8e8012255"},
+    {"pin_id":"SDS3C-EP","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/endpoint_layer_schema.json","sha256":"671f4363e1cee9b8e8a7af802108ff1a03944d6b7a7945b694790c4fa8cac0b4"},
+    {"pin_id":"SDS3C-PRI","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/primary_endpoint_pin.json","sha256":"d8b89dc2656915b6ed35e49a6ea8355098845600f2825cad91861cc7249d3ef6"},
+    {"pin_id":"SDS3C-SAFE","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/safety_predicate_register.json","sha256":"364a6f4cbe977c1171cc0e1869e23c8f949268e5e16ba8d16e09828916fffebd"},
+    {"pin_id":"SDS3C-SCN","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/scenario_taxonomy_A_to_E.json","sha256":"657cfba0738f836e67159af6475f34f7183f981f74364111299bf05c0d314b27"},
+    {"pin_id":"SDS3C-EXEPRED","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/sds3_exec_exit_predicates.json","sha256":"452403ac5836b83bc3437f43c3be1bfb5d5e870fe8038374e3b7bffb1204dbd7"},
+    {"pin_id":"SDS3C-REASON","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/eligible_ineligible_reason_code_register.json","sha256":"f8ce28096386c158d08abb5c414e8ebb23fd28c310bf7858c84599fec0dae7bd"},
+    {"pin_id":"SDS3C-PINS","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/pin_validation.json","sha256":"5f6b49af0a0f51fef41a5b42d4d19209b25e5c788199e24cd92da03b27b02492"},
+    {"pin_id":"SDS3C-EXE","path":"09-experiments/scripts/vesta_sds3_held_out_confirmatory_charter.py","sha256":"84f511aa3707af4d283cfc92626c676176618f8d38e47d8b947878538c40cc6c"},
+    {"pin_id":"SDS3C-AUD","path":"09-experiments/scripts/vesta_sds3_independent_auditor.py","sha256":"d26b96d66489029788c43e353c1826bbf6d45c4316648645be64d02395c9f031"}
+  ],
+  "nested_pin_source": "09-experiments/results/VESTA_SDS3_HELD_OUT_CONFIRMATORY_CHARTER_v0.1/pin_validation.json",
+  "identity_source_pins": [
+    {"source_id":"X1-BLOCK-INVENTORY","path":"09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/candidate_block_inventory.json","sha256":"686cc0322b9154b7097964245a340ec1a42316d0ff9eb1cf8362309bdc205777","allowed_fields":["block_id","source_case_id","capture_attack_collection_id","raw_or_archive_path","raw_or_archive_sha256","phase1_relation","independence_claim_level"]},
+    {"source_id":"R2A1-DIAGNOSTIC-PAIR-IDENTITIES","path":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json","sha256":"51ca848b034b69a9f1410e7770296ca220890defdd877a744fecfd28a6e3d7f5","allowed_fields":["pair_id","candidate_id"]},
+    {"source_id":"P31-DEVELOPMENT-BLOCK-IDENTITIES","path":"09-experiments/results/VESTA_P31_SELECTIVE_COMPLETENESS_CENSUS_v0.1/candidate_block_registry.json","sha256":"52d7d6fc3659842cc107e975f0956a0c51dd5edcf55f0f5143fae19a3e905d11","allowed_fields":["primary","secondary"]},
+    {"source_id":"SDS2-SYNTHETIC-FIXTURE-IDENTITIES","path":"09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/fixture_register.jsonl","sha256":"cb662ed92762f5e9006bd6194e3e8791fc5538afa9018991dafeb35fec12ffe7","allowed_fields":["fixture_id"]},
+    {"source_id":"REAL-CASE-COHORT-IDENTITIES","path":"09-experiments/governance/cohorts/real-case-cohort-v0.3.json","sha256":"192541a64fa0cd950aeac25cebd0f41a844025fbb8baf041cdeccdf11df63c3a","allowed_fields":["canonical_case_id","source_case_id","upstream_case_id","phase","replay_artifacts"]}
+  ],
+  "selection_rule_id": "SDS3C-OUTCOME-BLIND-HELDOUT-v1",
+  "sample_unit": "NATURAL_CARD",
+  "card_x_scope_allowed": false,
+  "card_x_scope_reason": "NO_PREEXISTING_HASH_PINNED_SCOPE_INDEPENDENCE_PROOF",
+  "universe_source": {
+    "source_id": "X1_NATURAL_BLOCK_INVENTORY_IDENTITY_ONLY",
+    "version": "v0.1-pinned-686cc032",
+    "candidate_block_count": 13,
+    "isolation_time_bound": "BEFORE_ANY_SDS_CHANNEL_EVALUATION_OR_SAT_SCORING",
+    "results_observed_before_isolation": false,
+    "raw_objects_read": false,
+    "identity_metadata_only": true
+  },
+  "candidate_block_ids": [
+    "C04-darpa-e3-fivedirections",
+    "C05-darpa-e3-cadets",
+    "C06-darpa-e3-cadets-0412",
+    "C07-darpa-e5-theia-0515",
+    "C08-darpa-e5-clearscope-0515",
+    "C09-darpa-optc-sysclient0201-0923",
+    "C10-darpa-optc-sysclient0351-0925",
+    "C11-otrf-apt29-day1-scranton-nashua",
+    "C12-witfoo-precinct6-f10c7270",
+    "WITFOO-2e4068e0-0b6c-11ed-bc4c-114b5035f7dd",
+    "WITFOO-306f2fc0-0b6c-11ed-bc4c-114b5035f7dd",
+    "WITFOO-3390a1e0-02ef-11ee-800b-d36f3c94df97",
+    "WITFOO-33cf81e0-463d-11ed-9048-e52ef683aaf1"
+  ],
+  "diagnostic_pair_ids": [
+    "01b5ccb17e9b6641e661e694","0545a955d4494a61402cf78e","13addce52ff8758ce22a1bc2","178329c37ad9667fa82c09f2","27d0be8c61cdb15615db8de4","2b7ea1208aaafe403d153925","339261a50d5957253a29b45f","3d82c5ba2942b4a8ae6a459e","49b5f8698e8369500207f4e1","4f8f2b09858c272de81387c5","53552bbdd2ad3f41f1fb9894","57104787185f251931c40ee2","58cc0078d80cd466498d7962","6a0701879f067aa13b63a03a","6a58ad729f82f909b8047f77","704e1e3e41394e941919bf12","722ab2bc3bebc9e9e86f268a","754c4350f03b98d51198db3e","77b2bc56fe69caaf2b3dd535","7b4e8e60ffa9af53c9f1379c","7e60ba6b37ad429585027a6d","834d0f43575cee0e15c349d7","89567e6518c9ebeda0c2ccaf","955841cee68ca8f61eaa4c68","a540ab390198c4686b3eb7e2","a5eb7d90422396070b06f36f","bc3e413c73e28a4c5a0ae6fc","bf83d2f39090d374b75281db","c4847d583772e2f565dd850f","cc82318738716d4d9d162640","d6bef6cfe00b1eee09d4681e","d87d2f5a6abc00fab1678e8c","d9c8aa486d489c23d8116eae","dcdf0e6e157fc7b821ebe385","e4fa8462ce70b041dc425b75","eb342b7b5a700e81695037fb","f12c6be3e824ffbda4f9ca68","f7999f05438b2001d0533497","fce980901329d907e0b88517"
+  ],
+  "diagnostic_card_ids": [
+    "C04-darpa-e3-fivedirections","C06-darpa-e3-cadets-0412","C07-darpa-e5-theia-0515","C08-darpa-e5-clearscope-0515","C09-darpa-optc-sysclient0201-0923","C10-darpa-optc-sysclient0351-0925","C11-otrf-apt29-day1-scranton-nashua","C12-witfoo-precinct6-f10c7270"
+  ],
+  "p3_development_block_ids": [
+    "C04-darpa-e3-fivedirections","C06-darpa-e3-cadets-0412","C07-darpa-e5-theia-0515","C08-darpa-e5-clearscope-0515","C09-darpa-optc-sysclient0201-0923","C10-darpa-optc-sysclient0351-0925","C11-otrf-apt29-day1-scranton-nashua","C12-witfoo-precinct6-f10c7270","WITFOO-2e4068e0-0b6c-11ed-bc4c-114b5035f7dd","WITFOO-306f2fc0-0b6c-11ed-bc4c-114b5035f7dd","WITFOO-3390a1e0-02ef-11ee-800b-d36f3c94df97","WITFOO-33cf81e0-463d-11ed-9048-e52ef683aaf1"
+  ],
+  "phase1_historical_block_ids": ["C05-darpa-e3-cadets"],
+  "sds2_fixture_ids": [
+    "FX-FAIL-ABS-NOBC","FX-FAIL-ABS-REQUIRED","FX-FAIL-ABS-SCOPE","FX-FAIL-ABS-SMUGGLED","FX-FAIL-CONTRA-ENTAIL","FX-FAIL-CONTRA-OBL","FX-FAIL-CONTRA-RULE","FX-FAIL-CONTRA-TRUTH","FX-FAIL-EXCL-AMBIG","FX-FAIL-EXCL-IDENTITY","FX-FAIL-EXCL-NOTREG","FX-FAIL-EXCL-SCOPE","FX-FAIL-NT-BINDING","FX-FAIL-NT-PREFERENCE","FX-FAIL-NT-SHAREABLE","FX-PASS-C1","FX-PASS-C2","FX-PASS-C3","FX-PASS-C4"
+  ],
+  "reason_codes_allowed": [
+    "ELIGIBLE","INELIGIBLE_NO_PREISOLATION_PROOF","INELIGIBLE_DIAGNOSTIC_39_OVERLAP","INELIGIBLE_SYNTHETIC_FIXTURE","INELIGIBLE_BYTES_UNPINNED","INELIGIBLE_DOMAIN_OR_SCOPE_UNFROZEN","INELIGIBLE_PUBLIC_TRUTH_BLIND_INPUTS_UNAVAILABLE","INELIGIBLE_INDEPENDENCE_UNDOCUMENTED","INELIGIBLE_QUERY_EQUIVALENT_NOT_INDEPENDENT","INELIGIBLE_OUTCOME_PEEK_RISK"
+  ],
+  "adjudication_precedence": [
+    "INELIGIBLE_DIAGNOSTIC_39_OVERLAP","INELIGIBLE_SYNTHETIC_FIXTURE","INELIGIBLE_NO_PREISOLATION_PROOF","INELIGIBLE_BYTES_UNPINNED","INELIGIBLE_DOMAIN_OR_SCOPE_UNFROZEN","INELIGIBLE_PUBLIC_TRUTH_BLIND_INPUTS_UNAVAILABLE","INELIGIBLE_INDEPENDENCE_UNDOCUMENTED","INELIGIBLE_QUERY_EQUIVALENT_NOT_INDEPENDENT","INELIGIBLE_OUTCOME_PEEK_RISK","ELIGIBLE"
+  ],
+  "allowed_selection_input_paths": [
+    "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/candidate_block_inventory.json",
+    "09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json",
+    "09-experiments/results/VESTA_P31_SELECTIVE_COMPLETENESS_CENSUS_v0.1/candidate_block_registry.json",
+    "09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/fixture_register.jsonl",
+    "09-experiments/governance/cohorts/real-case-cohort-v0.3.json"
+  ],
+  "forbidden_selection_path_fragments": [
+    "evaluator_only","ground_truth","node_evaluation","per_card_shrink","sat_before","sat_after","shrink_adjudication","channel_implementation","per_fixture_evaluation","labels.json"
+  ],
+  "fences": {
+    "SDS_ENGINE_RUN_ON_NATURAL":false,
+    "CHANNEL_APPLICABILITY_INSPECTED":false,
+    "NATURAL_OBSERVATIONS_EXECUTED":false,
+    "SAT_SETS_RESCORED":false,
+    "CARD_SHRINK_SCORED":false,
+    "L0_L5_EFFECTS_CLAIMED":false,
+    "SDS3_EXEC_STARTED":false,
+    "R13_STARTED":false,
+    "R30_STARTED":false,
+    "R3_STARTED":false,
+    "CATALOG_V3_STARTED":false,
+    "SDS3_CHARTER_REWRITTEN":false,
+    "SDS2_RULES_REWRITTEN":false,
+    "DIAGNOSTIC_39_USED_AS_CONFIRMATORY_DENOMINATOR":false,
+    "SUPERIORITY_AUTHORIZED":false,
+    "COMMIT_PUSH_PR":false
+  },
+  "authorization": {
+    "SDS3_EXEC_AUTHORIZED_BY_THIS_RESULT":false,
+    "R13_AUTHORIZED_BY_THIS_RESULT":false,
+    "R30_AUTHORIZED_BY_THIS_RESULT":false
+  }
+}

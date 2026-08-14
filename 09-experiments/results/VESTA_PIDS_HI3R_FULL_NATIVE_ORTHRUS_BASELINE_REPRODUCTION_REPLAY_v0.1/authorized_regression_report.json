@@ -1,0 +1,1 @@
+{"effective_passes":120,"native_pipeline_executed":false,"schema_version":"vesta.pids.hi3r.authorized-regression.v0.1","skipped":1,"status":"PASS","suites":["HI1","HI2","HI3","HI3A-v0.1","HI3A-R1","HI3R"],"tests_run":121}

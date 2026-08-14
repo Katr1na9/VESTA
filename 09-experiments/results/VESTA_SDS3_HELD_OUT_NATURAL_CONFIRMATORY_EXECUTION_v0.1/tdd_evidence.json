@@ -1,0 +1,1 @@
+{"green":{"returncode":0,"tests":11},"method":"RED_THEN_GREEN","pass":true,"red":{"expected_failure":"FileNotFoundError: vesta_sds3_held_out_natural_confirmatory_execution.py","recorded_before_implementation":true,"returncode":1},"schema_version":"vesta.sds3.exec.tdd.v0.1"}

@@ -1,0 +1,1 @@
+{"documented_dependencies":{"cuda":"11.7","gensim":"4.3.1","java":"8","os":"Ubuntu 22.04","postgresql":"required","python":"3.9","pytorch":"1.13.1","torch_geometric":"2.5.3"},"network_install_performed":false,"reason":"semantic blocker reached before dependency instantiation","schema_version":"vesta.pids.hi3r.dependencies.v0.1","status":"NOT_EXECUTION_QUALIFIED"}

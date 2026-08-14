@@ -1,0 +1,1 @@
+{"capture_attempt_marker_created":false,"counts_as_capture_attempt":false,"dry_validation_runs_before_attempt":1,"expected_result":"PASS_NO_MARKER_NO_RAW","marker_or_raw_created_by_dry_validation":false,"pass":true,"raw_bytes_created":false,"schema_version":"vesta.sds3.u4.dry-validation.v0.1"}

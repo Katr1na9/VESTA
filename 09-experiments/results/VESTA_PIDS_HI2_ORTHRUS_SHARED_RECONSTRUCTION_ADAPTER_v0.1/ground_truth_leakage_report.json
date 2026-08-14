@@ -1,0 +1,1 @@
+{"GROUND_TRUTH_LEAKAGE":0,"all_gt_explicitly_evaluator_only":true,"evaluator_only_rows":3,"forbidden_tokens_absent_from_shared_policy_object":true,"pass":true,"policy_surface_sha256":"716fed5e9c62ae6444fb94b856aca942276f6b5935228fb1adc9e3f3de8a1750","schema_version":"vesta.pids.hi2.ground-truth-leakage.v0.1"}

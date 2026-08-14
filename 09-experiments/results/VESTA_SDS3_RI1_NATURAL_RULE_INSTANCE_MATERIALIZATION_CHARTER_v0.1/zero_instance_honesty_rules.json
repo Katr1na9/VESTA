@@ -1,0 +1,1 @@
+{"future_card_shrink_gt_zero_required":false,"n_channel_applicable_gt_zero_required":false,"n_rule_instances_gt_zero_required":false,"pass":true,"ri1_materialized_instance_count":0,"schema_version":"vesta.sds3.ri1.zero-instance-honesty.v0.1","zero_instance_is_valid_outcome":true,"zero_instances_alone_mean_protocol_failure":false}

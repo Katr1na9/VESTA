@@ -1,0 +1,16 @@
+{
+  "work_order": "vesta-pids-nv2-r2-track-n-vs-track-o-cadets-e3-natural-privileged-matched-runtime-comparison-after-ne3-v0.1",
+  "freeze_point": "TRACK_N_FEATURE_MODEL_TRAINING_BEFORE_ANY_RECONSTRUCTION_OR_PAIRED_SCORE",
+  "comparative_scores_observed_before_freeze": false,
+  "track_n_reconstruction_output_observed_before_freeze": false,
+  "track_o_arm_started_before_freeze": false,
+  "path": "09-experiments/scripts/vesta_pids_nv2_r2_join_and_evaluate.py",
+  "sha256": "8982cb22cd306f58eebe60f7cf5bf75e97d71ae507189fe5869a1d692c33acd3",
+  "evaluator_authority": "SEALED_COMMON_WRAPPER_OVER_OFFICIAL_CADETS_E3_GT_SURFACE",
+  "registered_gt_edge_rule": "EVENT_BOTH_ENDPOINTS_IN_OFFICIAL_GT_NODE_SET_WITHIN_FROZEN_NB1_WINDOWS",
+  "evaluation_order": "AFTER_BOTH_ARM_OUTPUT_SEALS_ONLY",
+  "zero_imputation": "FORBIDDEN",
+  "superiority_authorized": false,
+  "post_freeze_edit": "FORBIDDEN",
+  "status": "FROZEN"
+}

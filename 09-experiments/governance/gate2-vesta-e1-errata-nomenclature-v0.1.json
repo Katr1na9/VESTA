@@ -1,0 +1,41 @@
+{
+  "schema_version": "vesta.e1.errata-nomenclature.v0.1",
+  "work_order": "vesta-e1-errata-nomenclature-v0.1",
+  "date": "2026-08-03",
+  "errata_class": "NON_SUBSTANTIVE_NOMENCLATURE_ONLY",
+  "parent_accept": {
+    "work_order": "vesta-e1-comparative-evaluation-charter-v0.1",
+    "reviewer_decision": "ACCEPT",
+    "success_criterion": "SUCCESS-A",
+    "review_packet_sha256_at_accept": "9d4a3b386d0d05afae3447e837f3a60681c710a89e3d21e0080ac25216045c98",
+    "charter_sha256_at_accept": "a741828f259322c0f9294dfba8722b7d12b5fa1d78f18040eda5c7d0ddef9b25",
+    "sha256sums_sha256_at_accept": "000c4fdf4d18133d658ac9d9771c8df4d9c9aceb68acb0c075953a1f7c216553"
+  },
+  "change": {
+    "from": ["C1", "C2", "C3", "C4", "C5"],
+    "to": ["D1", "D2", "D3", "D4", "D5"],
+    "field": "claim_ceiling_for_evaluation_claims.json:post_accept_draft_skeleton_only",
+    "also": {
+      "finding_ids_reserved": "F1-F5",
+      "holds.C3": "unchanged Track C3 = NOT_AUTHORIZED",
+      "forbidden_text": "C1/C2/C3 -> Track C1/C2/C3"
+    }
+  },
+  "unchanged": [
+    "RQ1-RQ6",
+    "A0-A5",
+    "M0-M3",
+    "B9/B10 ablations",
+    "information_access_matrix",
+    "metrics",
+    "results_observed_before_freeze=false",
+    "formal_comparative_runs_executed=false",
+    "comparative_claims_authorized=false",
+    "H1_FULL",
+    "P_CROSS_UP",
+    "GLOBAL_P_ALT_UNSAT",
+    "Track C3"
+  ],
+  "accepted_review_packet_bytes_immutable": true,
+  "reason": "Avoid collision between paper contribution skeleton C* and frozen planning Track C3"
+}

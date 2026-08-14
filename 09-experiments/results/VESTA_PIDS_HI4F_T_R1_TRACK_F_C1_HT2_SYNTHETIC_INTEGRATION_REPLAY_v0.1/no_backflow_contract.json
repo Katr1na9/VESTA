@@ -1,0 +1,1 @@
+{"fail_code":"FAIL_HT2_BACKFLOW","protected_objects":["validated_input","gt_dependency_dispositions","focal_triggers","raw_slots","trace_proposals","selected_subgraph","raw_hypotheses","support_witnesses","identity_lineage","track_f_diagnostics","cost_counters","original_f6_batch","derived_ht2_batch"]}

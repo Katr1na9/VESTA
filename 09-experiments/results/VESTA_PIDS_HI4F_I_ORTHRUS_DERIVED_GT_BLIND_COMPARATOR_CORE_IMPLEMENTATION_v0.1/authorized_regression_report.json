@@ -1,0 +1,1 @@
+{"combined_passed":90,"hi4f_charter_tests":"PASS","ht1_semantics_tests":"PASS","ht2_manifest":{"entries":140,"mismatch":0,"missing":0,"status":"MATCH"},"ht2_runtime_imported":false,"ht2_runtime_invoked":false,"ht2_runtime_tests":"NOT_RUN_SCOPE_FENCE","status":"PASS_WITH_HT2_RUNTIME_TESTS_NOT_RUN_SCOPE_FENCE"}

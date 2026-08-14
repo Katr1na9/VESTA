@@ -1,0 +1,1 @@
+{"native_command_executed":false,"native_runtime_imported":false,"primary_blocker":"SEMANTIC_PATCH_REQUIRED","schema_version":"vesta.pids.hi3r.runtime-capability.v0.1","secondary_environment_findings":{"docker":false,"documented_python_3_9":false,"java":false,"postgresql_client":false,"wsl_distribution":false},"status":"BLOCKED"}

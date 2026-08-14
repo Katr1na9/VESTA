@@ -1,0 +1,34 @@
+{
+  "work_order": "vesta-pids-nv2-r2-track-n-vs-track-o-cadets-e3-natural-privileged-matched-runtime-comparison-after-ne3-v0.1",
+  "freeze_point": "TRACK_N_FEATURE_MODEL_TRAINING_BEFORE_ANY_RECONSTRUCTION_OR_PAIRED_SCORE",
+  "comparative_scores_observed_before_freeze": false,
+  "track_n_reconstruction_output_observed_before_freeze": false,
+  "track_o_arm_started_before_freeze": false,
+  "implementation_rows": [
+    {
+      "path": "09-experiments/scripts/vesta_pids_nv2_r2_track_n_runtime.sh",
+      "sha256": "3814bf5a8e3eb158ea381e6d5c85df080e73d01389a3ca6dbc3296e590d01772",
+      "role": "OFFICIAL_TRACK_N_PROCESS_WRAPPER_ONLY"
+    },
+    {
+      "path": "09-experiments/scripts/vesta_pids_nv2_r2_track_n_postprocess.py",
+      "sha256": "6eeb097627800291ccb66feb37eb4ab219871dbaf31da7eef5085671c0cfb663",
+      "role": "EXACT_DB_UUID_NATIVE_OUTPUT_SEAL"
+    },
+    {
+      "path": "09-experiments/scripts/vesta_pids_nv2_r2_track_o_runtime.py",
+      "sha256": "38ebc5d8314cdbb43ebba3afdd23d88ae22050afaece1532da4d4777879ea2c9",
+      "role": "FROZEN_TO1_NATURAL_RUNTIME_AND_OUTPUT_SEAL"
+    },
+    {
+      "path": "09-experiments/scripts/vesta_pids_nv2_r2_comparison.py",
+      "sha256": "5b9bec541a838051ba9b5020c7b59bf95a6d96b846ca63f5fe6c4cfe6bab97ea",
+      "role": "NB1_EXACT_IDENTITY_JOIN_AND_PAIRED_EVALUATOR"
+    }
+  ],
+  "identity_join": "LOWERCASE_CANONICAL_UUID_NO_PID_OR_PATH_HEURISTIC_JOIN",
+  "zero_imputation": "FORBIDDEN",
+  "post_freeze_upgrade": "FORBIDDEN",
+  "superiority_authorized": false,
+  "status": "FROZEN"
+}

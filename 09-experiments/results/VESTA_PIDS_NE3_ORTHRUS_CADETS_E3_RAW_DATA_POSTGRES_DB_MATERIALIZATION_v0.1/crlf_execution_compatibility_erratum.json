@@ -1,0 +1,26 @@
+{
+  "schema_version": "vesta-pids-ne3-crlf-execution-compatibility-erratum-v0.1",
+  "frozen_before_compatibility_execution": true,
+  "observed_failure": "ORTHRUS_CREATE_DATABASE_SH_UNEXPECTED_EOF_BEFORE_SQL",
+  "official_script": "09-experiments/external/ORTHRUS_e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543/settings/scripts/create_database.sh",
+  "official_script_sha256": "417f0f49e8ecb9da67cc8e628d3d61e4aabf8be446296d677e87e4b18cf0f45a",
+  "root_cause": "The accepted Windows-hosted ORTHRUS source bytes use CRLF; Bash therefore sees the heredoc terminator as EOF\\r and exits before executing SQL.",
+  "database_state_before_remediation": {
+    "cadets_e3_exists": false,
+    "existing_databases": [
+      "postgres",
+      "template0",
+      "template1"
+    ]
+  },
+  "frozen_command": "sed 's/\\r$//' <official create_database.sh> | runuser -u postgres -- bash -s -- CADETS_E3",
+  "normalization_scope": "execution stream only",
+  "source_tree_written": false,
+  "semantic_tokens_changed": false,
+  "sql_changed": false,
+  "dataset_changed": false,
+  "database_name_changed": false,
+  "comparison_runtime_authorized": false,
+  "paired_evaluator_authorized": false,
+  "fail_closed_if_schema_not_exactly_four_registered_tables": true
+}

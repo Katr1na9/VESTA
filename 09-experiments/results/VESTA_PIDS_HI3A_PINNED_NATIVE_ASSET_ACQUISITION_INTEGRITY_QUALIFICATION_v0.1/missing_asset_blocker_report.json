@@ -1,0 +1,1 @@
+{"blocker_class":"PROCESS_SAFETY_FAILURE_NOT_NETWORK","credential_blocker":false,"gate":"FAIL","incident":"GROUND_TRUTH_SEMANTIC_READ","known_frozen_registry_missing_assets":0,"network_blocker":false,"schema_version":"vesta.pids.hi3a.missing-asset-blocker.v0.1","unknown_transitive_completeness":true}

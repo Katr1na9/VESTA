@@ -1,0 +1,1 @@
+{"command":"python -m unittest 09-experiments/tests/test_vesta_sds3_held_out_natural_confirmatory_reexecution.py","exit_code":0,"output_tail":"..........\n----------------------------------------------------------------------\nRan 10 tests in 0.860s\n\nOK\n","schema_version":"vesta.sds3.reexec.test-report.v0.1","status":"PASS","tests_passed":10}

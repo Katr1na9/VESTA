@@ -1,0 +1,1 @@
+{"green":{"exit_code":0,"observed":"10 tests passed"},"red":{"exit_code":1,"observed":"FileNotFoundError: REEXEC issuer absent"},"red_then_green":true,"schema_version":"vesta.sds3.reexec.tdd-evidence.v0.1"}

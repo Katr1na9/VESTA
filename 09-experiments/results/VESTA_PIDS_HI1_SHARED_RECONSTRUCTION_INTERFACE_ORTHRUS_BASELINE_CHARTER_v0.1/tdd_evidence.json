@@ -1,0 +1,1 @@
+{"green":{"pass":true,"returncode":0,"tests":12},"method":"RED_THEN_GREEN","red":{"expected_failure":"ModuleNotFoundError for missing HI1 test module","recorded_before_implementation":true,"returncode":1,"tests":1},"schema_version":"vesta.pids.hi1.tdd.v0.1"}

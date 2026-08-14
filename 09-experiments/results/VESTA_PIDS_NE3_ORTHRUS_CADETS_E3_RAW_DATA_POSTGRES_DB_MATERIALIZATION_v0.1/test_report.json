@@ -1,0 +1,12 @@
+{
+  "exact_database_count_replay": "MATCH",
+  "hostname_restart_persistence": "PASS",
+  "independent_verifier_checks_failed": 0,
+  "independent_verifier_checks_passed": 17,
+  "schema_version": "vesta-pids-ne3-test-report-v0.1",
+  "security_localhost_only": "PASS",
+  "source_manifest_double_check": "MATCH",
+  "stage_gates_failed": 0,
+  "stage_gates_passed": 11,
+  "status": "PASS"
+}

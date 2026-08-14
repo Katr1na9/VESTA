@@ -1,0 +1,1 @@
+{"canonical_profile_present":true,"legacy_operation_names_reintroduced":false,"requested_operations_changed_by_c2":false,"required_requested_operations":["COMPILE_SLOTS","COMPILE_HYPOTHESES","CLASSIFY_PAIRS","BUILD_COMPETITION_SETS"],"source_requested_operations":["COMPILE_SLOTS","COMPILE_HYPOTHESES","CLASSIFY_PAIRS","BUILD_COMPETITION_SETS"],"status":"STATIC_PASS"}

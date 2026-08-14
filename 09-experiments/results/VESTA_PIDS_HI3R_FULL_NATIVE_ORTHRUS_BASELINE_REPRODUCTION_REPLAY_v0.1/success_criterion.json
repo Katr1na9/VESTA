@@ -1,0 +1,1 @@
+{"HT1_REQUESTABLE":false,"SUCCESS_CRITERION":"SUCCESS-B","VESTA_PIDS_HI3R_GATE":"BLOCKED_SEMANTIC_PATCH_REQUIRED","exact_blocker":"Pinned native path performs semantic Ground Truth reads before and during attack reconstruction; evaluator-only-after-seal compliance requires a forbidden semantic source/path change.","schema_version":"vesta.pids.hi3r.success-criterion.v0.1"}

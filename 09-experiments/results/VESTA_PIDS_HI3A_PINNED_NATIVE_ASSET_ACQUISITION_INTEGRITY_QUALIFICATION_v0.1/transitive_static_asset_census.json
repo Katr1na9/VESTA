@@ -1,0 +1,1 @@
+{"ground_truth_semantic_read":true,"reason":"Immediate-stop rule applied before census completion; no completeness claim is admissible.","registered_assets_byte_acquired":13,"scan_completed":false,"scan_started":true,"schema_version":"vesta.pids.hi3a.transitive-static-asset-census.v0.1","status":"INCOMPLETE_FAIL_CLOSED","transitive_asset_count":null}

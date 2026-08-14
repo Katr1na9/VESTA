@@ -1,0 +1,1 @@
+{"allowed_roles":["ENTRY","PARENT_ORIGIN","EXECUTION","READ","WRITE","MODIFY","COMMUNICATION","PRIVILEGE_OR_IDENTITY_CHANGE","PROPAGATION","IMPACT","OTHER_DECLARED"],"required_fields":["step_index","step_role","subject_id","event_or_edge_id","object_id","timestamp_or_interval","edge_or_event_type","support_witness_refs","lineage_status"],"status":"FROZEN"}

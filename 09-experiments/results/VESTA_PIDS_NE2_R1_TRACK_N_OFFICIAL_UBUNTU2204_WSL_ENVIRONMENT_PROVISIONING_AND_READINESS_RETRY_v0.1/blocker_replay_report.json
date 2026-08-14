@@ -1,0 +1,1 @@
+{"match":true,"run1":{"firmware_virtualization_enabled":false,"gate":"BLOCKED_OWNER_MANUAL_FIRMWARE_ACTION_REQUIRED","source":"SEALED_A0_REPROBE"},"run2":{"firmware_virtualization_enabled":false,"gate":"BLOCKED_OWNER_MANUAL_FIRMWARE_ACTION_REQUIRED","source":"INDEPENDENT_RULE_REPLAY_OF_SEALED_A0"},"scientific_runtime_replays":0,"status":"MATCH"}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "vesta.m0.dual-regime-boundary.v0.1",
+  "complete_friendly": {
+    "source": "VESTA-E.4 truth-grounded execution",
+    "factual_relation": "A3_EQUALS_A4",
+    "certificate_factual_gain": false,
+    "trq3": "NOT_SUPPORTED"
+  },
+  "critical_edge_incomplete": {
+    "source": "VESTA-X.3 Case B",
+    "operator": "M_CRITICAL_EDGE_SYSTEMATIC_DROP",
+    "a3_behavior": "DELETES_RIGHT_AND_WRONG",
+    "a4_behavior": "DELETES_NOTHING",
+    "safety_delta_explanation": "UNIVERSAL_ABSTENTION_OR_NO_AUTHORITY_RETENTION",
+    "non_trivial_decision_advantage": false
+  },
+  "extremes": {
+    "complete": "AUTHORITY_DOES_NOT_CHANGE_FACTUAL_DECISION",
+    "severe_break": "AUTHORITY_COLLAPSES_TO_RETAIN_ALL"
+  },
+  "scope_limit": "These two preregistered benchmark regimes do not establish behavior between the extremes or population-level superiority."
+}

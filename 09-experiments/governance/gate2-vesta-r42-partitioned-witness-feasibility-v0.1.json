@@ -1,0 +1,95 @@
+{
+  "schema_version": "vesta.r42.partitioned-witness-feasibility.v0.1",
+  "work_order": "vesta-r42-partitioned-witness-feasibility-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "r41_reviewer_accept_declared_by_work_order": true,
+  "results_observed_before_freeze": false,
+  "r4_implemented_at_entry": false,
+  "operator": {
+    "operator_id": "M_RETENTION_SHARD_SELECTIVE_LOSS",
+    "operator_class": "CONTENT_AGNOSTIC_SCOPE_FAILURE",
+    "selection_rule": "remove every object assigned by the preregistered P3.1 contract to HOT_SUPPORT_SCOPE; preserve SEALED_ENUMERABLE_AUDIT_SCOPE",
+    "retuning_after_probe": "FORBIDDEN",
+    "critical_edge_operator_reopened": false
+  },
+  "blocks": [
+    "C04-darpa-e3-fivedirections",
+    "C06-darpa-e3-cadets-0412",
+    "C11-otrf-apt29-day1-scranton-nashua",
+    "C12-witfoo-precinct6-f10c7270"
+  ],
+  "gamma_protocol": {
+    "gamma_sat_suffix": "::GAMMA_SAT_HOT",
+    "gamma_unsat_suffix": "::GAMMA_UNSAT_SEALED",
+    "shared_single_bc_allowed": false,
+    "witness_schema": "vesta.r42.partitioned-witness.v0.1",
+    "verifier_id": "vesta_r42_independent_verifier.v0.1",
+    "gamma_sat_expected_after_selective_loss": "NONE",
+    "gamma_unsat_expected_after_selective_loss": "AUTHORIZED",
+    "gamma_unsat_dependent_decision": "DELETE_REGISTERED_SEALED_SCOPE_ALTERNATIVE",
+    "gamma_sat_dependent_decision": "DELETE_REGISTERED_HOT_SCOPE_ALTERNATIVE"
+  },
+  "exit_criteria": {
+    "R4-E1": "at least two independent gamma scopes on the same pinned archive",
+    "R4-E2": "scope-local witness and independent verifier judgment for each gamma",
+    "R4-E3": "gamma SAT failure does not cascade-revoke gamma UNSAT",
+    "R4-E4": "valid gamma UNSAT issues at least one authorized exclusion",
+    "R4-E5": "revoking gamma SAT restores only gamma SAT dependents",
+    "R4-E6": "gamma SAT failure does not force global retain-all",
+    "R4-E7": "no cross-scope witness transfer, splice, partition mix, or authority leak"
+  },
+  "critical_exit_ids": ["R4-E3", "R4-E5", "R4-E6"],
+  "block_label_rule": {
+    "R42_PASS": "all R4-E1 through R4-E7 evidenced and independent verifier paths present",
+    "R42_FAIL": "any critical criterion fails or a required verifier path is missing",
+    "NOT_EVALUABLE": "required archive or pin missing; never encoded as a favorable zero"
+  },
+  "route_gate": {
+    "N_PASS_GE_3": "PASS_READY_FOR_R43",
+    "N_PASS_1_OR_2": "PARTIAL",
+    "N_PASS_0": "FAIL_R4_NOT_FEASIBLE_ON_P31_SUBSTRATE",
+    "P32_UNLOCK_FROM_R42_ALONE": false,
+    "R43_AUTHORIZED_BY_THIS_RESULT": false
+  },
+  "antipatterns": [
+    "GLOBAL_SWITCH_DISGUISED_AS_MULTI_LABEL",
+    "SHARED_SINGLE_BC_FOR_ALL_GAMMAS",
+    "CASCADE_REVOKE_ALL_ON_ANY_FAIL",
+    "WITNESS_SPLICE_OR_PARTITION_MIX",
+    "P31_STRUCTURE_CLAIMED_AS_R4_IMPLEMENTATION"
+  ],
+  "hard_boundaries": {
+    "COMPARATIVE_ARMS_EXECUTED": false,
+    "EFFECT_METRICS_COMPUTED": false,
+    "A3_A4_READ_OR_RUN": false,
+    "P32_EXECUTED": false,
+    "R12_STARTED": false,
+    "CERTIFIED_STOP_CLAIMED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "R43_AUTHORIZED_BY_THIS_RESULT": false,
+    "CLAIM_LEDGER_WRITE": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "entry_pins": [
+    {"pin_id":"R41-PKT","path":"08-writing/vesta-r41-compositional-authority-semantics-review-packet-v0.1-20260803.md","sha256":"014fc6a8f171eedfb255d64fc96ea77bb75d7ab932b925546e9dfe04e5474992"},
+    {"pin_id":"R41-GOV","path":"09-experiments/governance/gate2-vesta-r41-compositional-authority-semantics-v0.1.json","sha256":"2b93156eecab1a0342c65abb424b0f46901b5f07be3e71469cbd4a11852dd863"},
+    {"pin_id":"R41-SUM","path":"09-experiments/results/VESTA_R41_COMPOSITIONAL_AUTHORITY_SEMANTICS_v0.1/sha256sums.json","sha256":"35059d56e419f3ccbb2c46e58282a2e7c171918fbe165709b4a16a975daefacc"},
+    {"pin_id":"R41-EXIT","path":"09-experiments/results/VESTA_R41_COMPOSITIONAL_AUTHORITY_SEMANTICS_v0.1/r4_exit_criteria_registry.json","sha256":"010e26a94893193797d2d974c5ebf26b005c3a5c48cdc00fe168b92bdf2b8ab8"},
+    {"pin_id":"R41-PROP","path":"09-experiments/results/VESTA_R41_COMPOSITIONAL_AUTHORITY_SEMANTICS_v0.1/local_propagation_rules.json","sha256":"799bd54591a0a3b773ce9216c4931ba59fc81b6f6f9ef4cfe42a1d65e2b1048a"},
+    {"pin_id":"P31-PKT","path":"08-writing/vesta-p31-selective-completeness-census-review-packet-v0.1-20260803.md","sha256":"e839a4991c9aa5a3eb99274e28d87c6e35c3c80e5e266e0106968c6c191da287"},
+    {"pin_id":"P31-GOV","path":"09-experiments/governance/gate2-vesta-p31-selective-completeness-census-v0.1.json","sha256":"53af85432de85b52f944f7e26e4d8aac86075e3433ed8ce8d614c680c84c3f8d"},
+    {"pin_id":"P31-SUM","path":"09-experiments/results/VESTA_P31_SELECTIVE_COMPLETENESS_CENSUS_v0.1/sha256sums.json","sha256":"3b32f275304e151f5b337fb5aa0ebfea4954c8e07a8c5ebb57571362b568c727"},
+    {"pin_id":"P31-SCOPES","path":"09-experiments/results/VESTA_P31_SELECTIVE_COMPLETENESS_CENSUS_v0.1/per_block_scope_contracts_and_gates.jsonl","sha256":"de586e90405769603891f59b292d98b5864d8fe871c2854dcafdcbfb6e38aba0"},
+    {"pin_id":"X3-PKT","path":"08-writing/vesta-x3-decision-consequence-execution-review-packet-v0.1-20260803.md","sha256":"54b180106e813fe36098d074d88cbd77015f27d6755b16baa91b58659a538911"},
+    {"pin_id":"X3-GOV","path":"09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json","sha256":"c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488"},
+    {"pin_id":"X3-SUM","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/sha256sums.json","sha256":"4b981476b7375bd12cb812b22929764608876b15c7f122a4f0c9ce380db0f7f8"},
+    {"pin_id":"X3-CASE","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/scientific_case_register.json","sha256":"3db213dd99fdfe882f5c12f2cb5bea678fe10b25a331e97d9e41e81a02706507"},
+    {"pin_id":"X4-PKT","path":"08-writing/vesta-x4-adversarial-witness-revocation-review-packet-v0.1-20260803.md","sha256":"ea7f4b229b966bc91d5a69a33a0ffdff784df805b8470fa873e4295b6d3dc524"},
+    {"pin_id":"X4-GOV","path":"09-experiments/governance/gate2-vesta-x4-adversarial-witness-revocation-v0.1.json","sha256":"2185526770744b665fe1847c24db656f31795dc2eaa8c6bd551c4dd9954cad0c"},
+    {"pin_id":"X4-SUM","path":"09-experiments/results/VESTA_X4_ADVERSARIAL_WITNESS_REVOCATION_v0.1/sha256sums.json","sha256":"6b415ab51181b91f43ba76ac38153398bceb9a8f7b9f03ddca0ed52995ec4ba8"},
+    {"pin_id":"M0-CLOSED","path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/closed_question_register.json","sha256":"fb39e66ab22fc04316e60b072a4ca596ff589bda54e0c3505eab4deef955bff0"},
+    {"pin_id":"M0-CEILING","path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/route_m_claim_ceiling.json","sha256":"462a86ff44e04d496eb7bb35465f06c8cb3c2f6a7263ce7952f95992fc64e4e8"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ]
+}

@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.sds3.u5-nca.test-report.v0.1","status":"PASS","stderr":"..........\n----------------------------------------------------------------------\nRan 10 tests in 0.381s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_sds3_u5_natural_competition_audit.py","tests":10}

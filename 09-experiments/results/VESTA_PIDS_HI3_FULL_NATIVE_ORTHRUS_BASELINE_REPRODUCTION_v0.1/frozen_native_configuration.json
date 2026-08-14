@@ -1,0 +1,1 @@
+{"configuration_shopping":false,"detector_mode":"OFFICIAL_PRETRAINED","dropout":0.25,"from_weights":true,"learning_rate":0.001,"node_hid_dim":256,"node_out_dim":256,"num_epochs_argument_from_official_command":20,"orthrus_seed":4,"schema_version":"vesta.pids.hi3.frozen-native-configuration.v0.1","target_id":"CADETS_E3","threshold_source":"PINNED_OFFICIAL_CONFIG_ONLY"}

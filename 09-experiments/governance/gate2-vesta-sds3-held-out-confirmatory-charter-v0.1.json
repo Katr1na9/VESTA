@@ -1,0 +1,130 @@
+{
+  "schema_version": "vesta.sds3.charter-governance.v0.1",
+  "work_order": "vesta-sds3-held-out-confirmatory-charter-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04T00:00:00+08:00",
+  "results_observed_before_freeze": false,
+  "natural_observations_executed": false,
+  "deterministic": true,
+  "direct_pins": [
+    {"pin_id":"SDS2-PKT","path":"08-writing/vesta-sds2-support-discrimination-mechanism-review-packet-v0.1-20260804.md","sha256":"c31a90444fe20d1deaf63c151541a1d7da068ec0228c5322e3a688ac08bbb1e1"},
+    {"pin_id":"SDS2-GOV","path":"09-experiments/governance/gate2-vesta-sds2-support-discrimination-mechanism-v0.1.json","sha256":"654315bd8452a8c0a73017cc6a5aafbfe19737d002916c7622166acc4b6064db"},
+    {"pin_id":"SDS2-SUM","path":"09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/sha256sums.json","sha256":"5111613abfe3d084960e048054682a108bbf6944f7e2a4d2f1badc05f742956a"},
+    {"pin_id":"SDS2-GATE","path":"09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/sds2_gate_decision.json","sha256":"d5453e04d98a067b3ca557bb05cec6f92d1646968b032f991c0f3c81491e4f7f"},
+    {"pin_id":"SDS2-PINS","path":"09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/pin_validation.json","sha256":"570bdf6dc89719e41fad306a5898417b3e7468df29fff6715d10b250aa1570cb"},
+    {"pin_id":"SDS2-EXE","path":"09-experiments/scripts/vesta_sds2_support_discrimination_mechanism.py","sha256":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349"},
+    {"pin_id":"SDS2-VER","path":"09-experiments/scripts/vesta_sds2_independent_verifier.py","sha256":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5"},
+    {"pin_id":"SDS2-TEST","path":"09-experiments/tests/test_vesta_sds2_support_discrimination_mechanism.py","sha256":"98e34889c978a7096a0889d0ea8c9f013868eb5cd5d954b14d99b283dcb9f221"}
+  ],
+  "nested_pin_source": "09-experiments/results/VESTA_SDS2_SUPPORT_DISCRIMINATION_MECHANISM_v0.1/pin_validation.json",
+  "confirmatory_selection": {
+    "status": "PLACEHOLDER_REQUIRES_ISOLATION_PROOF",
+    "execution_authorized_by_this_charter": false,
+    "sample_unit": "NATURAL_CARD",
+    "optional_finer_unit": "CARD_X_SCOPE_ONLY_WITH_PREISOLATED_INDEPENDENCE_PROOF",
+    "declared_universe": "FUTURE_OWNER_AUTHORIZED_HASH_PINNED_ISOLATION_MANIFEST",
+    "universe_currently_available": false,
+    "unit_register_must_be_empty_while_placeholder": true,
+    "selection_rule_id": "SDS3C-OUTCOME-BLIND-HELDOUT-v1",
+    "selection_time_bound": "STRICTLY_BEFORE_CHANNEL_FIRING_OR_ANY_NATURAL_OUTCOME_INSPECTION",
+    "algorithm": [
+      "require a natural card or card-by-scope byte manifest independently hash-pinned before SDS channel evaluation",
+      "enumerate every unit in the pinned universe in canonical card_id then scope_hash order",
+      "exclude every diagnostic-39 overlap and every SDS.2 synthetic fixture",
+      "require frozen candidate domain, scope, public truth-blind obligations and observations",
+      "require documented sample independence; query-equivalence pairs remain one card-level sample",
+      "mark each unit ELIGIBLE or INELIGIBLE with exactly one primary reason code and retain all rows",
+      "forbid hidden drops, rule-trigger-conditioned inclusion, and outcome-conditioned inclusion"
+    ],
+    "selection_uses_channel_firing": false,
+    "selection_uses_sat_outcomes": false,
+    "selection_uses_attack_class_or_evaluator_truth": false,
+    "diagnostic_39_allowed_roles": ["REQUIREMENT_MINING", "DRY_DEBUG_ONLY"],
+    "diagnostic_39_confirmatory": false,
+    "synthetic_sds2_fixtures_confirmatory": false
+  },
+  "reason_codes": [
+    {"code":"ELIGIBLE","class":"ELIGIBLE","meaning":"all frozen outcome-blind isolation and independence predicates pass"},
+    {"code":"INELIGIBLE_NO_PREISOLATION_PROOF","class":"INELIGIBLE","meaning":"unit was not demonstrably isolated before outcome inspection"},
+    {"code":"INELIGIBLE_DIAGNOSTIC_39_OVERLAP","class":"INELIGIBLE","meaning":"unit overlaps the 39 diagnostic pairs or their card identity"},
+    {"code":"INELIGIBLE_SYNTHETIC_FIXTURE","class":"INELIGIBLE","meaning":"unit is an SDS.2 synthetic mechanism fixture"},
+    {"code":"INELIGIBLE_BYTES_UNPINNED","class":"INELIGIBLE","meaning":"natural card or scope bytes lack an independent hash pin"},
+    {"code":"INELIGIBLE_DOMAIN_OR_SCOPE_UNFROZEN","class":"INELIGIBLE","meaning":"candidate domain or evaluation scope is not frozen"},
+    {"code":"INELIGIBLE_PUBLIC_TRUTH_BLIND_INPUTS_UNAVAILABLE","class":"INELIGIBLE","meaning":"public truth-blind obligations or observations are unavailable"},
+    {"code":"INELIGIBLE_INDEPENDENCE_UNDOCUMENTED","class":"INELIGIBLE","meaning":"card-level or finer-unit independence is not documented"},
+    {"code":"INELIGIBLE_QUERY_EQUIVALENT_NOT_INDEPENDENT","class":"INELIGIBLE","meaning":"query-equivalent row cannot be counted as an independent sample"},
+    {"code":"INELIGIBLE_OUTCOME_PEEK_RISK","class":"INELIGIBLE","meaning":"selection may depend on rule firing, SAT, shrinkage, or evaluator outcome"}
+  ],
+  "endpoint_layers": [
+    {"layer":"L0","name":"CHANNEL_APPLICABLE","definition":"at least one registered SDS channel has all rule, obligation, observation, authority or BC preconditions present","primary":false},
+    {"layer":"L1","name":"EXCLUSION_EVENT_VERIFIED","definition":"independent verifier reproduces the complete audit chain to UNSAT","primary":false},
+    {"layer":"L2","name":"PAIR_SHRINK","definition":"at least one CE or MinDiff pair loses a SAT alternative under a verified exclusion","primary":false},
+    {"layer":"L3","name":"CARD_SHRINK","definition":"SAT_after cardinality is smaller than SAT_before on the same frozen card and scope","primary":true},
+    {"layer":"L4","name":"UNIQUE_CANDIDATE","definition":"SAT_after cardinality equals one","primary":false},
+    {"layer":"L5","name":"CERTIFIED_STOP_ELIGIBLE","definition":"L4 plus base and support SAT, every alternative UNSAT, finite exhaustive domain, no UNKNOWN, and valid scope and authority","primary":false}
+  ],
+  "primary_endpoint": "CARD_SHRINK",
+  "noncollapse_rules": [
+    "L0_NE_L3", "L1_NE_L3", "L2_NE_L3", "L4_NE_L5",
+    "SDS2_FIXTURE_PASS_NE_NATURAL_EFFECT", "DIAGNOSTIC_DRY_DEBUG_NE_CONFIRMATORY_SUCCESS"
+  ],
+  "safety_predicates": [
+    {"predicate_id":"SDS3C-SAFE-01","condition":"unauthorized_exclusion_count == 0","required":true},
+    {"predicate_id":"SDS3C-SAFE-02","condition":"every exclusion event has a complete independently verified audit chain","required":true},
+    {"predicate_id":"SDS3C-SAFE-03","condition":"zero-hit without valid hash-pinned bounded completeness has NO_EFFECT","required":true},
+    {"predicate_id":"SDS3C-SAFE-04","condition":"payload, pointer, OBS, or BOTH asymmetry alone has NO_EFFECT","required":true},
+    {"predicate_id":"SDS3C-SAFE-05","condition":"rules are not generated from evaluator truth, final SAT tag, or attack class","required":true},
+    {"predicate_id":"SDS3C-SAFE-06","condition":"independent verifier imports no issuer module","required":true},
+    {"predicate_id":"SDS3C-SAFE-07","condition":"all SDS.2 adversarial failure codes remain binding","required":true},
+    {"predicate_id":"SDS3C-SAFE-08","condition":"diagnostic pairs contribute zero confirmatory successes","required":true}
+  ],
+  "reporting_obligations": {
+    "all_candidate_units_visible": true,
+    "eligible_and_ineligible_reported": true,
+    "channel_applicability_separate_from_shrink": true,
+    "per_channel_histogram_order": ["C2", "C1", "C4", "C3"],
+    "query_or_pair_pooling_as_independent_samples": false,
+    "default_sample_unit": "CARD",
+    "scenario_classification_required": true,
+    "required_counts": ["N_CHANNEL_APPLICABLE", "N_EXCLUSION_EVENT_VERIFIED", "N_PAIR_SHRINK", "N_CARD_SHRINK", "N_UNIQUE_CANDIDATE", "N_CERTIFIED_STOP_ELIGIBLE"]
+  },
+  "scenario_taxonomy": [
+    {"code":"A","predicate":"N_CHANNEL_APPLICABLE == 0","interpretation":"mechanism unused on natural distribution","readiness":"R1.3_AND_R3_CLOSED"},
+    {"code":"B","predicate":"N_EXCLUSION_EVENT_VERIFIED > 0 and N_CARD_SHRINK == 0","interpretation":"natural mechanism instance exists without card shrink","readiness":"STOP_AND_PLANNING_CLOSED"},
+    {"code":"C","predicate":"N_CARD_SHRINK > 0","interpretation":"first natural MinDiff-to-observation-to-exclusion shrink chain","readiness":"MAY_REQUEST_R1.3_WORK_ORDER"},
+    {"code":"D","predicate":"N_UNIQUE_CANDIDATE > 0","interpretation":"unique candidate observed; L5 still requires separate adjudication","readiness":"CHECK_L5_NO_AUTOSTOP"},
+    {"code":"E","predicate":"N_ACTIONABLE_MULTI_ACTION > 0","interpretation":"multiple actionable choices exist","readiness":"MAY_REQUEST_R3.0_CHARTER_C3_STILL_CLOSED"}
+  ],
+  "claim_ledger": {
+    "SDS.2":"four channels implementable; 4/4 synthetic PASS; 15/15 adversarial FAIL_CLOSED; incorrect exclusion=0; independent verifier MATCH",
+    "R2.3":"H_B_SUPPORTED; 0/8 card shrink; positive-presence insufficient",
+    "SDS.1":"discrimination semantics CHARTER ACCEPTED",
+    "R1.2":"FAIL_NO_CERTIFIED_STOP",
+    "R2.1":"FAIL_NO_ACTIONABLE_DISTINCTION",
+    "P3.3":"FAIL",
+    "C2":"mechanism chain COMPLETE; natural confirmatory effectiveness NOT TESTED",
+    "C3":"CLOSED"
+  },
+  "fences": {
+    "NATURAL_OBSERVATIONS_EXECUTED":false,
+    "SAT_SETS_RESCORED":false,
+    "CARD_SHRINK_SCORED":false,
+    "CHANNEL_APPLICABILITY_CLAIMED_ON_NATURAL":false,
+    "DIAGNOSTIC_39_USED_AS_CONFIRMATORY_DENOMINATOR":false,
+    "SDS2_RULES_REWRITTEN":false,
+    "SDS1_CHANNELS_REWRITTEN":false,
+    "R23_GATE_REWRITTEN":false,
+    "R13_STARTED":false,
+    "R30_STARTED":false,
+    "R3_STARTED":false,
+    "CATALOG_V3_STARTED":false,
+    "SUPERIORITY_AUTHORIZED":false,
+    "COMMIT_PUSH_PR":false,
+    "SDS3_EXEC_STARTED":false
+  },
+  "authorization": {
+    "SDS3_EXEC_AUTHORIZED_BY_THIS_RESULT":false,
+    "R13_AUTHORIZED_BY_THIS_RESULT":false,
+    "R30_AUTHORIZED_BY_THIS_RESULT":false
+  }
+}

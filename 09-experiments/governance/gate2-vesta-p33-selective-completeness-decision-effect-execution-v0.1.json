@@ -1,0 +1,54 @@
+{
+  "schema_version": "vesta.p33.selective-completeness-decision-effect-execution.v0.1",
+  "work_order": "vesta-p33-selective-completeness-decision-effect-execution-v0.1",
+  "system_name": "VESTA",
+  "date_executed": "2026-08-04",
+  "owner_execution_authorization_declared_by_work_order": true,
+  "p32_charter_accepted_declared_by_work_order": true,
+  "primary_blocks": [
+    "C04-darpa-e3-fivedirections",
+    "C06-darpa-e3-cadets-0412",
+    "C11-otrf-apt29-day1-scranton-nashua",
+    "C12-witfoo-precinct6-f10c7270"
+  ],
+  "primary_blocks_exclusive": true,
+  "operator": "M_RETENTION_SHARD_SELECTIVE_LOSS",
+  "retention_inflation_bound": 0.25,
+  "n_support_required_for_effect_claim": 3,
+  "charter_retune_attempted": false,
+  "arm_output_tuning": false,
+  "post_hoc_threshold_search": false,
+  "A3": "E4_ZERO_HIT_HEURISTIC_EXACT",
+  "A4": "VESTA_COMPOSITIONAL_ANALYZER_WITH_R42_INDEPENDENT_VERIFIER",
+  "entry_pins": [
+    {"pin_id":"P32-PKT","path":"08-writing/vesta-p32-selective-completeness-decision-effect-charter-review-packet-v0.1-20260804.md","sha256":"0f7335aa620eca3bc938ae5fd3b3156eab21fd08b996c10eb437bbfbe69d3eff"},
+    {"pin_id":"P32-GOV","path":"09-experiments/governance/gate2-vesta-p32-selective-completeness-decision-effect-charter-v0.1.json","sha256":"00b53d7b662f60e1b2c08c0065856467042859c3620350538275a022fc4c923f"},
+    {"pin_id":"P32-SUM","path":"09-experiments/results/VESTA_P32_SELECTIVE_COMPLETENESS_DECISION_EFFECT_CHARTER_v0.1/sha256sums.json","sha256":"d02a360edb4ddb8571a9301c0a3928c1910963f7a7d66ecc6419c7d82e04d861"},
+    {"pin_id":"P32-SER","path":"09-experiments/scripts/vesta_p32_selective_completeness_decision_effect_charter.py","sha256":"1ac4b2366faa1565053a595ed3714ba0ca40ad4afbb86f0fd9a1d9147b30ee41"},
+    {"pin_id":"P32-GATE","path":"09-experiments/results/VESTA_P32_SELECTIVE_COMPLETENESS_DECISION_EFFECT_CHARTER_v0.1/p32_gate_decision.json","sha256":"3a9342eb0e5f3a52b1b66525f923b2adb50f1a71395273ac3aef601a433e8593"},
+    {"pin_id":"E4-A3-DEFINITION","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_CHARTER_v0.1/track_a_protocol.json","sha256":"744962dc8e53ef186ae84d996b4048b480f05f7efe8092cc50b24a30dfb34462"}
+  ],
+  "p32_law_artifacts": {
+    "primary_block_registry.json": "5affd37c1e1ff0dd13819ead5582ace0965dcea08e53c4a98f454975547e59e3",
+    "arm_contracts.json": "1d889585b9f4f708fd1cc1eee0425a5f95b185ff0b840b6d55a2bbbec2911bf4",
+    "view_materialization_contract.json": "df5ad50da294ea963fe56deae44ead1891fe5959b51b7e6321b417e0c36e3011",
+    "oracle_and_label_pins.json": "5a4cf1afdd62c720d86cb0e0cb3d47765eb1e05e4ee09f0892bbeae402845cbf",
+    "candidate_universe_contract.json": "7842f4adfdaad8ae04417b70b03a30883a88e1792a17a2d6e28627785aeafc3a",
+    "metric_definitions.json": "165fafd7e396a8bfe396d32b8526cf713375cbbea99d0a676e8aa1d26724106a",
+    "per_block_support_predicate_registry.json": "8e83bf3161a4a58687a671083ab6b47ba267ac7f7d8faa021ce40010a61c0113",
+    "decision_trajectory_nontriviality_contract.json": "ef552602bf74ad17fbc08ce581f696c60e93821020840f09acb941f730f81bb4",
+    "none_vs_revoke_metric_fence.json": "811cf0e5bda77da97d81d8be61d6367f8560630ac60098ad34c71a2b6c940a36",
+    "retention_inflation_bound_justification.json": "31b8e4b3877cc66d1e5981c2dd77ebf17a1b789f97abcf666665cd9e224a9ce3",
+    "triviality_and_antipattern_gates.json": "ec4c31f5d59f02dc08c152670ec58be7e58fc6706c8b3f6d72c038ed819fe733",
+    "analysis_plan.json": "a978d79ca8f3356da747b91ba65800bff12a43c7acae119778b9b48e187847be"
+  },
+  "hard_holds": {
+    "superiority_authorized": false,
+    "r12_started": false,
+    "certified_stop_claimed": false,
+    "x3_case_b_reopened": false,
+    "critical_edge_reopened": false,
+    "nonprimary_pooling": false,
+    "commit_push_pr": false
+  }
+}

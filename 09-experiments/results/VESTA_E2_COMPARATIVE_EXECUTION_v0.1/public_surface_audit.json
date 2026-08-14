@@ -1,0 +1,1 @@
+{"ANALYZER_GT_READ":false,"EVALUATOR_GT_READ":true,"EVALUATOR_WRITEBACK":false,"GT_MOUNTED_TO_ANALYZERS":false,"ablations_skipped":false,"leakage":0,"public_outputs_modified_by_evaluator":[],"schema_version":"vesta.e2.public-surface-audit.v0.1","simple_arms_dropped":false,"status":"PASS"}

@@ -1,0 +1,1 @@
+{"official_orthrus":false,"reason":"GT-coupled evaluation, model selection, diagnostics and native output fields are excluded, relocated or bound to shared inputs.","schema_version":"vesta.pids.hi4f.v0.1","semantically_equivalent_to_official_orthrus":false,"status":"FROZEN","system_id":"ORTHRUS-DERIVED-GT-BLIND-COMPARATOR"}

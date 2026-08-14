@@ -1,0 +1,1 @@
+{"A0_R2_VIRTUALIZATION_READINESS":"PASS","HypervisorPresent":true,"VirtualizationFirmwareEnabled_WMI":false,"gate":"CONTINUE_TO_INSTALL_PATH_CENSUS","virtualization_firmware_used_as_sole_hard_blocker":false,"wsl_default_version_wsl2":true,"wsl_status_operational":true}

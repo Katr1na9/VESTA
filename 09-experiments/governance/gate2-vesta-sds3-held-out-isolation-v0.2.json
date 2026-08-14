@@ -1,0 +1,83 @@
+{
+  "schema_version": "vesta.sds3.isolation-v02.governance.v0.1",
+  "work_order": "vesta-sds3-held-out-isolation-v0.2",
+  "system_name": "VESTA",
+  "isolation_review_started_at": "2026-08-04T16:28:10.2584369+08:00",
+  "results_observed_before_isolation": false,
+  "primary_candidate": "SDS3U2-CTRL-BLOCK-0001",
+  "selection_rule_id": "SDS3C-OUTCOME-BLIND-HELDOUT-v1",
+  "primary_endpoint": "CARD_SHRINK",
+  "nested_pin_source": "09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/pin_validation.json",
+  "nested_pin_source_sha256": "6fa952544df0d40207b7049393b9b0b0d3ef44f0f4125a2bc21ed79e456329d0",
+  "direct_pins": [
+    {"pin_id":"U2-PKT","path":"08-writing/vesta-sds3-u2-natural-confirmatory-universe-acquisition-review-packet-v0.1-20260804.md","sha256":"eabafbe477e4a47e553b23da76bad362fcae57e4afbdc6d4f8cb0ba4b120ab9a"},
+    {"pin_id":"U2-GOV","path":"09-experiments/governance/gate2-vesta-sds3-u2-natural-confirmatory-universe-acquisition-v0.1.json","sha256":"c79c3104fc62f09ceb8d528dd929a448a50c98c6aef12a125e481f6fda2ccc73"},
+    {"pin_id":"U2-SUM","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/sha256sums.json","sha256":"83de399d225a82928cdae48db73186f61dba02b612d8b7af4455a41e736f725f"},
+    {"pin_id":"U2-GATE","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/sds3_u2_gate_decision.json","sha256":"97f194c4155e37879547e78822cf42032d93e5c7757ff5646bbcd62d752dd15a"},
+    {"pin_id":"U2-ROUTE","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/route_census_report.json","sha256":"aa226b8705ae6016040666442cbd1c1c8679925cfe4a481158d97622ad80cef0"},
+    {"pin_id":"U2-MAN","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/acquisition_universe_manifest.jsonl","sha256":"6b7425b18728a191e09afea4f468920bd8544536926729a62b15bae04c350a5b"},
+    {"pin_id":"U2-CAP","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/controlled_capture_execution_report.json","sha256":"a607bbec4277d1e222ee7f3402ca42268628a3efad27c62c1a6dce1a054afee5"},
+    {"pin_id":"U2-RAW","path":"09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/acquired_raw/SDS3U2-CTRL-BLOCK-0001.audit.jsonl","sha256":"ac761a0022a4d62fb0bf164171a74418bccb2161fe9ff527ff4ba0bc45acff63"},
+    {"pin_id":"U2-EXE","path":"09-experiments/scripts/vesta_sds3_u2_natural_confirmatory_universe_acquisition.py","sha256":"3efeb2e95fb7e25d53a13ce9e70e8a9b1b625d8265910a898147f297797dd4fe"},
+    {"pin_id":"U2-AUD","path":"09-experiments/scripts/vesta_sds3_u2_independent_auditor.py","sha256":"a092fb1d7d7d2effb7617d7911a328a8f777a79bbd9ef689288d5b626b796488"}
+  ],
+  "subject_identity_pin": {
+    "capture_id": "SDS3U2-CTRL-20260804-A",
+    "block_id": "SDS3U2-CTRL-BLOCK-0001",
+    "raw_corpus_hash": "ac761a0022a4d62fb0bf164171a74418bccb2161fe9ff527ff4ba0bc45acff63",
+    "event_count": 11,
+    "byte_count": 2406,
+    "sensor_hash": "3efeb2e95fb7e25d53a13ce9e70e8a9b1b625d8265910a898147f297797dd4fe",
+    "capture_started_at": "2026-08-04T08:16:26.445501+00:00",
+    "capture_finished_and_sealed_at": "2026-08-04T08:16:26.653652+00:00",
+    "block_boundary": "ONE_CAPTURE_ONE_BLOCK_FIXED_BEFORE_CAPTURE",
+    "candidate_generation_protocol": "NONE_IN_U2",
+    "source_version": "SDS3U1-CONTROLLED-NATURALISTIC-CAPTURE-v1",
+    "corpus_label": "controlled_naturalistic_capture",
+    "scope_refs": ["09-experiments/governance/gate2-vesta-sds3-u2-natural-confirmatory-universe-acquisition-v0.1.json","09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/controlled_capture_execution_report.json"],
+    "observable_vocabulary_ref": "CPYTHON_AUDIT_HOOK_USERSPACE_PROVENANCE:event_families=open|os.listdir|os.mkdir|os.rename|os.remove|shutil.copyfile|subprocess.Popen"
+  },
+  "timeline_pin": {
+    "protocol_freeze_at": "2026-08-04T16:05:59.6212014+08:00",
+    "capture_execution_at": "2026-08-04T08:16:26.445501+00:00",
+    "raw_byte_seal_at": "2026-08-04T08:16:26.653652+00:00",
+    "isolation_review_at": "2026-08-04T16:28:10.2584369+08:00",
+    "sds_applicability_check": "NOT_PERFORMED",
+    "required_order": ["protocol_freeze","capture_execution","raw_byte_seal","isolation_review","future_owner_authorized_sds_check"]
+  },
+  "lineage_forbidden_roles": ["SDS1_CHANNEL_DESIGN","SDS2_FIXTURE_CONSTRUCTION","R1_R2_CANDIDATE_MINDIFF_ACTION_TEMPLATE_DEVELOPMENT","P3_EFFECT_QUESTIONS","FAILURE_CODE_THRESHOLD_BC_RULE_DEBUGGING","EXISTING_13_OR_DIAGNOSTIC_39_DERIVATIVE"],
+  "lineage_evidence_sources": ["09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/acquisition_universe_manifest.jsonl","09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/prior_use_census_report.jsonl","09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/access_log_register.jsonl","09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/parallel_fence_report.json"],
+  "rejected_block_ids": ["C07-darpa-e5-theia-0515","C08-darpa-e5-clearscope-0515","C09-darpa-optc-sysclient0201-0923","C10-darpa-optc-sysclient0351-0925"],
+  "permanent_exclusion_source": "09-experiments/results/VESTA_SDS3_U1_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_CHARTER_v0.1/permanent_exclusion_register.json",
+  "naturalness_ceiling": {
+    "allowed_register_label": "controlled-naturalistic confirmatory unit",
+    "corpus_label": "controlled_naturalistic_capture",
+    "open_world_population_claim": false,
+    "representative_real_world_attack_population_claim": false,
+    "cross_capture_general_evidence_claim": false,
+    "superiority_claim": false
+  },
+  "scope_contract_reminder": {
+    "status": "REMINDER_FROZEN_NOT_ADJUDICATED",
+    "frozen_corpus_is_closed_world": false,
+    "absence_exclusion_requires_declared_scope_contract": true,
+    "required_preconditions": {
+      "coverage": "REQUIRED_NOT_EVALUATED",
+      "retention": "REQUIRED_NOT_EVALUATED",
+      "bounded_completeness": "REQUIRED_NOT_EVALUATED"
+    },
+    "absence_effect_evaluated": false,
+    "absence_results_observed_before_scope_reminder_freeze": false
+  },
+  "identity_mutation_policy": {
+    "post_accept_rewindow_allowed": false,
+    "post_accept_split_allowed": false,
+    "post_accept_resegment_allowed": false,
+    "post_accept_candidate_domain_redefinition_allowed": false,
+    "unfavorable_sds_result_allows_mutation": false,
+    "mutation_consequence": "FAIL_AND_PERMANENT_CONTAMINATION_OF_LAUNDERED_PACKAGING"
+  },
+  "engine_freeze": {"SDS_RULESET_VERSION":"FROZEN","SDS_ENGINE_HASH":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349","SDS_VERIFIER_HASH":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5","PRIMARY_ENDPOINT":"CARD_SHRINK","NO_FIFTH_CHANNEL":true,"NO_CATALOG_V3":true},
+  "fences": {"SDS_ENGINE_RUN_ON_NATURAL":false,"CHANNEL_APPLICABILITY_INSPECTED":false,"RULES_FIRED":false,"NATURAL_OBSERVATIONS_EXECUTED":false,"SAT_SETS_RESCORED":false,"CARD_SHRINK_SCORED":false,"L0_L5_EFFECTS_CLAIMED":false,"BLOCK_OR_DOMAIN_RESHAPED_FOR_EXPECTED_SUCCESS":false,"CONTAMINATED_PROMOTED_TO_CONFIRMATORY":false,"SDS3_EXEC_STARTED":false,"R13_STARTED":false,"R30_STARTED":false,"CATALOG_V3_STARTED":false,"FIFTH_CHANNEL_STARTED":false,"SDS_ENGINE_UNFROZEN":false,"OPEN_WORLD_CLAIM":false,"CROSS_CAPTURE_GENERALIZATION_CLAIM":false,"SUPERIORITY_AUTHORIZED":false,"COMMIT_PUSH_PR":false},
+  "authorization": {"SDS3_EXEC_AUTHORIZED_BY_THIS_RESULT":false,"R13_AUTHORIZED_BY_THIS_RESULT":false,"R30_AUTHORIZED_BY_THIS_RESULT":false}
+}

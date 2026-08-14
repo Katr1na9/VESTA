@@ -1,0 +1,15 @@
+{
+  "schema_version": "vesta-pids-ne3-authorized-regression-report-v0.1",
+  "status": "PASS",
+  "tests_passed": 53,
+  "tests_failed": 0,
+  "elapsed_seconds": 0.57,
+  "test_files": [
+    "09-experiments/tests/test_vesta_pids_ne2_r2_environment_readiness.py",
+    "09-experiments/tests/test_vesta_pids_hi3r_native_orthrus_baseline_replay.py",
+    "09-experiments/tests/test_vesta_pids_nb1_natural_common_corpus_bridge.py",
+    "09-experiments/tests/test_vesta_pids_to1_track_o_natural_runtime.py"
+  ],
+  "runtime_arm_invocations": 0,
+  "paired_evaluator_invocations": 0
+}

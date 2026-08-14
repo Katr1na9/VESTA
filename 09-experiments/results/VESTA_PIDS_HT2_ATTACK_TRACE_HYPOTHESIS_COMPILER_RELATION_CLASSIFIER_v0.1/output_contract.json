@@ -1,0 +1,1 @@
+{"required_top_level_fields":["batch_id","contract_version","ht1_semantics_manifest_hash","ht2_implementation_version","compiled_slots","compiled_hypotheses","pairwise_relations","competition_sets","field_accounting","diagnostics","operation_summary","input_manifest_hash","output_manifest_hash","canonical_output_sha256"],"status":"FROZEN"}

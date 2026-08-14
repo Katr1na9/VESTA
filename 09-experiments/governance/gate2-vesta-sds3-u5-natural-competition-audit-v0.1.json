@@ -1,0 +1,65 @@
+{
+  "schema_version": "vesta.sds3.u5-nca.governance.v0.1",
+  "work_order": "vesta-sds3-u5-natural-competition-audit-v0.1",
+  "system_name": "VESTA",
+  "freeze_timestamp": "2026-08-05T22:18:23.4084097+08:00",
+  "audit_executed_before_freeze": false,
+  "deterministic": true,
+  "audit_subject": "SDS3U5-ESAWARE-CTRL-BLOCK-0001",
+  "audit_mode": "SEALED_OUTPUT_READ_ONLY",
+  "expected_honest_shape_from_work_order": {
+    "N_COMPLETE_EXPLANATION_UNITS": 0,
+    "N_INTER_UNIT_RELATIONS": 0,
+    "N_COMPETITION_SETS": 0,
+    "N_INCOMPLETE_FAIL_CLOSED": 4,
+    "DOMAIN_VERDICT": "NOT_EVALUABLE_NO_COMPLETE_UNITS"
+  },
+  "entry_pins": [
+    {"pin_id":"U5M-PKT","path":"08-writing/vesta-sds3-u5-es-aware-materialization-review-packet-v0.1-20260805.md","sha256":"be3c0e7216e9b2b65bfa02925dd7e4015d2784f50878af7fae177a0cb5b7735f"},
+    {"pin_id":"U5M-GOV","path":"09-experiments/governance/gate2-vesta-sds3-u5-es-aware-materialization-v0.1.json","sha256":"e34eefe6233fd09a189f32de6ca6e3a5829588e1ad872e2a377c3950579d440f"},
+    {"pin_id":"U5M-SUM","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/sha256sums.json","sha256":"777b1d412651f07f7a2beece54bb6a1e5a305a1c7105cf6e1c5e2b6e762ebbdb"},
+    {"pin_id":"U5M-GATE","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/sds3_u5_es_mat_gate_decision.json","sha256":"ef6d3d6ea407ad87a2e286938fe04c868a32df24ed9accaf7a207b4e710f5e47"},
+    {"pin_id":"U5M-LED","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/materialization_count_ledger.json","sha256":"321c36e19a6ea15449a2eb64f936f23832aae8425c0b4d8c742e28479671300b"},
+    {"pin_id":"U5M-INC","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/incompleteness_records.jsonl","sha256":"22df98b519f0254af1ff1f424c299cb6395a20d964a96313519578b5e78211ed"},
+    {"pin_id":"U5M-CAND","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/generated_es_aware_candidates.jsonl","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+    {"pin_id":"U5M-UNIT","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/explanation_units.jsonl","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+    {"pin_id":"U5M-REL","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/inter_unit_relations.jsonl","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+    {"pin_id":"U5M-SET","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_MATERIALIZATION_v0.1/competition_sets.jsonl","sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+    {"pin_id":"U5M-ISS","path":"09-experiments/scripts/vesta_sds3_u5_es_aware_materialization.py","sha256":"c2fb6389f91f0f4ece4491d5f1a8149b312cc44e46bae9b7de6a01c55da81358"},
+    {"pin_id":"U5M-VER","path":"09-experiments/scripts/vesta_sds3_u5_es_aware_materialization_independent_verifier.py","sha256":"9aa6db6395819aa7ec616b9c3450e9102a138fe3b852e6e8ca4b2f19da2013d4"},
+    {"pin_id":"ISOU5-REG","path":"09-experiments/results/VESTA_SDS3_ISO_U5_ES_AWARE_HELD_OUT_CONFIRMATORY_ISOLATION_v0.1/confirmatory_unit_register.jsonl","sha256":"128e71550579f9c8fd55534be627801d28f211ad224131644ab025022d7a7c5d"},
+    {"pin_id":"ISOU5-GATE","path":"09-experiments/results/VESTA_SDS3_ISO_U5_ES_AWARE_HELD_OUT_CONFIRMATORY_ISOLATION_v0.1/sds3_iso_u5_gate_decision.json","sha256":"56ea3d12a46b17da70b4af9b5333a4ccea21d0e01e4211212c6a92553a6b7e88"},
+    {"pin_id":"U5C-RAW","path":"09-experiments/results/VESTA_SDS3_U5_ES_AWARE_HELD_OUT_CONTROLLED_NATURALISTIC_CAPTURE_v0.1/acquired_raw/SDS3U5-ESAWARE-CTRL-BLOCK-0001.audit.jsonl","sha256":"e2f5e37d5f7769315eb25f3c5d68750bd34001034a30bf093e77a6d46f9fecbb"},
+    {"pin_id":"ESF-MAN","path":"09-experiments/results/VESTA_SDS3_ES_AWARE_STACK_FREEZE_v0.1/es_aware_stack_manifest.json","sha256":"702467c5fe2ec5f1338f14b0ca364f5284d06a820d9a30f69c2ca64144e9b2aa"},
+    {"pin_id":"ES1-PROT","path":"09-experiments/results/VESTA_SDS3_ES1_EXPLANATION_UNIT_REVISION_CHARTER_v0.1/explanation_unit_competition_set_protocol.json","sha256":"c5353475d4e237a72d6bf275539a211a4f2c7575a3eba4b11489d3d4cf3fa8c9"},
+    {"pin_id":"SCIENCE","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ],
+  "audit_contract": {
+    "rematerialization_performed": false,
+    "competition_sets_invented": false,
+    "authority_witness_built": false,
+    "sds_engine_run": false,
+    "sat_sets_rescored": false,
+    "card_shrink_scored": false,
+    "u5_field_retrofit_performed": false,
+    "u5_recapture_performed": false,
+    "u6_capture_performed": false,
+    "source_semantics_revision_performed": false,
+    "commit_push_pr": false
+  },
+  "authorization": {
+    "AUTHORITY_WITNESS_CHARTER_REQUESTABLE": false,
+    "AUTHORITY_WITNESS_AUTHORIZED_BY_THIS_RESULT": false,
+    "U6_CAPTURE_AUTHORIZED_BY_THIS_RESULT": false,
+    "SOURCE_SEMANTICS_REVISION_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "SUPERIORITY_AUTHORIZED": false
+  },
+  "parallel_fence": {
+    "allowed_parallel_ledger": "VESTA-PIDS-HI1",
+    "hi1_artifacts_consumed": false,
+    "hi1_may_rewrite_u5_claim_ledger": false,
+    "this_work_order_may_modify_hi1": false
+  }
+}

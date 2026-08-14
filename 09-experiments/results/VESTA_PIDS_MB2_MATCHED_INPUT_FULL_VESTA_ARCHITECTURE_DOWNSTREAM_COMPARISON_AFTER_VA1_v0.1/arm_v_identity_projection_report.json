@@ -1,0 +1,1 @@
+{"arm":"V","binding_sha256":"81975faca0e725ef16b966ff83b2ae6ee9a632626e277a8152f2959b06b43174","binding_use":"OUTPUT_IDENTITY_PROJECTION_AND_NB1_JOIN_ONLY","heuristic_join":false,"partitions":["graph_6","graph_11","graph_12","graph_13"],"status":"PASS","work_order":"vesta-pids-mb2-matched-input-full-vesta-architecture-downstream-comparison-after-va1-v0.1"}

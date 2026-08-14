@@ -1,0 +1,92 @@
+{
+  "schema_version": "vesta.sds3.qr.governance.v0.1",
+  "work_order": "vesta-sds3-qr-natural-evaluable-unit-qualification-review-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "review_mode": "READ_ONLY_INDEPENDENT_QUALIFICATION_NO_REMATERIALIZATION",
+  "qualification_subject": "SDS3U2-CTRL-BLOCK-0001",
+  "natural_scope_id": "scope-controlled-naturalistic-SDS3U2-CTRL-BLOCK-0001-v1",
+  "entry_pins": [
+    {"pin_id":"Q2-PKT","path":"08-writing/vesta-sds3-q2-natural-evaluable-unit-materialization-review-packet-v0.1-20260804.md","sha256":"d694ffb5d366ea1347029fb28d1f0d2f4f7aa1013d3301711dd6dcc640c7a625"},
+    {"pin_id":"Q2-GOV","path":"09-experiments/governance/gate2-vesta-sds3-q2-natural-evaluable-unit-materialization-v0.1.json","sha256":"9ed0ad11c97e192dbf4e62a9e510bdb0fb00adf7033ebd910c63bca4ae875b99"},
+    {"pin_id":"Q2-SUM","path":"09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/sha256sums.json","sha256":"097998b25d20b4fd243e142a557767f30c4209626b9a73eecbfc19b7a8994362"},
+    {"pin_id":"Q2-EXE","path":"09-experiments/scripts/vesta_sds3_q2_natural_evaluable_unit_materialization.py","sha256":"f2ae3224c7edebadf2492ab72c85d30bb54b552631ab6c277a0c6f0514be44bf"},
+    {"pin_id":"Q2-AUD","path":"09-experiments/scripts/vesta_sds3_q2_independent_auditor.py","sha256":"d193bcd1ba44a8b8d10df566746632a5bfa7e11003835371b34c040ef9c7b482"},
+    {"pin_id":"Q1-PKT","path":"08-writing/vesta-sds3-q1-natural-evaluable-unit-qualification-charter-review-packet-v0.1-20260804.md","sha256":"88d20ba7fbb88708225059517122fc5fc1573301d3def2d4066108bfb418f4e3"},
+    {"pin_id":"Q1-GOV","path":"09-experiments/governance/gate2-vesta-sds3-q1-natural-evaluable-unit-qualification-charter-v0.1.json","sha256":"2544ffa7d85ef6490e632e6963838eb594a2c9a424142ae998a9b561469dd6a7"},
+    {"pin_id":"Q1-SUM","path":"09-experiments/results/VESTA_SDS3_Q1_NATURAL_EVALUABLE_UNIT_QUALIFICATION_CHARTER_v0.1/sha256sums.json","sha256":"53993a4d44b25e1b753781554472d55929102aeedd85be02c24fd8f5f44cceb7"},
+    {"pin_id":"Q1-EXE","path":"09-experiments/scripts/vesta_sds3_q1_natural_evaluable_unit_qualification_charter.py","sha256":"be31cac7af32e38f242c51e3f4503d9c8e8fe1e600030decfaf440536aac3129"},
+    {"pin_id":"Q1-AUD","path":"09-experiments/scripts/vesta_sds3_q1_independent_auditor.py","sha256":"99f272819335d275fd3e6f0ff61d736603f4c5dea440634125768db5674fd24b"},
+    {"pin_id":"SDS2-EXE","path":"09-experiments/scripts/vesta_sds2_support_discrimination_mechanism.py","sha256":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349"},
+    {"pin_id":"SDS2-VER","path":"09-experiments/scripts/vesta_sds2_independent_verifier.py","sha256":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5"}
+  ],
+  "q2_claimed_domain": {
+    "protocol_id": "VESTA-QCTRL-PUBLIC-TRACE-HYPOTHESIS-v1",
+    "protocol_version": "1.0.0",
+    "n_candidates": 11,
+    "domain_hash": "f2c42326234e0f4deb935f97b8a895469a0d0081f90de507de4246cf0a796a46",
+    "hidden_drops": 0,
+    "finite_min": 2,
+    "finite_max": 64,
+    "reality_exhaustive": false
+  },
+  "q2_claimed_bindings": {
+    "n_bindings": 4,
+    "channels_in_fixed_order": ["C2", "C1", "C4", "C3"],
+    "rule_schema_version": "SDS2-SEMANTICS-1.0.0-UNCHANGED",
+    "channel_applicability_not_inspected": true,
+    "rules_fired": false
+  },
+  "ctrl_identity": {
+    "unit_id": "SDS3U2-CTRL-BLOCK-0001",
+    "capture_id": "SDS3U2-CTRL-20260804-A",
+    "raw_path": "09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/acquired_raw/SDS3U2-CTRL-BLOCK-0001.audit.jsonl",
+    "raw_sha256": "ac761a0022a4d62fb0bf164171a74418bccb2161fe9ff527ff4ba0bc45acff63",
+    "byte_count": 2406,
+    "event_count": 11,
+    "block_boundary": "ONE_CAPTURE_ONE_BLOCK_FIXED_BEFORE_CAPTURE"
+  },
+  "qualification_rules": {
+    "q_ctrl": "RECOMPUTE_HASH_ORDER_CENSUS_POINTERS_AGAINST_Q1_AND_SEALED_Q2_WITHOUT_EMITTING_CANDIDATES",
+    "gamma_ctrl": "COVERAGE_RETENTION_SENSOR_PASS_AND_HASH_PINNED_QUALIFIES_C1_C2_C4; BC_ABSENCE_NOT_AVAILABLE_KEEPS_C3_FORBIDDEN_NO_EFFECT",
+    "b_ctrl": "EXACT_FOUR_SCHEMA_BINDINGS_HASH_AND_SCOPE_COMPATIBILITY_MATCH; EXISTENCE_NEVER_IMPLIES_APPLICABILITY",
+    "partial_scope_adjudication": "DO_NOT_DOWNGRADE_C1_C2_C4_SOLELY_BECAUSE_C3_BC_IS_UNAVAILABLE",
+    "c3_effect": "FORBIDDEN_NO_EFFECT",
+    "silent_bc_allowed": false,
+    "frozen_corpus_is_closed_world": false
+  },
+  "forbidden_review_inputs": [
+    "SDS_CHANNEL_APPLICABILITY", "RULE_FIRING_OUTCOME", "SAT_BEFORE", "SAT_AFTER",
+    "CARD_SHRINK", "EVALUATOR", "GROUND_TRUTH", "Q2_REWRITE_TO_PASS"
+  ],
+  "mutation_freeze": {
+    "ctrl_raw_bytes_changed": false,
+    "block_recut": false,
+    "capture_repeated": false,
+    "candidate_protocol_changed": false,
+    "rule_channels_changed": false,
+    "q2_artifacts_mutated": false,
+    "denominator_expanded": false,
+    "rematerialization_performed": false
+  },
+  "execution_fences": {
+    "sds_engine_run": false,
+    "channel_applicability_inspected": false,
+    "sat_sets_rescored": false,
+    "card_shrink_scored": false,
+    "natural_exclusion_events": 0,
+    "c3_absence_executed": false,
+    "certified_stop_issued": false,
+    "fifth_channel_started": false,
+    "catalog_v3_started": false,
+    "sds_engine_unfrozen": false
+  },
+  "authorization_ceiling": {
+    "reexec_authorized_by_this_result": false,
+    "r13_authorized_by_this_result": false,
+    "r30_authorized_by_this_result": false,
+    "superiority_authorized": false,
+    "commit_push_pr": false
+  }
+}

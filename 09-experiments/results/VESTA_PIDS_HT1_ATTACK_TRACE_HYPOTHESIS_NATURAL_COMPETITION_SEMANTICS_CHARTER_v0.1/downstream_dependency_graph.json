@@ -1,0 +1,1 @@
+{"automatic_authorization_edges":[],"edges":[{"from":"HT1_SUCCESS_A","relation":"REQUESTABLE_ONLY","to":"HT2"},{"from":"HI4_SUCCESS_A","relation":"REQUESTABLE_ONLY","to":"HI4F"},{"from":"HT2_ACCEPTED","relation":"FUTURE_PREREQUISITE","to":"HA1"}],"nodes":["HT1","HT2","HI4F","HA1","HM1","HB"]}

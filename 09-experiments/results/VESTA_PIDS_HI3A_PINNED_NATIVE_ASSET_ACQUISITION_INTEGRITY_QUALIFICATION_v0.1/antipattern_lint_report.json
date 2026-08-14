@@ -1,0 +1,1 @@
+{"finding_count":1,"findings":[{"finding":"Over-broad static scan emitted Ground Truth semantic text.","rule_id":"HI3A-GT-SEMANTIC-NOREAD","severity":"HARD_STOP"}],"no_asset_presence_uplift":true,"no_downstream_authorization_smuggling":true,"schema_version":"vesta.pids.hi3a.antipattern-lint.v0.1","status":"FAIL"}

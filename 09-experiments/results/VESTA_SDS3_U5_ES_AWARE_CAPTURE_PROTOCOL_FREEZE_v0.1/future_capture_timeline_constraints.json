@@ -1,0 +1,1 @@
+{"T0":"2026-08-05T12:00:00+08:00","T1":"2026-08-05T20:22:40.8200012+08:00","T1_AFTER_T0":true,"T2":"FUTURE_OWNER_AUTHORIZED_CAPTURE_START","T2_T3_declared_only":true,"T3":"FUTURE_RAW_SHA256_SEAL","capture_not_started":true,"required_order":"T0<T1<T2<T3","schema_version":"vesta.sds3.u5.future-timeline.v0.1"}

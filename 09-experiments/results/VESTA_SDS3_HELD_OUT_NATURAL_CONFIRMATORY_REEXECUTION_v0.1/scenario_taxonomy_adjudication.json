@@ -1,0 +1,1 @@
+{"PRIMARY_SCENARIO":"A","classification":"VALID_NARROW_NATURAL_NEGATIVE_NO_QUALIFIED_CHANNEL_INSTANTIATED","conditions":{"A":true,"B":false,"C":false,"D":false,"E":true},"primary_flags":{"A":true,"B":false,"C":false,"D":false,"E":false},"schema_version":"vesta.sds3.reexec.scenario-taxonomy.v0.1"}

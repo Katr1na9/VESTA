@@ -1,0 +1,120 @@
+{
+  "schema_version": "vesta.sds3.reexec.governance.v0.1",
+  "work_order": "vesta-sds3-held-out-natural-confirmatory-reexecution-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "deterministic": true,
+  "denominator": {
+    "unit_ids": ["SDS3U2-CTRL-BLOCK-0001"],
+    "n_confirmatory_units": 1,
+    "corpus_label": "controlled_naturalistic_capture",
+    "natural_scope_id": "scope-controlled-naturalistic-SDS3U2-CTRL-BLOCK-0001-v1"
+  },
+  "entry_pins": [
+    {"pin_id":"QR-PKT","path":"08-writing/vesta-sds3-qr-natural-evaluable-unit-qualification-review-packet-v0.1-20260804.md","sha256":"d0cc82ff2532684e8c496fa1d61b7ad5fcdb6b1bb2e3922f780ad12cb1b37d92"},
+    {"pin_id":"QR-GOV","path":"09-experiments/governance/gate2-vesta-sds3-qr-natural-evaluable-unit-qualification-review-v0.1.json","sha256":"133800aeed95b3439d0a0c50969e0f906e9e0ce77bd92b9ecdd46d93ddf25493"},
+    {"pin_id":"QR-SUM","path":"09-experiments/results/VESTA_SDS3_QR_NATURAL_EVALUABLE_UNIT_QUALIFICATION_REVIEW_v0.1/sha256sums.json","sha256":"4d918649752b9a0d494391bdf970448690faf516bcd499a9bdbde102e820f011"},
+    {"pin_id":"QR-EXE","path":"09-experiments/scripts/vesta_sds3_qr_natural_evaluable_unit_qualification_review.py","sha256":"fbade6f6c937aad10e472e2164f9f65902145db2d8d689095d5fd4fcafe55b9e"},
+    {"pin_id":"QR-AUD","path":"09-experiments/scripts/vesta_sds3_qr_independent_auditor.py","sha256":"c87060385e8e64bed0788ade57db4d2fa838f9442a57d44921550ff43b9d2943"},
+    {"pin_id":"Q2-PKT","path":"08-writing/vesta-sds3-q2-natural-evaluable-unit-materialization-review-packet-v0.1-20260804.md","sha256":"d694ffb5d366ea1347029fb28d1f0d2f4f7aa1013d3301711dd6dcc640c7a625"},
+    {"pin_id":"Q2-GOV","path":"09-experiments/governance/gate2-vesta-sds3-q2-natural-evaluable-unit-materialization-v0.1.json","sha256":"9ed0ad11c97e192dbf4e62a9e510bdb0fb00adf7033ebd910c63bca4ae875b99"},
+    {"pin_id":"Q2-SUM","path":"09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/sha256sums.json","sha256":"097998b25d20b4fd243e142a557767f30c4209626b9a73eecbfc19b7a8994362"},
+    {"pin_id":"Q1-PKT","path":"08-writing/vesta-sds3-q1-natural-evaluable-unit-qualification-charter-review-packet-v0.1-20260804.md","sha256":"88d20ba7fbb88708225059517122fc5fc1573301d3def2d4066108bfb418f4e3"},
+    {"pin_id":"Q1-SUM","path":"09-experiments/results/VESTA_SDS3_Q1_NATURAL_EVALUABLE_UNIT_QUALIFICATION_CHARTER_v0.1/sha256sums.json","sha256":"53993a4d44b25e1b753781554472d55929102aeedd85be02c24fd8f5f44cceb7"},
+    {"pin_id":"EXEC-PKT","path":"08-writing/vesta-sds3-held-out-natural-confirmatory-execution-review-packet-v0.1-20260804.md","sha256":"aaeb4a57c9f8ba6771504b5a56c3ee6871e0e4fa621b4c22292fd8803d27229e"},
+    {"pin_id":"EXEC-GOV","path":"09-experiments/governance/gate2-vesta-sds3-held-out-natural-confirmatory-execution-v0.1.json","sha256":"0726fa175af464945d778fe86ee6065e0aad16784315f92bcfd914e5947fbf2e"},
+    {"pin_id":"EXEC-SUM","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_NATURAL_CONFIRMATORY_EXECUTION_v0.1/sha256sums.json","sha256":"ad2549c82d97779c5cbeee4d0bd57c4764df030d74934a8bf12a975584562941"},
+    {"pin_id":"ISO2-PKT","path":"08-writing/vesta-sds3-held-out-isolation-v0.2-review-packet-v0.1-20260804.md","sha256":"f92804cc9cab4eadc84612dbedcc9c1a3f3ad080b338d93c96c8c72596faecf8"},
+    {"pin_id":"ISO2-GOV","path":"09-experiments/governance/gate2-vesta-sds3-held-out-isolation-v0.2.json","sha256":"e259819c3683ae24d12eacdb9f69d86b53c0c7fc9dc19b1e1df5ac3ed5093b45"},
+    {"pin_id":"ISO2-SUM","path":"09-experiments/results/VESTA_SDS3_HELD_OUT_ISOLATION_v0.2/sha256sums.json","sha256":"e64446206cc4a02a8db836e990647d05cf680928d1c5b3371d71e0ddd0de36f0"},
+    {"pin_id":"SDS2-EXE","path":"09-experiments/scripts/vesta_sds2_support_discrimination_mechanism.py","sha256":"163eaf08528f1519f53b1979d8dc9a79028842e19dcfcf2dc95cb37d5cae2349"},
+    {"pin_id":"SDS2-VER","path":"09-experiments/scripts/vesta_sds2_independent_verifier.py","sha256":"3f8f5ea1b8568fcda2faebafaea5ac59366d422e7d38bdfef263df93272f18f5"}
+  ],
+  "ctrl_identity": {
+    "unit_id": "SDS3U2-CTRL-BLOCK-0001",
+    "capture_id": "SDS3U2-CTRL-20260804-A",
+    "raw_path": "09-experiments/results/VESTA_SDS3_U2_NATURAL_CONFIRMATORY_UNIVERSE_ACQUISITION_v0.1/acquired_raw/SDS3U2-CTRL-BLOCK-0001.audit.jsonl",
+    "raw_sha256": "ac761a0022a4d62fb0bf164171a74418bccb2161fe9ff527ff4ba0bc45acff63",
+    "byte_count": 2406,
+    "event_count": 11,
+    "block_boundary": "ONE_CAPTURE_ONE_BLOCK_FIXED_BEFORE_CAPTURE"
+  },
+  "qualified_input_freeze": {
+    "domain_path": "09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/natural_candidate_domain.json",
+    "obligation_path": "09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/candidate_obligation_registry.jsonl",
+    "binding_path": "09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/natural_rule_bindings.json",
+    "scope_path": "09-experiments/results/VESTA_SDS3_Q2_NATURAL_EVALUABLE_UNIT_MATERIALIZATION_v0.1/natural_scope_contract.json",
+    "domain_hash": "f2c42326234e0f4deb935f97b8a895469a0d0081f90de507de4246cf0a796a46",
+    "n_registered_candidates": 11,
+    "hidden_candidate_drops": 0,
+    "n_bindings": 4,
+    "evaluable_channels": ["C2", "C1", "C4"],
+    "channel_priority": ["C2", "C1", "C4", "C3"],
+    "c3_effect": "FORBIDDEN_NO_EFFECT"
+  },
+  "natural_adapter": {
+    "engine_entrypoint": "vesta_sds2_support_discrimination_mechanism.evaluate_fixture",
+    "verifier_entrypoint": "vesta_sds2_independent_verifier.evaluate",
+    "engine_code_tuned": false,
+    "one_evaluation_per_candidate_per_evaluable_channel": true,
+    "observation_payload": "CANONICAL_SEALED_EVENT_RECORD_REFERENCED_BY_CANDIDATE_POINTER",
+    "observation_origin": "SEALED_CTRL_PUBLIC_BYTES",
+    "natural_rule_instance_admissibility": "Q2_BINDING_MUST_SUPPLY_ALL_CHANNEL_SPECIFIC_SDS2_RULE_FIELDS_AND_CURRENT_AUTHORITY; GENERIC_SCHEMA_BINDING_OR_TEXT_AUTHORITY_IS_NOT_A_RULE_INSTANCE",
+    "missing_natural_rule_instance": "ENGINE_FAIL_CLOSED_AND_L0_NOT_APPLICABLE",
+    "protocol_failure": "MALFORMED_POINTER_HASH_SCHEMA_OR_ENGINE_EXCEPTION_ONLY",
+    "exclusion_credit": "ONLY_ENGINE_EXCLUSION_EVENT_WITH_COMPLETE_NATURAL_CHAIN_AND_INDEPENDENT_VERIFIER_MATCH",
+    "fixture_exclusion_credit": false,
+    "c3_execution": "FORBIDDEN_NOT_CALLED"
+  },
+  "natural_solving_protocol": {
+    "sat_before": "CANDIDATE_IS_SAT_IFF_EVERY_FROZEN_OBLIGATION_RESOLVES_TO_A_SEALED_CTRL_EVENT_AND_ITS_PREDICATE_SEMANTICS_MATCH; NO_CROSS_CANDIDATE_EXCLUSION_ASSUMED",
+    "sat_before_not_equal_registered_count_by_fiat": true,
+    "sat_after": "REMOVE_ONLY_CANDIDATES_NAMED_BY_L2_VERIFIED_C1_C2_C4_NATURAL_EXCLUSION_EVENTS",
+    "unknown_policy": "ANY_UNRESOLVED_OBLIGATION_OR_VERIFIER_MISMATCH_YIELDS_UNKNOWN_AND_PASS_NOT_EVALUABLE_RESIDUAL",
+    "primary_endpoint": "CARD_SHRINK",
+    "card_shrink_definition": "CARDINALITY_SAT_AFTER_LT_CARDINALITY_SAT_BEFORE"
+  },
+  "l4_l5_protocol": {
+    "unique_candidate": "SAT_AFTER_CARDINALITY_EQUALS_1",
+    "certified_stop_requires": ["UNIQUE_CANDIDATE","BASE_SAT","SUPPORT_SAT","ALL_REGISTERED_ALTERNATIVES_UNSAT","NO_UNKNOWN_TIMEOUT_AUTHORITY_DEFECT","SCOPE_RELATIVE_EXHAUSTIVENESS","NO_UNRESOLVED_SCOPE_DEPENDENCY","NO_C3_ABSENCE_CONTRIBUTION"],
+    "certified_stop_issued": false
+  },
+  "scenario_priority": ["D", "C", "B", "A", "E"],
+  "scenario_rules": {
+    "A": "N_CHANNEL_APPLICABLE_EQ_0_AND_CARD_SHRINK_FALSE",
+    "B": "N_VERIFIED_EXCLUSIONS_GT_0_AND_CARD_SHRINK_FALSE",
+    "C": "CARD_SHRINK_TRUE_AND_UNIQUE_FALSE",
+    "D": "UNIQUE_CANDIDATE_TRUE",
+    "E": "COMPLETE_NO_SHRINK_FALLBACK"
+  },
+  "mutation_freeze": {
+    "ctrl_raw_bytes_changed": false,
+    "block_recut": false,
+    "capture_repeated": false,
+    "candidate_domain_changed": false,
+    "domain_hash_changed": false,
+    "rematerialization_performed": false,
+    "new_bindings_added": false,
+    "rule_channels_changed": false,
+    "sds_engine_tuned": false,
+    "fifth_channel_started": false
+  },
+  "claim_fences": {
+    "c3_absence_executed": false,
+    "c3_zero_hit_smuggled": false,
+    "fixture_exclusion_counted_as_natural": false,
+    "first_exec_rewritten_as_natural_no_effect": false,
+    "closed_world_assumed_from_frozen_corpus": false,
+    "open_world_claim": false,
+    "cross_capture_generalization_claim": false,
+    "effect_rate_claimed": false,
+    "superiority_authorized": false,
+    "r13_authorized_by_this_result": false,
+    "r30_authorized_by_this_result": false,
+    "certified_stop_issued": false,
+    "c3_planning_opened": false,
+    "catalog_v3_started": false,
+    "commit_push_pr": false
+  }
+}

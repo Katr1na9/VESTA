@@ -1,0 +1,87 @@
+{
+  "schema_version": "vesta.r23.governance.v0.1",
+  "work_order": "vesta-r23-candidate-set-shrinkage-actionability-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04T00:00:00+08:00",
+  "results_observed_before_freeze": false,
+  "scientific_question": "After removing the aggregation gap, do sealed candidate-preserving Catalog-v2 observations cause |SAT_after| < |SAT_before|?",
+  "direct_pins": [
+    {"pin_id":"R2A2-PKT","path":"08-writing/vesta-r2a2-candidate-preserving-catalog-v2-implementation-review-packet-v0.1-20260804.md","sha256":"09c62038ee113b676e907589d0cb9dc5b4ddec8fe1fbac3fc65d0d6da1f95760"},
+    {"pin_id":"R2A2-GOV","path":"09-experiments/governance/gate2-vesta-r2a2-candidate-preserving-catalog-v2-implementation-v0.1.json","sha256":"0a59b8744dbff605fb5079227de1e95d8752070028ad33df2e3b0a1dcc2226cb"},
+    {"pin_id":"R2A2-SUM","path":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/sha256sums.json","sha256":"8037b9f062c41be7c8df3aec899d75a9d53b8f049c45bd4d6605ecccbf6e7b0d"},
+    {"pin_id":"R2A2-EXE","path":"09-experiments/scripts/vesta_r2a2_catalog_v2_implementation.py","sha256":"b5e9de827e426c02fc217503251af24e21522a6f72dfd55952d25d2a299b2052"},
+    {"pin_id":"R2A2-VER","path":"09-experiments/scripts/vesta_r2a2_independent_verifier.py","sha256":"8cedd752980a9b854c49717b61bd36a18999c10efe2f4b2a7d8bc1042f1bdfea"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ],
+  "inherited_pin_source": "09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/pin_validation.json",
+  "sealed_inputs": {
+    "gate":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/r2a2_gate_decision.json",
+    "observations":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/per_instance_observation.jsonl",
+    "instances":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/action_instance_registry.jsonl",
+    "lineage":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/per_instance_lineage_report.jsonl",
+    "partition":"09-experiments/results/VESTA_R2A2_CANDIDATE_PRESERVING_CATALOG_V2_IMPLEMENTATION_v0.1/partition_histogram.json"
+  },
+  "scope_freeze": {
+    "primary_pairs":39,
+    "secondary_pairs_untouched":8,
+    "templates":4,
+    "instances":156,
+    "expected_partition":{"BOTH":156,"MALFORMED":0},
+    "post_hoc_selection_forbidden":true,
+    "no_fifth_template":true,
+    "query_equivalence_merged":false
+  },
+  "baseline_sat": {
+    "registry":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/per_card_sat_rehydration.jsonl",
+    "solver_witness":"09-experiments/results/VESTA_R12_CLOSED_SCOPE_CERTIFIED_STOP_EXECUTION_v0.1/per_card_solver_witness_report.jsonl",
+    "candidate_cards":"09-experiments/results/VESTA_R11_CLOSED_SCOPE_SUFFICIENCY_CENSUS_v0.1/closed_scope_candidate_cards.jsonl",
+    "primary_pair_registry":"09-experiments/results/VESTA_R2A1_CANDIDATE_PRESERVING_CATALOG_V2_CHARTER_v0.1/primary_pair_register.json",
+    "minimum_sat_before":2
+  },
+  "observation_application_rule": {
+    "authority":"SAME_POSITIVE_REQUIRED_CLAIM_PRESENCE_SEMANTICS_AS_R12_R21",
+    "candidate_payload_nontransferable":true,
+    "absence_is_exclusion":false,
+    "payload_inequality_is_exclusion":false,
+    "zero_hit_is_exclusion":false,
+    "support_class_is_sufficient_for_shrink":false,
+    "candidate_default":"REMAINS_SAT_IF_NO_L1_TO_L5_RULE_FIRES",
+    "effect_channels": {
+      "L1":"candidate-required evidence obligation fails under the sealed observation",
+      "L2":"sealed observation contradicts an already-frozen candidate constraint",
+      "L3":"an already-frozen exclusive binding obligation is violated",
+      "L4":"a previously authorized scope-negative observation excludes the candidate",
+      "L5":"an aggregation-erased binding is shown non-transferable and the candidate lacks its own required positive binding"
+    },
+    "available_effect_channels":[],
+    "unavailable_reason":"Pinned R12/R21 component solver has positive required-claim presence only; R2A.1/R2A.2 freeze no contradiction, exclusivity, authorized negative, or transferable-union rule. Each sealed BOTH payload is candidate-keyed positive evidence."
+  },
+  "aggregation_rules": {
+    "instance_scoring":"score all 156 sealed instances independently",
+    "pair_priority":["PAIR_PROTOCOL_FAILURE","PAIR_ACTIONABLE","PAIR_DISTINGUISHED_NO_CARD_SHRINK","PAIR_NONDISCRIMINATING"],
+    "pair_actionable":"at least one legal instance causes a pair member SAT-to-UNSAT and shrinks its card, with truth-blind/replay/cost gates true",
+    "pair_distinguished_no_card_shrink":"at least one observation payload is separated but no instance shrinks the card",
+    "card_multi":"at least two effective shrinking actions with different cost or dependency/trajectory",
+    "card_single":"one effective shrinking action or multiple equivalent shrinking instances",
+    "h_a":"at least one card shrinks",
+    "h_b":"zero cards shrink, zero protocol failures, and all 39 pairs legally labeled nonshrinking",
+    "mixed":"some cards shrink and some do not",
+    "inconclusive":"NOT_EVALUABLE holes prevent adjudication"
+  },
+  "pseudo_success_bans":["payload_inequality","hit_claim_ids_difference","source_pointer_difference","nonempty_observation","asymmetric_BOTH","support_class_without_sat_shrink"],
+  "claim_ledger": {
+    "R1.2":"FAIL_NO_CERTIFIED_STOP; ALTERNATIVE_REMAINS_SAT x16",
+    "R2.1":"FAIL_NO_ACTIONABLE_DISTINCTION; delta_struct=47; delta_actionable=0",
+    "R2.2":"DIAGNOSIS_COMPLETE; CATALOG_MISSING=39; EQUIV=8",
+    "R2A.1":"CHARTER_INTERFACE_FROZEN",
+    "R2A.2":"CATALOG_V2_IMPLEMENTATION_LINEAGE_ESTABLISHED; SAT_SETS_RESCORED=false; ACTIONABILITY_EVALUATED=false",
+    "P3.3":"FAIL"
+  },
+  "fences": {
+    "R30_STARTED":false,"R3_STARTED":false,"R13_STARTED":false,"R2E_STARTED":false,
+    "CATALOG_V3_STARTED":false,"SUPPORT_SEMANTICS_CHARTER_STARTED":false,
+    "QUERY_EQUIVALENCE_MERGED":false,"R21_GATE_REWRITTEN":false,"R22_GATE_REWRITTEN":false,
+    "R2A1_CHARTER_REWRITTEN":false,"R2A2_OBSERVATIONS_REGENERATED":false,
+    "NEW_EXCLUSION_AUTHORITY_INVENTED":false,"SUPERIORITY_AUTHORIZED":false,"COMMIT_PUSH_PR":false
+  }
+}

@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.pids.hi1.test-report.v0.1","status":"PASS","stderr":"............\n----------------------------------------------------------------------\nRan 12 tests in 0.080s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_pids_hi1_shared_reconstruction_interface_orthrus_baseline_charter.py","tests":12}

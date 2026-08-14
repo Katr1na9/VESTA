@@ -1,0 +1,1 @@
+{"complete_requires_all_fields":true,"requirements":["valid slot","registered question","required answer fields","computable signature","required roles","continuous trace","permitted witnesses","recomputable lineage","complete scopes","explicit assumptions","complete GT-blind visibility"],"silent_defaults":false,"status":"FROZEN"}

@@ -1,0 +1,1 @@
+{"command":"python -m pytest 09-experiments/tests/test_vesta_pids_hi4f_mechanism_charter.py -q --basetemp 09-experiments/.pytest-hi4f","errors":0,"executed_test_instances":50,"failed":0,"mandatory_test_contracts":48,"passed":50,"schema_version":"vesta.pids.hi4f.tests.v0.1","status":"PASS"}

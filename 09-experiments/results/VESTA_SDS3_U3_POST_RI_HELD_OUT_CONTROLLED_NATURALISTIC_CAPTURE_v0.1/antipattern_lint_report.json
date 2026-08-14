@@ -1,0 +1,1 @@
+{"checks":{"authorization_false":true,"new_unit_identity":true,"no_effect_execution":true,"no_fifth_channel":true,"no_outcome_conditioned_keep_or_recapture":true,"one_attempt_only":true,"pins_match":true,"protocols_frozen_before_capture":true,"stack_unchanged":true},"pass":true,"schema_version":"vesta.sds3.u3-antipattern-lint.v0.1"}

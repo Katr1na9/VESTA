@@ -1,0 +1,1 @@
+{"match_mode":"EXACT_ONLY","rows":[{"canonical_identifier":"COMPILE_SLOTS","mapping_rule_id":"C1-MAP-001","match_mode":"EXACT","source_identifier":"COMPILE_INVESTIGATION_SLOTS"},{"canonical_identifier":"COMPILE_HYPOTHESES","mapping_rule_id":"C1-MAP-002","match_mode":"EXACT","source_identifier":"COMPILE_TRACE_HYPOTHESES"}],"status":"FROZEN","unknown_policy":"FAIL_CLOSED"}

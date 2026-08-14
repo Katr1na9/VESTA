@@ -1,0 +1,1 @@
+{"forbidden_co_mingling_detected":false,"objects":["EvidenceGraph","NativeDetectorArtifacts","NativeReconstructionInput","NativeSelectedSubgraph","SharedReconstructionInput","SharedReconstructionOutput","GroundTruthEvaluation"],"objects_materialized":[],"schema_version":"vesta.pids.hi3.object-separation.v0.1","status":"PASS_BLOCKED_BRANCH_NO_NATIVE_OBJECTS_CREATED"}

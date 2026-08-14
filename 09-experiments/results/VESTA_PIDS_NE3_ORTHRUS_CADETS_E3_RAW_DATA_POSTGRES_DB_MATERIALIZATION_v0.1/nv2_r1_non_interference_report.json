@@ -1,0 +1,11 @@
+{
+  "comparison_scores_generated": false,
+  "nv2_r1_phase0_completed": false,
+  "nv2_r1_runtime_authorized_by_this_result": false,
+  "paired_evaluator_runtime_invocations": 0,
+  "schema_version": "vesta-pids-ne3-nv2-r1-non-interference-v0.1",
+  "status": "PASS",
+  "superiority_authorized": false,
+  "track_n_comparison_runtime_invocations": 0,
+  "track_o_runtime_invocations": 0
+}

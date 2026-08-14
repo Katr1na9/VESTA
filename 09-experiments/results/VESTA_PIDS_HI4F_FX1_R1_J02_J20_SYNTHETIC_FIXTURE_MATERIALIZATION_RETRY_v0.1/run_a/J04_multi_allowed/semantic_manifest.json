@@ -1,0 +1,1 @@
+{"authority_profile":"MULTI_CAUSAL_ROUTE","expected_outcome_is_external_metadata_only":true,"fixture_id":"J04_multi_allowed","runtime_result_observed":false,"semantic_intent":["SAME_SLOT","MULTI_ALLOWED","MULTIPLE_VALID_ANSWERS"],"verdict":"PRESERVED"}

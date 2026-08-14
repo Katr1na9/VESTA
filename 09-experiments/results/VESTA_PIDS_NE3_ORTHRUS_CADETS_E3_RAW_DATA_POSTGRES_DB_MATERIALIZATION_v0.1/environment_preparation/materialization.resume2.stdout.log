@@ -1,0 +1,12 @@
+2026-08-11T10:10:53+08:00 phase=NE3-G1_VERIFY_FROZEN_PLAN
+/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/materialization_plan.json: OK
+2026-08-11T10:10:53+08:00 phase=NE3-G0_VALIDATE_SOURCE_AND_ARCHIVES
+/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/external/CADETS_E3/ta1-cadets-e3-official.json.tar.gz: OK
+/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/external/CADETS_E3/ta1-cadets-e3-official-1.json.tar.gz: OK
+/mnt/c/Users/35393/Desktop/workspace/Project05-Zotero/09-experiments/external/CADETS_E3/ta1-cadets-e3-official-2.json.tar.gz: OK
+2026-08-11T10:11:13+08:00 phase=NE3-G3_EXTRACT_FROZEN_RAW_MEMBERS
+2026-08-11T10:11:13+08:00 phase=NE3-G4_BIND_DATA_AND_HOSTNAME
+2026-08-11T10:11:33+08:00 phase=NE3-G5_START_LOCAL_POSTGRES_AND_CREATE_SCHEMA
+ALTER ROLE
+a
+1

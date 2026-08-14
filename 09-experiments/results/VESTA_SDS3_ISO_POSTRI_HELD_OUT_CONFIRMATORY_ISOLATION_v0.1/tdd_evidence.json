@@ -1,0 +1,1 @@
+{"green":{"returncode":0,"tests":8},"method":"RED_THEN_GREEN","pass":true,"red":{"expected_failure":"FileNotFoundError: ISO-POSTRI issuer absent","recorded_before_implementation":true,"returncode":1,"tests":0},"schema_version":"vesta.sds3.iso-postri.tdd-evidence.v0.1"}

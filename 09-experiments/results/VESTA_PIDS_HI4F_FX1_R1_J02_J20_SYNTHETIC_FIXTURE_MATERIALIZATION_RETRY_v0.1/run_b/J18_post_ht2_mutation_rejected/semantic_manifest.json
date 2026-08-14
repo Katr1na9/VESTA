@@ -1,0 +1,1 @@
+{"authority_profile":"EXCLUSIVE_CAUSAL_ROUTE","expected_outcome_is_external_metadata_only":true,"fixture_id":"J18_post_ht2_mutation_rejected","runtime_result_observed":false,"semantic_intent":["VALID_RAW_INPUT","SEPARATE_POST_HT2_MUTATION_ATTEMPT"],"verdict":"PRESERVED"}

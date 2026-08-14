@@ -1,0 +1,13 @@
+{
+  "schema_version": "vesta.m0.freeze-bundle.v0.1",
+  "work_order": "vesta-m0-phase2-terminal-route-m-freeze-v0.1",
+  "objects": [
+    {"path":"closed_question_register.json","sha256":"fb39e66ab22fc04316e60b072a4ca596ff589bda54e0c3505eab4deef955bff0"},
+    {"path":"contribution_sentence_freeze.md","sha256":"2e4b487cc81e3050e8baa199efd17cc533a308c87b0afbf2febbd0be71c55e13"},
+    {"path":"dual_regime_boundary_register.json","sha256":"1c5f93c1d2f7299c549b5c00e58ef83508208356b0c4d453cff125f2fd0fc0cf"},
+    {"path":"paper_patent_disposition.json","sha256":"92f266c64f8848928ef0620b788fa7df0aaecb4d99c1488b10a4b544079a6269"},
+    {"path":"route_m_claim_ceiling.json","sha256":"462a86ff44e04d496eb7bb35465f06c8cb3c2f6a7263ce7952f95992fc64e4e8"}
+  ],
+  "phase2_critical_edge": "TERMINAL",
+  "effect_superiority_authorized": false
+}

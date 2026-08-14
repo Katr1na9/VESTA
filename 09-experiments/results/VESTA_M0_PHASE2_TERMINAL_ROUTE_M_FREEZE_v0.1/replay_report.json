@@ -1,0 +1,9 @@
+{
+  "schema_version": "vesta.m0.replay-report.v0.1",
+  "run1_path": "09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/replay_run1/freeze_bundle.json",
+  "run1_sha256": "fda3db043aeccc695f2a78325c424ec4213d98c3cd96a6545bd1ba5f47ae8ef7",
+  "run2_path": "09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/replay_run2/freeze_bundle.json",
+  "run2_sha256": "fda3db043aeccc695f2a78325c424ec4213d98c3cd96a6545bd1ba5f47ae8ef7",
+  "object_hashes_reverified": true,
+  "status": "MATCH"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "vesta.r22.observation-cell-schema.v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "raw_candidate_projection": ["pair_id", "candidate_value", "exclusive_predicate_id", "canonical_public_value", "backreference_sha256"],
+  "registered_action_cell": ["pair_id", "action_id", "observation_sha256", "outcome_partition_sha256", "remaining_sat_set"],
+  "vocab_separator_realized": "P1 and P2 and candidate A/B canonical public projections differ for at least one registered predicate",
+  "registered_cell_separator_realized": "at least one frozen action yields candidate-specific normalized cells that differ without changing pins or semantics",
+  "concurrent_witness_tie": "candidate projections differ and are separately retained, but the same frozen corpus observation simultaneously supports both sealed values",
+  "catalog_collapse": "candidate projections differ, while every relevant frozen action stores only a card-level union, histogram, or shared remaining-SAT cell",
+  "sat_shrink_required_for_actionable": true,
+  "proposed_action_is_never_actionable_in_r22": true
+}

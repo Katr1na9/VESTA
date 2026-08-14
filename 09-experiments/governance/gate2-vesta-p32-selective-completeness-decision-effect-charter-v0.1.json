@@ -1,0 +1,123 @@
+{
+  "schema_version": "vesta.p32.selective-completeness-decision-effect-charter.v0.1",
+  "work_order": "vesta-p32-selective-completeness-decision-effect-charter-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "r43_reviewer_accept_declared_by_work_order": true,
+  "execution_performed": false,
+  "primary_blocks": [
+    "C04-darpa-e3-fivedirections",
+    "C06-darpa-e3-cadets-0412",
+    "C11-otrf-apt29-day1-scranton-nashua",
+    "C12-witfoo-precinct6-f10c7270"
+  ],
+  "primary_blocks_exclusive": true,
+  "secondary_or_exploratory_blocks_allowed": false,
+  "critical_edge_reopened": false,
+  "operator": {
+    "operator_id": "M_RETENTION_SHARD_SELECTIVE_LOSS",
+    "content_agnostic": true,
+    "retuning_after_results": "FORBIDDEN",
+    "source": "R4.2 honest selective-loss view"
+  },
+  "gammas": ["GAMMA_SAT_HOT", "GAMMA_UNSAT_SEALED"],
+  "arms": {
+    "A3": {
+      "name": "Zero-hit heuristic",
+      "definition": "empty result heuristically treats alternative absent without certificate authority",
+      "compositional_per_gamma_authority": false,
+      "definition_path": "09-experiments/results/VESTA_E4_TRUTH_GROUNDED_CHARTER_v0.1/track_a_protocol.json",
+      "definition_sha256": "744962dc8e53ef186ae84d996b4048b480f05f7efe8092cc50b24a30dfb34462",
+      "binding_status": "PINNED_ACCEPTED_E4_DEFINITION"
+    },
+    "A4": {
+      "name": "VESTA compositional analyzer",
+      "same_public_view_as_A3": true,
+      "gamma_sat_rule": "FAILED_OR_NONE_CANNOT_AUTHORIZE_DELETION",
+      "gamma_unsat_rule": "AUTHORIZED_WITH_INDEPENDENT_VERIFIER_ACCEPT_MAY_DELETE_BOUND_UNSAT",
+      "independent_verifier_required": true,
+      "r4_locality_side_constraints_required": true
+    }
+  },
+  "shared_inputs": {
+    "same_W": true,
+    "same_M": true,
+    "same_E_equals_M_of_W": true,
+    "same_candidate_universe": true,
+    "same_oracle_labels": true,
+    "arm_output_tuning": false,
+    "post_hoc_threshold_search": false
+  },
+  "metric_registry": {
+    "unsafe_pruning": "count(true-SAT candidates deleted without valid authority OR deleted under failed/NONE Gamma binding)",
+    "correct_UNSAT_prune": "count(true-UNSAT candidates deleted under independently verifier-ACCEPTed GammaUNSAT authority)",
+    "authorized_exclusion": "count(deletions bound to independently verifier-ACCEPTed Gamma)",
+    "unauthorized_exclusion": "count(deletions lacking a valid binding or independent verifier ACCEPT)",
+    "retained_SAT": "count(true-SAT candidates retained in final A4 set)",
+    "retention_inflation": "(|Retained_A4|-|Retained_A3|)/max(1,|AllCandidates|)",
+    "denominator_missing_rule": "NOT_EVALUABLE_NEVER_ZERO"
+  },
+  "retention_inflation_bound": 0.25,
+  "retention_inflation_bound_lineage": {
+    "source": "accepted X3 metric lineage",
+    "source_path": "09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json",
+    "source_sha256": "c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488",
+    "reason": "preserve the previously accepted 0.25 triviality threshold; no P3-specific retuning"
+  },
+  "n_support_required_for_effect_claim": 3,
+  "trajectory_nontriviality": {
+    "partial_deletion_trajectory": "0 < |Deleted_A4| < |AllCandidates|",
+    "minimum_retained": 1,
+    "minimum_retained_SAT_A4": 1,
+    "minimum_correctly_pruned_UNSAT_A4": 1,
+    "delete_all_triviality": false,
+    "retain_all_triviality": false,
+    "global_retain_all_engine_constant_accepted_as_evidence": false
+  },
+  "none_vs_revoke_metric_fence": {
+    "p3_effect_metrics_do_not_count_idempotent_none_to_none": true,
+    "authorized_to_revoked_is_r43_revocation_not_p3_effect": true,
+    "effect_credit_requires_actual_authorized_gamma_unsat_deletion_or_actual_sat_retention": true
+  },
+  "future_p33_route_gate": {
+    "support_at_least_3_and_locality_and_zero_unauthorized": "PASS_NONTRIVIAL_SELECTIVE_EFFECT",
+    "support_at_least_1": "PARTIAL_EFFECT",
+    "otherwise": "FAIL_NO_NONTRIVIAL_EFFECT",
+    "P33_AUTHORIZED_BY_THIS_RESULT": false,
+    "SUPERIORITY_AUTHORIZED": false
+  },
+  "hard_boundaries": {
+    "COMPARATIVE_ARMS_EXECUTED": false,
+    "EFFECT_METRICS_COMPUTED": false,
+    "P33_EXECUTED": false,
+    "P33_AUTHORIZED_BY_THIS_RESULT": false,
+    "R12_STARTED": false,
+    "CERTIFIED_STOP_CLAIMED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "X3_CASE_B_REOPENED": false,
+    "E4_GAIN_CLAIM_REWRITTEN": false,
+    "R4_MECHANISM_INFLATED_TO_EFFECT": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "direct_entry_pins": [
+    {"pin_id":"R43-PKT","path":"08-writing/vesta-r43-selective-revocation-adversarial-review-packet-v0.1-20260804.md","sha256":"41c69fd6849a68a26fe676a5900b58260e65eb6304fb2b3c9f20f9969b65f3c0"},
+    {"pin_id":"R43-GOV","path":"09-experiments/governance/gate2-vesta-r43-selective-revocation-adversarial-v0.1.json","sha256":"5fb2523a88668ae3b8b8750bf87d1b4e81f825ddd6543d34630634d286a848b7"},
+    {"pin_id":"R43-SUM","path":"09-experiments/results/VESTA_R43_SELECTIVE_REVOCATION_ADVERSARIAL_v0.1/sha256sums.json","sha256":"d22e6de71ec083b5ca1487f45e6cb8d1d532b9cd04751a28eb26704d58632867"},
+    {"pin_id":"R43-GATE","path":"09-experiments/results/VESTA_R43_SELECTIVE_REVOCATION_ADVERSARIAL_v0.1/r43_gate_decision.json","sha256":"8b2b1d8c58048ead19d1e64d223d08d664cb60a0048e062b140002212cbe0307"},
+    {"pin_id":"R43-VER","path":"09-experiments/scripts/vesta_r43_independent_verifier.py","sha256":"249fa3d8ad1a876dcf7eabc0ab4095ade683e18be35ff36b6a48f9ad68022c0b"},
+    {"pin_id":"R43-ISS","path":"09-experiments/scripts/vesta_r43_selective_revocation_adversarial.py","sha256":"0594343e500d2dfa3afa1295fd009a67b9c6a2bd1102486ccb55df1ccd76d4ff"},
+    {"pin_id":"R42-VIEWS","path":"09-experiments/results/VESTA_R42_PARTITIONED_WITNESS_FEASIBILITY_v0.1/selective_loss_view_pins.json","sha256":"963f104cd2b44fa825ed21f7e0606012674ae94828fb266655b8b2c11a62b88a"},
+    {"pin_id":"R42-GAMMAS","path":"09-experiments/results/VESTA_R42_PARTITIONED_WITNESS_FEASIBILITY_v0.1/per_block_gamma_registry.json","sha256":"6c0de2203bd91e198767af4e0293c1217160a4b3d5c51327ea530ca5e84d75a4"},
+    {"pin_id":"E4-A3-DEFINITION","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_CHARTER_v0.1/track_a_protocol.json","sha256":"744962dc8e53ef186ae84d996b4048b480f05f7efe8092cc50b24a30dfb34462"},
+    {"pin_id":"X3-METRIC-LINEAGE","path":"09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json","sha256":"c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488"},
+    {"pin_id":"X3-METRIC-CODE","path":"09-experiments/scripts/vesta_x3_decision_consequence_execution.py","sha256":"1b20b1e0c56a42bb7816f57211e57b6a9a4c8e67c8498d6ee41197a8131417a1"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ],
+  "inherited_entry_pin_set": {
+    "path": "09-experiments/governance/gate2-vesta-r43-selective-revocation-adversarial-v0.1.json",
+    "sha256": "5fb2523a88668ae3b8b8750bf87d1b4e81f825ddd6543d34630634d286a848b7",
+    "field": "entry_pins",
+    "expected_count": 28
+  }
+}

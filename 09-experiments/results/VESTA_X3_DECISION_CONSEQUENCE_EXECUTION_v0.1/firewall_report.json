@@ -1,0 +1,1 @@
+{"evaluator_labels_read_before_seal":false,"evaluator_writeback":false,"leakage":0,"public_analyzer_inputs_exclude_W_and_labels":true,"public_reexecution_after_join":false,"public_seal_before_label_join":true,"status":"PASS"}

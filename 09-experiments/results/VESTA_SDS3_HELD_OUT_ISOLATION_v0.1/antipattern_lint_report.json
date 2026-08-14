@@ -1,0 +1,1 @@
+{"checks":{"diagnostic_overlap_not_eligible":true,"eligible_count_not_channel_applicable":true,"empty_confirmatory_register_not_isolated":true,"fixtures_not_candidate_units":true,"isolation_incomplete_not_exec_authorization":true,"nonempty_candidate_census_not_natural_effect":true},"n_checks":6,"n_pass":6,"pass":true,"schema_version":"vesta.sds3.isolation-antipattern-lint.v0.1"}

@@ -1,0 +1,1 @@
+{"final_green":{"failed":0,"mandatory_tests":40,"observed":true,"passed":40,"status":"PASS"},"initial_red":{"exception":"FileNotFoundError","expected":true,"observed":true,"reason":"compiler module absent"},"method":"RED_GREEN"}

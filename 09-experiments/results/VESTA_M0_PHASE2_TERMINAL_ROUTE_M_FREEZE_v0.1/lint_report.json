@@ -1,0 +1,18 @@
+{
+  "schema_version": "vesta.m0.lint-report.v0.1",
+  "scope": "Route-M public contribution sentence, review packet, machine dispositions, and governance assertions",
+  "checks": {
+    "no_effect_superiority_assertion": true,
+    "no_safer_than_zero_hit_assertion": true,
+    "no_path_discovery_advantage_assertion": true,
+    "no_orthrus_or_bfs_superiority_assertion": true,
+    "no_object_level_cross_lineage_accuracy_assertion": true,
+    "no_natural_log_superiority_assertion": true,
+    "no_success_a_as_hypothesis_pass": true,
+    "no_twelve_independent_attacks_claim": true,
+    "x3_case_b_preserved": true,
+    "p31_x4_unfinished_not_cited_as_evidence": true
+  },
+  "forbidden_terms_in_explicit_denial_or_registry_are_not_affirmative_claims": true,
+  "status": "PASS"
+}

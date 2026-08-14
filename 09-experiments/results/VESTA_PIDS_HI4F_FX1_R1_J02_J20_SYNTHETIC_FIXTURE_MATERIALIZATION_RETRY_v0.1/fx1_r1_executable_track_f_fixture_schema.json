@@ -1,0 +1,1 @@
+{"required_runtime_fields":["charter_hashes","contract_version","detector_artifacts","evidence_graph","input_provenance","mechanism_configuration","run_id","shared_reconstruction_input","system_id","visibility_contract"],"status":"FROZEN","wrapper_metadata_on_runtime_surface":false}

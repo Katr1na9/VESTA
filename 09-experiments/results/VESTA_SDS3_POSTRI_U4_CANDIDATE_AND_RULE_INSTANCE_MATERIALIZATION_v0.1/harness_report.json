@@ -1,0 +1,1 @@
+{"checks":{"CIM-BIND-1":"PASS","CIM-C3-1":"PASS","CIM-CAND-1":"PASS","CIM-CEIL-1":"PASS","CIM-DROP-1":"PASS","CIM-ENTRY-1":"PASS","CIM-FENCE-1":"PASS","CIM-HIST-1":"PASS","CIM-INST-1":"PASS","CIM-REPLAY-1":"PASS","CIM-STACK-1":"PASS","CIM-U4-1":"PASS"},"n_checks":12,"n_pass":12,"pass":true,"schema_version":"vesta.sds3.postri-cim.harness.v0.1"}

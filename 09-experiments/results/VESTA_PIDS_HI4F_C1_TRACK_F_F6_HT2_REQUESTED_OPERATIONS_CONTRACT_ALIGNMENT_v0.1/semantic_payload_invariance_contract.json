@@ -1,0 +1,1 @@
+{"permitted_mutation_paths":["$.requested_operations"],"protected_fields":["authority_registry","batch_id","contract_version","evidence_indexes","ht1_semantics_manifest_hash","input_provenance","question_registry","raw_hypotheses","raw_slots","visibility_contract"],"required_changed_field_count":0,"status":"FROZEN"}

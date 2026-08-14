@@ -1,0 +1,1 @@
+{"rows":[{"bytes":11792,"path":"fixture_preflight.json","sha256":"4c87ee972b0fdea83b6a8a604221a5727fa124467f78558a2a93f82288b66031"},{"bytes":636,"path":"stage_ledger.json","sha256":"fd75b6fd8749efb3214f16091ac0e818593077946aad14e56bdea92251054e56"}],"status":"BLOCKED_HISTORICAL_EXPECTATION_CONTRACT_AMBIGUOUS","success_criterion":"SUCCESS-B"}

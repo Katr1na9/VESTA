@@ -1,0 +1,1 @@
+{"candidate_discovery":false,"graph_search":false,"operations":["existence_lookup","explicit_alias_resolution","identity_type_lookup","timestamp_lookup","edge_event_type_lookup","declared_adjacency_lookup"],"status":"FROZEN"}

@@ -1,0 +1,8 @@
+2026-08-11T10:49:31+08:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832  60729454592 965379366912   6% /
+C:\            1023036878848 505926512640 517110366208  50% /mnt/c
+38337208259	/opt/vesta-cadets-e3-raw-v0.1
+12659448452	/var/lib/postgresql
+11558825307
+e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543

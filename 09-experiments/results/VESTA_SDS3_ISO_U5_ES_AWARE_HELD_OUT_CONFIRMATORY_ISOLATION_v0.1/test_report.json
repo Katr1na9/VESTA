@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.sds3.iso-u5.test-report.v0.1","status":"PASS","stderr":"...........\n----------------------------------------------------------------------\nRan 11 tests in 0.294s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_sds3_iso_u5_es_aware_held_out_confirmatory_isolation.py","tests":11}

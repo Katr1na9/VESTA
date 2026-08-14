@@ -1,0 +1,161 @@
+{
+  "schema_version": "vesta.pids.hi4f-i.governance.v0.1",
+  "work_order": "vesta-pids-hi4f-i-orthrus-derived-gt-blind-comparator-core-implementation-v0.1",
+  "authorized_for_this_work_order_only": true,
+  "governance_frozen_at": "2026-08-07T01:29:32.8197919+08:00",
+  "entry_evidence_inspected_before_freeze": true,
+  "implementation_outputs_observed_before_freeze": false,
+  "fixture_outcomes_observed_before_freeze": false,
+  "replay_outcomes_observed_before_freeze": false,
+  "downstream_decisions_observed_before_freeze": false,
+  "deterministic": true,
+  "track_id": "F",
+  "system_id": "ORTHRUS-DERIVED-GT-BLIND-COMPARATOR",
+  "display_name": "ORTHRUS-Derived GT-Blind Comparator",
+  "official_orthrus": false,
+  "semantically_equivalent_to_official_orthrus": false,
+  "implementation_scope": "F0_F1_F2_F3_F4_F5_PLUS_F6_INPUT_PREPARATION",
+  "implementation_identity": "VESTA-TRACK-F-GT-BLIND-CORE-STACK-v1",
+  "immutable_upstream": {
+    "hi4f_charter": true,
+    "ht1_semantics": true,
+    "ht2_stack": true,
+    "hi4_track_bifurcation": true,
+    "hi3r_semantic_blocker": true,
+    "hi3a_v01_accepted_failure": true,
+    "u5_narrow_negative": true
+  },
+  "entry_pin_validation": {
+    "status": "MATCH",
+    "direct_anchor_count": 21,
+    "direct_anchor_mismatch": 0,
+    "package_manifests": [
+      {"id": "HI4F", "expected_entries": 118, "missing": 0, "mismatch": 0, "sha256sums_sha256": "20d13db182796d22d5435a0adb2572a5da868553424be94684916dd43bbb10af"},
+      {"id": "HT2", "expected_entries": 140, "missing": 0, "mismatch": 0, "sha256sums_sha256": "22a2093fda014ef8e0f3b4b2e9f7b61cff6016c46f761e8c8ca3e5910907025b"},
+      {"id": "HT1", "expected_entries": 80, "missing": 0, "mismatch": 0, "sha256sums_sha256": "772990ad120b90178f0f7a0b276f610d1db1234fcae6487d060c651b3cd66304"},
+      {"id": "HI4", "expected_entries": 53, "missing": 0, "mismatch": 0, "sha256sums_sha256": "90061c9c66e4c9d8e8707b006a72b6916ce7b64b8717b500536c858c915e3c98"},
+      {"id": "HI3R", "expected_entries": 59, "missing": 0, "mismatch": 0, "sha256sums_sha256": "3083c21dd5cafe4cf833f87802d8289fc350fb3997928d123c97304922e68a17"},
+      {"id": "HI3A_R1", "expected_entries": 64, "missing": 0, "mismatch": 0, "sha256sums_sha256": "03b07179aaa0386074f30611b4453e3e315eb86dfd4daa8300b373d0087c18b0"},
+      {"id": "HI3A_V01", "expected_entries": 53, "missing": 0, "mismatch": 0, "sha256sums_sha256": "a32a50bec211367a35fa4debc702a0f5df9c6887b41f46510bb828e0b2980035"},
+      {"id": "HI3", "expected_entries": 45, "missing": 0, "mismatch": 0, "sha256sums_sha256": "2d9709f4c65cdc92c89e76fcb653c2b8c56a8d4e8a89c8976847c9dfeec85191"},
+      {"id": "HI2", "expected_entries": 33, "missing": 0, "mismatch": 0, "sha256sums_sha256": "4b2b53ae7fcb1aa4a2ff23f49d8fc50452a0219d2248dcd39af011d8fddad6c9"}
+    ],
+    "orthrus_commit": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+    "orthrus_clean": true,
+    "pidsmaker_commit": "32602734bc9f896be5fc0f03f0a185c967cd6624",
+    "pidsmaker_clean": true,
+    "u5_records_opened": false,
+    "u5_anchor_hash_only": true
+  },
+  "git_status_before": {
+    "entry_count": 4846,
+    "modified_count": 2,
+    "untracked_count": 4844,
+    "sha256": "a990c5d9b6aa97560c8b4592d8f0fd2faf42bb5469bf956158c257c9493f15d6"
+  },
+  "runtime_contract": {
+    "python_standard_library_only": true,
+    "new_runtime_dependency_installation": "FORBIDDEN",
+    "network_access": "FORBIDDEN",
+    "official_source_patch": "FORBIDDEN",
+    "official_runtime_import": "FORBIDDEN",
+    "native_execution": "FORBIDDEN",
+    "ht2_runtime_import_or_invocation": "FORBIDDEN",
+    "f7_final_integrated_output": "FORBIDDEN",
+    "f8_evaluator_execution": "FORBIDDEN"
+  },
+  "data_fences": {
+    "natural_data_access": "FORBIDDEN",
+    "cadets_e3_access": "FORBIDDEN",
+    "ground_truth_data_access": "FORBIDDEN",
+    "u5_record_access": "FORBIDDEN",
+    "ground_truth_on_f0_f6_surface": "FORBIDDEN",
+    "evaluator_output_on_f0_f6_surface": "FORBIDDEN",
+    "track_n_private_state_import": "FORBIDDEN"
+  },
+  "control_flow_fences": {
+    "result_conditioned_traversal": "FORBIDDEN",
+    "metric_conditioned_traversal": "FORBIDDEN",
+    "ht2_outcome_backflow": "FORBIDDEN",
+    "evaluator_backflow": "FORBIDDEN",
+    "silent_defaults": "FORBIDDEN",
+    "silent_field_drops": "FORBIDDEN",
+    "silent_excluded_operation_replacement": "FORBIDDEN",
+    "heuristic_identity_matching": "FORBIDDEN",
+    "heuristic_cardinality": "FORBIDDEN"
+  },
+  "gt_dependency_dispositions": {
+    "total": 9,
+    "evaluator_only_relocation": ["D3", "D5", "D6"],
+    "shared_input_binding": ["D4"],
+    "exclude_gt_dependent_subroutine": ["D1", "D2", "D7", "D8", "D9"],
+    "observable_deterministic_derivation": [],
+    "unregistered": [],
+    "unresolved_mechanism_critical": []
+  },
+  "shared_input_binding": {
+    "dependency_id": "D4",
+    "source_object": "DetectorArtifacts",
+    "required_fields": ["batch_id", "model_id", "artifact_id", "anomaly_scores", "frozen_seeds", "frozen_POIs"],
+    "fallback": "FORBIDDEN",
+    "missing_behavior": "BLOCKED_MISSING_REQUIRED_SHARED_INPUT"
+  },
+  "canonicalization": {
+    "encoding": "UTF-8",
+    "unicode_normalization": "NFC",
+    "object_keys": "LEXICOGRAPHIC",
+    "json_separators": "COMPACT",
+    "nan_infinity": "FORBIDDEN",
+    "duplicate_json_keys": "FORBIDDEN",
+    "runtime_timestamps_in_semantic_hashes": false,
+    "filesystem_paths_in_semantic_hashes": false,
+    "process_ids_in_semantic_hashes": false,
+    "primary_order": ["canonical identity", "timestamp", "event/edge type"]
+  },
+  "traversal": {
+    "explicit_alias_map_only": true,
+    "time_boundary_enforced": true,
+    "host_process_boundary_enforced": true,
+    "cycle_handling": "VISITED_IDENTITY_REJECTION",
+    "canonical_neighbor_order": ["canonical identity", "timestamp", "event/edge type"],
+    "result_blind": true,
+    "metric_blind": true,
+    "ht2_outcome_blind": true
+  },
+  "field_accounting": {
+    "track_f_input_target_pct": 100,
+    "track_f_output_target_pct": 100,
+    "track_f_to_ht2_target_pct": 100,
+    "track_f_to_ht2_registered_field_count": 51,
+    "silent_drops_target": 0,
+    "silent_defaults_target": 0
+  },
+  "fixtures": {
+    "root": "09-experiments/fixtures/VESTA_PIDS_HI4F_I_CORE_IMPLEMENTATION_v0.1",
+    "count": 24,
+    "source_class": "SYNTHETIC_OR_SOURCE_CONTRACT_ONLY",
+    "natural_data": false,
+    "effect_evidence": false
+  },
+  "downstream_fences": {
+    "vesta_policy_implementation": "FORBIDDEN",
+    "ha1_implementation": "FORBIDDEN",
+    "hm1_implementation": "FORBIDDEN",
+    "comparative_a_b": "FORBIDDEN",
+    "superiority_claim": "FORBIDDEN",
+    "track_f_ht2_synthetic_integration_authorized_by_this_result": false,
+    "track_f_natural_audit_requestable": false,
+    "ha1_requestable": false,
+    "hm1_requestable": false,
+    "hb_requestable": false,
+    "authority_witness_authorized_by_this_result": false,
+    "u6_capture_authorized_by_this_result": false,
+    "r13_authorized_by_this_result": false,
+    "r30_authorized_by_this_result": false
+  },
+  "git_policy": {
+    "commit": false,
+    "push": false,
+    "pull_request": false
+  }
+}

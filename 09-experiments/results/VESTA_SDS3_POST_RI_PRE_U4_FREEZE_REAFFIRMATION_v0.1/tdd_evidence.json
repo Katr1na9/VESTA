@@ -1,0 +1,1 @@
+{"green":{"returncode":0,"tests":10},"method":"RED_THEN_GREEN","pass":true,"red":{"expected_failure":"FileNotFoundError: vesta_sds3_post_ri_pre_u4_freeze_reaffirmation.py","recorded_before_implementation":true,"returncode":1,"tests":0},"schema_version":"vesta.sds3.pre-u4-reaffirmation.tdd.v0.1"}

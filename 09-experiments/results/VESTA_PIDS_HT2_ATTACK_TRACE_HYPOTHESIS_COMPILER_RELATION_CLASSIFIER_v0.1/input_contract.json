@@ -1,0 +1,1 @@
+{"required_top_level_fields":["batch_id","contract_version","ht1_semantics_manifest_hash","question_registry","authority_registry","visibility_contract","evidence_indexes","raw_slots","raw_hypotheses","requested_operations","input_provenance"],"status":"FROZEN","unknown_field":"REJECT_UNKNOWN_INPUT_FIELD"}

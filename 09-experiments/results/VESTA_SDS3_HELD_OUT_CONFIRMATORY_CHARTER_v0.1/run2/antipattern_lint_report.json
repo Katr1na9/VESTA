@@ -1,0 +1,1 @@
+{"checks":{"authorization_false":true,"channel_applicable_not_card_shrink":true,"diagnostic_not_confirmatory":true,"fixture_pass_not_natural_effect":true,"natural_execution_false":true,"pair_shrink_not_card_shrink":true,"unique_candidate_not_certified_stop":true},"n_checks":7,"n_pass":7,"pass":true,"schema_version":"vesta.sds3.antipattern-lint.v0.1"}

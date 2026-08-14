@@ -1,0 +1,1 @@
+{"further_route_object_census_deferred_to_u2":true,"rule":"STOP_AFTER_FIRST_ROUTE_FEASIBLE_OR_AFTER_ALL_CLASSES_ROUTE_INFEASIBLE_WITH_FULL_CENSUS; NEVER_CONTINUE_CONDITIONED_ON_EXPECTED_SDS_SUCCESS","schema_version":"vesta.sds3.u1-acquisition-stop-rule.v0.1","search_conditioned_on_expected_sds_success":false,"stopped_after_first_feasible_route":true}

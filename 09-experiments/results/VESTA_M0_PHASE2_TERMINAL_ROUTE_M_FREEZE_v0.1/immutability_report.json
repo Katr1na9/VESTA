@@ -1,0 +1,13 @@
+{
+  "schema_version": "vesta.m0.immutability-report.v0.1",
+  "baseline": "27 entry pins reverified before M.0 writes",
+  "after_freeze": "27 entry pins reverified after M.0 core-object and replay creation",
+  "pin_count": 27,
+  "pre_write_match_count": 27,
+  "post_write_match_count": 27,
+  "mismatch_count": 0,
+  "x3_direct_pins_unchanged": true,
+  "x2_x1_e4_e2_science_contract_unchanged": true,
+  "phase1_through_x3_immutable": true,
+  "status": "PASS"
+}

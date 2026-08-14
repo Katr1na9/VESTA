@@ -1,0 +1,1 @@
+{"comparison_outcome_fields":0,"gt_accessing_arm":"A5_EVALUATOR_ONLY","leakage":0,"public_arms_checked":["A0","A1","A2","A3","A4","M0","M1","M2","M3"],"public_gt_access":false,"schema_version":"vesta.e1.public-surface-audit.v0.1","status":"PASS","superiority_claims":0}

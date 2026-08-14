@@ -1,0 +1,1 @@
+{"green_expected_after_finalize":true,"red":{"command":"python -m unittest 09-experiments/tests/test_vesta_e2_comparative_execution.py","result":"FAILED failures=1 errors=9 before G0 manifest and sealed outputs existed"},"schema_version":"vesta.e2.tdd-evidence.v0.1"}

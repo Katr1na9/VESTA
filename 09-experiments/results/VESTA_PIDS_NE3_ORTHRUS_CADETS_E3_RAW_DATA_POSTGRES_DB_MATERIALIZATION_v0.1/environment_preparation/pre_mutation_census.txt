@@ -1,0 +1,6 @@
+2026-08-11T10:15:09+08:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832  48070668288 978038153216   5% /
+C:\            1023036878848 491913117696 531123761152  49% /mnt/c
+52274132	/var/lib/postgresql
+e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543

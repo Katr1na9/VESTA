@@ -1,0 +1,14 @@
+{
+  "schema_version": "vesta.m0.validation-report.v0.1",
+  "json_parse": "PASS",
+  "required_core_objects": "5/5 PRESENT",
+  "entry_pins": "27/27 MATCH",
+  "dual_replay": "MATCH",
+  "lint": "PASS",
+  "immutability": "PASS",
+  "parallel_fence": "PASS",
+  "a3_a4_runs_executed": false,
+  "new_masks_created": false,
+  "git_publish": false,
+  "status": "PASS"
+}

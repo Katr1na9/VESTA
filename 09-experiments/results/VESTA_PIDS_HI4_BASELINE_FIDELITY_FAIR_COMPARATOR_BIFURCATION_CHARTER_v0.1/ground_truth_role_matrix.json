@@ -1,0 +1,1 @@
+{"rows":[{"official":true,"role":"RECONSTRUCTION_VISIBLE_AS_OFFICIAL","system_id":"ORTHRUS-NATIVE-FIDELITY"},{"official":false,"role":"EVALUATOR_ONLY_AFTER_NATIVE_AND_SHARED_OUTPUT_SEAL","system_id":"ORTHRUS-DERIVED-GT-BLIND-COMPARATOR"},{"official":false,"role":"EVALUATOR_ONLY_AFTER_OUTPUT_SEAL","system_id":"VESTA"}]}

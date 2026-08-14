@@ -1,0 +1,18 @@
+{
+  "cloud_dump_sync_authorized": false,
+  "known_weak_default_password": "postgres",
+  "listen_addresses": "localhost",
+  "nonlocal_listener_count": 0,
+  "observed_listener": "127.0.0.1:5432",
+  "pg_hba_host_ranges": [
+    "127.0.0.1/32",
+    "::1/128"
+  ],
+  "port": 5432,
+  "production_hardening_claimed": false,
+  "public_exposure": false,
+  "schema_version": "vesta-pids-ne3-security-exposure-fence-v0.1",
+  "scope": "local WSL research target only",
+  "status": "PASS",
+  "weak_password_disclosed": true
+}

@@ -1,0 +1,226 @@
+{
+  "files": [
+    {
+      "bytes": 570,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/authorized_regression_report.json",
+      "sha256": "6a9c88a988c23f048260c9345c4780f02f30187644e2140a75db6b33c427157e"
+    },
+    {
+      "bytes": 880,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/cadets_e3_database_population_report.json",
+      "sha256": "b5090744ba15a96d249619e37ff275830a3056ca1f2b9ab76bd71f37643d61f3"
+    },
+    {
+      "bytes": 1236,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/crlf_execution_compatibility_erratum.json",
+      "sha256": "3f3ccd9f35366486a0d246e3db071c473a6eee7f3b3ae26749a4a26646be4cf6"
+    },
+    {
+      "bytes": 257,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/data_bind_report.json",
+      "sha256": "c8e7db1aa4d38ccee358863795a15cf1c0913ae61aa20d2a3bdd0c01257d7963"
+    },
+    {
+      "bytes": 805,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/disk_usage_before_after.json",
+      "sha256": "03bd09b7eb607375cdc2ddd40c0ce9490190d2e2253548afda71420c680fad1c"
+    },
+    {
+      "bytes": 3872,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/entry_pin_validation.json",
+      "sha256": "451ebf85361d128ed428d506a3700b18baa5886a747c7c2febd7923a4bbfa787"
+    },
+    {
+      "bytes": 97,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/database_table_counts.tsv",
+      "sha256": "75175f6700a62b8b4c2310d11fdff1715fa53db43e0e02b63fbe9eadbabe1897"
+    },
+    {
+      "bytes": 65,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/frozen_plan_sha256.txt",
+      "sha256": "b235dee134ee9570e52d93938d08d8d1136f9f3ed467465d92414ececbb524ed"
+    },
+    {
+      "bytes": 367,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/hostname_persistence_pre_restart.txt",
+      "sha256": "dba3d1a08ea5e749c86b56904a53c002f941ea2533fd43efe2b31a0fd730c9ae"
+    },
+    {
+      "bytes": 541,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/launcher.json",
+      "sha256": "d652cf97591e342b2934b7cc55e74c242d79cbf8eaba9fa7bda6ff561d945b1f"
+    },
+    {
+      "bytes": 203,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume.stderr.log",
+      "sha256": "2c6ef7b8dbf23308db2da5892f398bddd84e8d8ea6d5eb6877c57968376d68ba"
+    },
+    {
+      "bytes": 821,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume.stdout.log",
+      "sha256": "e7aff0b2c2bce3033d740d1d1fd7c9c42e8f504dfc1ce0db0f83ba22d42afd4e"
+    },
+    {
+      "bytes": 342,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume2.stderr.log",
+      "sha256": "0571d3fc7aaa30a2fa5c02325ddc74cc4fd61af4f465045f77fa966e679531b7"
+    },
+    {
+      "bytes": 916,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume2.stdout.log",
+      "sha256": "d8523b0ac089356a8cf6c03a310fb66a69e0163472d4c5293ea6e7476080d80b"
+    },
+    {
+      "bytes": 3683,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume3.stderr.log",
+      "sha256": "1e458534452d3714e6b27872e3e2a3f70babfdacc5a3786b0e140610b56accd5"
+    },
+    {
+      "bytes": 1451,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.resume3.stdout.log",
+      "sha256": "7adaab25266206e0b3451110fdae88ff5f9a45c084931ba7a83d0880d306cb35"
+    },
+    {
+      "bytes": 203,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.stderr.log",
+      "sha256": "be9d7ac242940f3a6d99b2b11043c7423d49814f71ca4db81547a07e4dc42dc9"
+    },
+    {
+      "bytes": 821,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/materialization.stdout.log",
+      "sha256": "ac5ad684c1db495e79505423b32be221d554a9de6016af3fa0cdf281991322b0"
+    },
+    {
+      "bytes": 353,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/post_materialization_census.txt",
+      "sha256": "fa8478eed8129789598a60dd8481a7cffc4438bf1a61546a59df66d22bdf12b1"
+    },
+    {
+      "bytes": 148,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/post_source_manifest_verification.json",
+      "sha256": "9c1e3725753b4fe472d9d8b2e998697865b35cd7199342a19c9afda50aaa59a2"
+    },
+    {
+      "bytes": 25,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/postgres_host_resolution.txt",
+      "sha256": "e49cbe94344fa8c8f6e19ed22dd882aac8280e7f9acd7956383ceaa2b9fd2e85"
+    },
+    {
+      "bytes": 698,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/postgres_security_surface.txt",
+      "sha256": "48d0fafb036b20e4df91491c80f0ea0d922e108925ea636baca1ca6c20841431"
+    },
+    {
+      "bytes": 296,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/pre_mutation_census.txt",
+      "sha256": "27295873a284411bfedf968d5801f3409a52030ee8adf1383614daaab6b84fb1"
+    },
+    {
+      "bytes": 148,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/pre_source_manifest_verification.json",
+      "sha256": "9c1e3725753b4fe472d9d8b2e998697865b35cd7199342a19c9afda50aaa59a2"
+    },
+    {
+      "bytes": 418,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/raw_member_census.tsv",
+      "sha256": "71aa1d341810177f777ae1ccc6b53aa3a652340ca002c593d5b587dff14043fd"
+    },
+    {
+      "bytes": 42,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/raw_root_du_bytes.txt",
+      "sha256": "34be1f7adf0e32af61074622371f8bbb6ea776ed1de79e4ce1abc0e173c89a2c"
+    },
+    {
+      "bytes": 601,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/resume2_launcher.json",
+      "sha256": "2c8bb282eec15c8ab71a9c183f850faf2f90d746fb87c0f33f13b7b0a46acd7d"
+    },
+    {
+      "bytes": 622,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/resume3_launcher.json",
+      "sha256": "a173e04aa1e027c4eab85f02b25cbee20319bb8dc6037b749ee2780d1966faf5"
+    },
+    {
+      "bytes": 615,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/environment_preparation/resume_launcher.json",
+      "sha256": "39ad91e947d682a667d0916c06c36e8d64946bd5a43e04c6a7260286c0249a1a"
+    },
+    {
+      "bytes": 1166,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/hostname_persistence_erratum.json",
+      "sha256": "c2d7ce8c6b1561203b8486b14af2b076d2faafb84df05825d2f5857797bbbdfb"
+    },
+    {
+      "bytes": 821,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/hosts_mutation_report.json",
+      "sha256": "b75b1c0cc48efb23005cd9e4d7c4b38c1e0fac99b729fef05e1deb0a4ef537d5"
+    },
+    {
+      "bytes": 3706,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/independent_verifier_report.json",
+      "sha256": "8b3debd8f2cc65248304a05fdd499b52d91f4ff35aad22645fba87249e2f0c8d"
+    },
+    {
+      "bytes": 4414,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/materialization_plan.json",
+      "sha256": "8abeb6f19e0baf338923c996e109872cef873862027fd45b94abc9ffd4bbbedd"
+    },
+    {
+      "bytes": 372,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/ne2_r2_vs_ingest_readiness_separation.json",
+      "sha256": "e3a82cef36472ba0cc373263d9cb61074205ba7559e7ba6b7d0834d8f755323b"
+    },
+    {
+      "bytes": 393,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/nv2_r1_non_interference_report.json",
+      "sha256": "287b3ff6710c70eadbf03c24d54a158cf30112ae97712ae2b9aca5c40d53324d"
+    },
+    {
+      "bytes": 441,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/orthrus_source_immutability_attestation.json",
+      "sha256": "ec95442976b4e78cc0e1a7e9044529409d06738e64f49650bfebb989d130ace8"
+    },
+    {
+      "bytes": 422,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/postgres_service_and_credential_report.json",
+      "sha256": "faf5ee41e2fdb584f9d2759272d0c1c49b818dbd277f8cafdfba5bfadfb9a0bb"
+    },
+    {
+      "bytes": 889,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/raw_extraction_report.json",
+      "sha256": "46b7812cae07ab6f44c360f0e15a369a111a7d188c33363c370def7288948e21"
+    },
+    {
+      "bytes": 530,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/security_exposure_fence.json",
+      "sha256": "fcf0d41bec9c80692d561f297cd424d392b0362f8846d42b0e6e128dc2d551f7"
+    },
+    {
+      "bytes": 1772,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/stage_gate_report.json",
+      "sha256": "861976f177b505b787df969496f81988291b1e11398c857ece501d646aeb375b"
+    },
+    {
+      "bytes": 396,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/test_report.json",
+      "sha256": "c5f185b590318c927b0d0be943d09f0310d2dbc30958246f4027eedbd4d91c7d"
+    },
+    {
+      "bytes": 953,
+      "path": "09-experiments/results/VESTA_PIDS_NE3_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZATION_v0.1/vesta_pids_ne3_gate_decision.json",
+      "sha256": "0f7d2cac6eebae08be1275ba16726b0a0d4b0d26020542c131720ebcbb5996f3"
+    },
+    {
+      "bytes": 953,
+      "path": "09-experiments/governance/gate2-vesta-pids-ne3-orthrus-cadets-e3-materialization-v0.1.json",
+      "sha256": "0f7d2cac6eebae08be1275ba16726b0a0d4b0d26020542c131720ebcbb5996f3"
+    },
+    {
+      "bytes": 3072,
+      "path": "08-writing/vesta-pids-ne3-orthrus-cadets-e3-materialization-review-packet-v0.1-20260811.md",
+      "sha256": "83d6e6dd48e5d51af837846c344a29b98310f26f0e93c9616beb558c5a793ff3"
+    }
+  ],
+  "n_files": 44,
+  "schema_version": "vesta-pids-ne3-sha256-inventory-v0.1"
+}

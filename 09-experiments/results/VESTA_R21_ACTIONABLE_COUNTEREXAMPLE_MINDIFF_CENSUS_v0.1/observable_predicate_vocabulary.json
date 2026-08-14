@@ -1,0 +1,30 @@
+{
+  "schema_version": "vesta.r21.observable-predicate-vocabulary.v0.1",
+  "vocabulary_id": "VESTA-R21-OBSERVABLES-v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "predicates": [
+    {"predicate_id":"Q.ANCHOR_EVENT_UUID","card_type":"QUERY","public_field_basis":["anchor_event_uuid","event_uuid"]},
+    {"predicate_id":"Q.DIRECT_EVENT_UUID_SET","card_type":"QUERY","public_field_basis":["event_uuid","source_entity_uuid","destination_entity_uuid"]},
+    {"predicate_id":"Q.EVENT_FAMILY_SET","card_type":"QUERY","public_field_basis":["event_type"]},
+    {"predicate_id":"Q.TIME_INTERVAL","card_type":"QUERY","public_field_basis":["time_start_nanos","time_end_nanos","timestamp_nanos"]},
+    {"predicate_id":"Q.SEED_TERMINAL_BINDING","card_type":"QUERY","public_field_basis":["seed_entity_uuid","terminal_entity_uuid","source_entity_uuid","destination_entity_uuid"]},
+    {"predicate_id":"Q.NEIGHBOR_EVENT_UUID_SET","card_type":"QUERY","public_field_basis":["event_uuid","source_entity_uuid","destination_entity_uuid"]},
+    {"predicate_id":"Q.DEPENDENCY_RELATION","card_type":"QUERY","public_field_basis":["direction","max_depth","source_entity_uuid","destination_entity_uuid"]},
+    {"predicate_id":"Q.VIA_MEDIATOR_SET","card_type":"QUERY","public_field_basis":["source_entity_uuid","destination_entity_uuid","event_uuid"]},
+    {"predicate_id":"Q.PARSE_LAYER_MEMBERSHIP","card_type":"QUERY","public_field_basis":["event_uuid","corpus_sha256"]},
+    {"predicate_id":"Q.ALIAS_CLASS","card_type":"QUERY","public_field_basis":["mapping_class","raw_entity_uuid","sidecar_entity_uuid"]},
+    {"predicate_id":"Q.RETENTION_SHARD_MEMBERSHIP","card_type":"QUERY","public_field_basis":["registered_shard_id"]},
+    {"predicate_id":"C.REQUIRED_CLAIM_ID_SET","card_type":"COMPONENT","public_field_basis":["node_id","required_claim_ids"]},
+    {"predicate_id":"C.STAGE","card_type":"COMPONENT","public_field_basis":["node_id","stage"]},
+    {"predicate_id":"C.CLAIM_TYPE_SET","card_type":"COMPONENT","public_field_basis":["claim_id","claim_type"]},
+    {"predicate_id":"C.SOURCE_TYPE_SET","card_type":"COMPONENT","public_field_basis":["claim_id","source_type"]},
+    {"predicate_id":"C.SOURCE_POINTER_SET","card_type":"COMPONENT","public_field_basis":["artifact_id","record_id"]},
+    {"predicate_id":"C.SUBJECT_BINDING_SET","card_type":"COMPONENT","public_field_basis":["subject.entity_type","subject.value"]},
+    {"predicate_id":"C.OBJECT_BINDING_SET","card_type":"COMPONENT","public_field_basis":["object.entity_type","object.value"]},
+    {"predicate_id":"C.DEPENDENCY_RELATION","card_type":"COMPONENT","public_field_basis":["cti_edges.source","cti_edges.target"]},
+    {"predicate_id":"C.RETENTION_SHARD_MEMBERSHIP","card_type":"COMPONENT","public_field_basis":["registered_shard_id"]}
+  ],
+  "forbidden_semantic_inputs": ["evaluator label", "attack class label", "maliciousness label", "benignness label"],
+  "absence_semantics": "open unless the accessed frozen source explicitly supplies scope-matched completeness authority"
+}

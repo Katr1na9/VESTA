@@ -1,0 +1,1 @@
+{"green":"61 scoped tests passed","red":"FileNotFoundError: vesta_r43_selective_revocation_adversarial.py","red_command":"python -m unittest 09-experiments/tests/test_vesta_r43_selective_revocation_adversarial.py","red_then_green":true}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "vesta.pids.hi4f.fx1.r1.governance.v0.1",
+  "work_order": "vesta-pids-hi4f-fx1-r1-j02-j20-synthetic-fixture-materialization-retry-v0.1",
+  "system_name": "VESTA",
+  "authorized_for_this_work_order_only": true,
+  "freeze_date": "2026-08-07",
+  "governance_precedes_first_recipe": true,
+  "governance_precedes_first_materialized_input": true,
+  "governance_precedes_first_action_contract": true,
+  "entry_pin_status_at_freeze": "MATCH",
+  "entry_pin_interpretation": {
+    "a1_authority_bundle_manifest_internal_digest": "2a82582c02e76d7a756e2e43a9039add63a862010939908bec735386fee2da3b",
+    "a1_authority_bundle_manifest_file_sha256": "d24101b015c846a55eb155f2d1abb785478c8ea3294f85d06a82c481ab3fbe5e",
+    "a1_sha_inventory_sha256": "377a016fd15b014abcb8e6be93d9fb353e703a2fd3bd242bfd814edd12dc5764",
+    "interpretation": "The work-order bundle-manifest pin is the frozen internal bundle digest; the manifest file byte hash is independently pinned by the 62-entry A1 inventory."
+  },
+  "immutable_state": {
+    "HISTORICAL_HI4F_T_IMMUTABLE": true,
+    "HISTORICAL_HI4F_T_R1_IMMUTABLE": true,
+    "HISTORICAL_FX1_IMMUTABLE": true,
+    "FX1_A1_AUTHORITY_IMMUTABLE": true,
+    "HISTORICAL_FIXTURE_CONTRACTS_IMMUTABLE": true,
+    "HISTORICAL_EXPECTED_REGISTRY_IMMUTABLE": true,
+    "J01_IMMUTABLE": true,
+    "TRACK_F_STACK_IMMUTABLE": true,
+    "C1_STACK_IMMUTABLE": true,
+    "HT2_STACK_IMMUTABLE": true,
+    "HT1_SEMANTICS_IMMUTABLE": true
+  },
+  "authority_scope": {
+    "A1_MAY_APPLY_ONLY_TO_J16_J17_ACTION_STAGE_GAPS": true,
+    "A1_AUTHORITY_CLASS": "OWNER_POST_HOC_CLARIFICATION_FOR_FUTURE_EXECUTION_ONLY",
+    "A1_RETROACTIVE_HISTORY_REWRITE": "FORBIDDEN",
+    "J16_ACTION_STAGE": "HT2_BOUNDARY_PRE_INVOCATION",
+    "J16_ACTION_TARGET": "$.requested_operations",
+    "J16_ACTION": "append COMPILE_ATTACK_PATHS",
+    "J17_INJECTION_STAGE": "HT2_BOUNDARY_PRE_INVOCATION",
+    "J17_INJECTION_TARGET": "$.fx1_unknown_boundary_field",
+    "J17_INJECTION_VALUE": "SYNTHETIC_UNKNOWN_FIELD_SENTINEL_v1"
+  },
+  "materialization_fences": {
+    "RESULT_CONDITIONED_MATERIALIZATION": "FORBIDDEN",
+    "RUNTIME_CONDITIONED_MATERIALIZATION": "FORBIDDEN",
+    "PASS_CONDITIONED_RECIPE_CHANGE": "FORBIDDEN",
+    "PARTIAL_SUCCESS_BUNDLE_FREEZE": "FORBIDDEN",
+    "FAVORABLE_SUBSET_MATERIALIZATION": "FORBIDDEN",
+    "EXPECTED_RESULT_REWRITE": "FORBIDDEN",
+    "EXPECTED_RESULT_RUNTIME_LEAKAGE": "FORBIDDEN",
+    "RECIPE_BEFORE_INPUT_REQUIRED": true,
+    "RECIPE_POST_GENERATION_MUTATION": "FORBIDDEN",
+    "GUESSED_MATERIALIZATION_CRITICAL_FIELD": "FORBIDDEN",
+    "J16_J17_ACTION_EMBEDDED_IN_RAW_INPUT": "FORBIDDEN",
+    "J18_MUTATION_EMBEDDED_IN_RAW_INPUT": "FORBIDDEN",
+    "J19_NONPERMUTATION_SEMANTIC_DIFFERENCE": "FORBIDDEN",
+    "J20_UNREGISTERED_CATEGORY": "FORBIDDEN"
+  },
+  "execution_fences": {
+    "TRACK_F_RUNTIME_EXECUTION": "FORBIDDEN",
+    "C1_LIVE_ALIGNMENT_EXECUTION": "FORBIDDEN",
+    "HT2_INTEGRATION_RUNTIME_EXECUTION": "FORBIDDEN",
+    "F7_SUCCESS_SEAL": "FORBIDDEN",
+    "F8_EXECUTION": "FORBIDDEN",
+    "TRACK_N_RUNTIME": "FORBIDDEN",
+    "OFFICIAL_ORTHRUS_RUNTIME": "FORBIDDEN"
+  },
+  "data_fences": {
+    "NATURAL_DATA_ACCESS": "FORBIDDEN",
+    "CADETS_E3_ACCESS": "FORBIDDEN",
+    "GROUND_TRUTH_ACCESS": "FORBIDDEN",
+    "U5_ACCESS": "FORBIDDEN",
+    "NETWORK_ACCESS": "FORBIDDEN",
+    "NEW_DEPENDENCY_INSTALLATION": "FORBIDDEN"
+  },
+  "claim_fences": {
+    "VESTA_POLICY_IMPLEMENTATION": "FORBIDDEN",
+    "HA1_IMPLEMENTATION": "FORBIDDEN",
+    "HM1_IMPLEMENTATION": "FORBIDDEN",
+    "HB_EXECUTION": "FORBIDDEN",
+    "FAIR_A_B": "FORBIDDEN",
+    "SUPERIORITY_CLAIM": "FORBIDDEN",
+    "HI4F_T_R2_AUTO_AUTHORIZATION": "FORBIDDEN",
+    "NATURAL_READINESS_CLAIM": "FORBIDDEN"
+  },
+  "implementation_constraints": {
+    "language": "Python",
+    "dependencies": "STANDARD_LIBRARY_ONLY",
+    "canonical_serialization": "UTF8_SORTED_KEYS_COMPACT_JSON_FINAL_LF",
+    "dual_materialization_runs": 2,
+    "independent_verifier_must_not_import_materializer": true,
+    "NO_STAGE_COMMIT_PUSH_PR": true
+  },
+  "success_gate": "PASS_J02_J20_EXECUTABLE_SYNTHETIC_FIXTURES_FROZEN_READY_FOR_HI4F_T_R2_REQUEST",
+  "success_effect": {
+    "HI4F_T_R2_REQUESTABLE": true,
+    "HI4F_T_R2_AUTHORIZED_BY_THIS_RESULT": false,
+    "TRACK_F_NATURAL_INPUT_READINESS_REQUESTABLE": false,
+    "TRACK_F_NATURAL_AUDIT_REQUESTABLE": false,
+    "HA1_REQUESTABLE": false,
+    "HM1_REQUESTABLE": false,
+    "HB_REQUESTABLE": false
+  }
+}

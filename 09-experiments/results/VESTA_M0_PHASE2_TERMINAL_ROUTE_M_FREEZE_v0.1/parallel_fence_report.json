@@ -1,0 +1,16 @@
+{
+  "schema_version": "vesta.m0.parallel-fence-report.v0.1",
+  "route": "M",
+  "allowed_write_roots": [
+    "09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/",
+    "09-experiments/governance/gate2-vesta-m0-phase2-terminal-route-m-freeze-v0.1.json",
+    "08-writing/vesta-m0-phase2-terminal-route-m-freeze-review-packet-v0.1-20260803.md"
+  ],
+  "p31_results_consumed": false,
+  "x4_results_consumed": false,
+  "p31_or_x4_waited_on": false,
+  "cross_route_write_detected": false,
+  "x3_case_b_rewritten": false,
+  "x3_artifact_modified": false,
+  "status": "PASS"
+}

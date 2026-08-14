@@ -1,0 +1,1 @@
+{"checks":{"no_batch_as_rivalry":true,"no_candidate_drop":true,"no_cs2_reason_to_witness_design":true,"no_mutex_for_shrink":true,"no_pre_semantics_authority":true,"no_silent_defaults":true,"no_u4_es_effect_reuse":true,"no_u4_relabel":true},"schema_version":"vesta.sds3.es1.antipattern-lint.v0.1","status":"PASS"}

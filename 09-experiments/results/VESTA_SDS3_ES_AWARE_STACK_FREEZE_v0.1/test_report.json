@@ -1,0 +1,1 @@
+{"pass":true,"returncode":0,"schema_version":"vesta.sds3.es-aware.test-report.v0.1","status":"PASS","stderr":".............\n----------------------------------------------------------------------\nRan 13 tests in 0.144s\n\nOK\n","stdout":"","suite":"09-experiments/tests/test_vesta_sds3_es_aware_stack_freeze.py","tests":13}

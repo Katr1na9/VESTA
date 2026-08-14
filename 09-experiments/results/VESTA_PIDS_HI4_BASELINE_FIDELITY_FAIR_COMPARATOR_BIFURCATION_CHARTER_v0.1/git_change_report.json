@@ -1,0 +1,33 @@
+{
+  "schema_version": "vesta.pids.hi4.git-change.v0.1",
+  "status": "PASS",
+  "git_status_before": {
+    "state": "DIRTY_PREEXISTING",
+    "status_lines": 635,
+    "tracked_modified_outside_hi4": [
+      "02-literature-notes/2024-Cheng-KAIROS.md",
+      "02-literature-notes/README.md"
+    ]
+  },
+  "git_status_after": {
+    "state": "DIRTY_PREEXISTING_PLUS_HI4_UNTRACKED",
+    "status_lines": 643,
+    "new_hi4_status_lines": 8
+  },
+  "files_created": [
+    "08-writing/vesta-pids-hi4-baseline-fidelity-fair-comparator-bifurcation-charter-review-packet-v0.1-20260806.md",
+    "09-experiments/governance/gate2-vesta-pids-hi4-baseline-fidelity-fair-comparator-bifurcation-charter-v0.1.json",
+    "09-experiments/results/VESTA_PIDS_HI4_BASELINE_FIDELITY_FAIR_COMPARATOR_BIFURCATION_CHARTER_v0.1/",
+    "09-experiments/scripts/vesta_pids_hi4_baseline_comparator_bifurcation_charter_compiler.py",
+    "09-experiments/scripts/vesta_pids_hi4_independent_verifier.py",
+    "09-experiments/scripts/vesta_pids_hi4_sha_sealer.py",
+    "09-experiments/scripts/vesta_pids_hi4_validation_finalizer.py",
+    "09-experiments/tests/test_vesta_pids_hi4_baseline_comparator_bifurcation_charter.py"
+  ],
+  "files_modified": [],
+  "external_checkout_status": "UNCHANGED_READ_ONLY",
+  "sealed_upstream_package_status": "UNCHANGED_ALL_ENTRY_MANIFESTS_MATCH",
+  "commit_performed": false,
+  "push_performed": false,
+  "pull_request_performed": false
+}

@@ -1,0 +1,1 @@
+{"candidate_discovery":false,"graph_search":false,"official_orthrus":false,"operations":["existence_lookup","explicit_alias_resolution","identity_type_lookup","timestamp_lookup","edge_event_type_lookup","declared_adjacency_lookup"],"schema_version":"vesta.pids.hi4f.v0.1","status":"FROZEN","system_id":"ORTHRUS-DERIVED-GT-BLIND-COMPARATOR"}

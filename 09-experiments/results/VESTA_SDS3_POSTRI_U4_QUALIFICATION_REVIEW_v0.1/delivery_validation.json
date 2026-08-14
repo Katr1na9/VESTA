@@ -1,0 +1,1 @@
+{"antipattern_lint":"PASS","entry_pins":"32/32 MATCH","harness":"12/12 PASS","independent_auditor":"MATCH 33/33","manifest_excludes_itself":true,"rematerialization_performed":false,"replay":"MATCH","schema_version":"vesta.sds3.postri-qr.delivery-validation.v0.1","sha256_manifest_mismatch_count":0,"status":"PASS","tests":"82 passed"}

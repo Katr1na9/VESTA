@@ -1,0 +1,1 @@
+{"C3_EFFECT":"FORBIDDEN_NO_EFFECT","EVALUABLE_CHANNELS":["C1","C2","C4"],"NO_FIFTH_CHANNEL":true,"PRIMARY_ENDPOINT":"CARD_SHRINK","channel_priority":["C2","C1","C4","C3_NO_EFFECT"],"schema_version":"vesta.sds3.post-ri.confirmatory-policy.v0.1","sds2_semantics":"SDS2-SEMANTICS-1.0.0-UNCHANGED"}

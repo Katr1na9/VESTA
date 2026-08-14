@@ -1,0 +1,1 @@
+{"bindings":4,"candidates":11,"event_family_counts":{"capture_summary":1,"open":4,"os.listdir":1,"os.remove":1,"os.rename":1,"shutil.copyfile":1,"subprocess.Popen":2},"input_events":11,"schema_version":"vesta.sds3.q2.materialization-histogram.v0.1","scope_evidence_artifacts":4}

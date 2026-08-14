@@ -1,0 +1,1 @@
+{"deterministic":true,"excluded_fields":["evaluation_metric","generator_system_ranking","ground_truth","hypothesis_outcome","model_score","reviewer_preference"],"included_fields":["question_type","scope_id","evidence_graph_id","focal_object","time_scope","boundary_scope","answer_role","visibility_contract_id"],"slot_key_algorithm":"SHA256_CANONICAL_JSON","status":"FROZEN"}

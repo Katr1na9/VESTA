@@ -1,0 +1,1 @@
+{"N_INCOMPLETE_RECORDS_AUDITED":4,"co_tenability_or_independence_inferred":false,"pass":true,"promoted_rows":0,"reason_code_counts":{"MISSING_REQUIRED_FIELD":4},"rows_compliant":[true,true,true,true],"schema_version":"vesta.sds3.u5-nca.incompleteness-obedience.v0.1","silent_defaults_rows":0,"status_counts":{"INCOMPLETE_FAIL_CLOSED":4}}

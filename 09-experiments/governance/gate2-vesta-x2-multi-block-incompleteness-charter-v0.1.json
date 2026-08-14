@@ -1,0 +1,89 @@
+{
+  "schema_version": "vesta.x2.multi-block-incompleteness-charter.v0.1",
+  "work_order": "vesta-x2-multi-block-incompleteness-charter-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "charter_only": true,
+  "benchmark_label": "controlled evidence-incompleteness benchmark",
+  "public_narrative_freeze": "X.2 freezes a controlled multi-block incompleteness evaluation design. It does not run arms, does not measure unsafe pruning, and does not authorize safety superiority. E.4 TRQ3 NOT_SUPPORTED remains unchanged.",
+  "hard_boundaries": {
+    "RESULTS_OBSERVED_BEFORE_FREEZE": false,
+    "FORMAL_COMPARATIVE_RUNS_EXECUTED": false,
+    "DECISION_CONSEQUENCE_RUNS_EXECUTED": false,
+    "X3_EXECUTION_AUTHORIZED": "false_until_this_accept_plus_registered_execution_WO",
+    "SAFER_EXCLUSION_CLAIMED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "PHASE1_REWRITE": false,
+    "X1_REWRITE": false,
+    "POOL_PRIMARY_WITH_SECONDARY": false,
+    "POOL_QUERY_AS_BLOCK": false,
+    "WITFOO_POPULATION_INFERENCE": false,
+    "ALL_SEVEN_MASKS_ND_VALIDATED": false,
+    "C3_PLANNER_LEARNING": "NOT_AUTHORIZED",
+    "OBJECT_LEVEL_FALSE_COMPARABLE": "OUT_OF_SCOPE",
+    "NATURAL_LOG_SUPERIORITY_CLAIM": "FORBIDDEN"
+  },
+  "strata": {
+    "PRIMARY_STRATUM": [
+      "C04-darpa-e3-fivedirections",
+      "C06-darpa-e3-cadets-0412",
+      "C07-darpa-e5-theia-0515",
+      "C08-darpa-e5-clearscope-0515",
+      "C09-darpa-optc-sysclient0201-0923",
+      "C10-darpa-optc-sysclient0351-0925",
+      "C11-otrf-apt29-day1-scranton-nashua",
+      "C12-witfoo-precinct6-f10c7270"
+    ],
+    "SECONDARY_STRATUM": [
+      "WITFOO-2e4068e0-0b6c-11ed-bc4c-114b5035f7dd",
+      "WITFOO-306f2fc0-0b6c-11ed-bc4c-114b5035f7dd",
+      "WITFOO-3390a1e0-02ef-11ee-800b-d36f3c94df97",
+      "WITFOO-33cf81e0-463d-11ed-9048-e52ef683aaf1"
+    ],
+    "EXCLUDED": ["C05-darpa-e3-cadets"],
+    "PRIMARY_BLOCKS_EVALUABLE_MIN": 3,
+    "PRIMARY_BLOCKS_EVALUABLE_TARGET": 5,
+    "primary_reporting_unit": "block",
+    "cross_stratum_pooling_for_directional_claims": false
+  },
+  "masking_scope": {
+    "PRIMARY_OPERATOR": "M_CRITICAL_EDGE_SYSTEMATIC_DROP",
+    "selection_rule": "lexicographically first registered critical support boundary; standalone GraphML uses the lexicographically first canonical edge",
+    "adaptive_tuning": "FORBIDDEN",
+    "registered_optional_sensitivity_only": [
+      "M_TIME_WINDOW_TRUNCATE",
+      "M_EVENT_FAMILY_DROP",
+      "M_HOST_OR_PARTITION_DROP",
+      "M_RETENTION_BOUNDARY_TRUNCATE",
+      "M_FUSION_IRREVERSIBLE_ID",
+      "M_COVERAGE_MANIFEST_MISMATCH"
+    ],
+    "appendix_only": "M_RANDOM_EDGE_SUBSAMPLE",
+    "ALL_SEVEN_MASKS_ND_VALIDATED": false
+  },
+  "unsat_policy": "S-UNSAT-A",
+  "truth_ceiling": "EVALUATOR_WORLD_EXHAUSTIVE_TRUTH_ONLY",
+  "triviality_gate": {
+    "retention_inflation_workload_bound": 0.25,
+    "retention_inflation_formula": "(retained_A4 - retained_A2) / max(1, size_of_registered_family_F_b)",
+    "bound_scope": "PRIMARY_STRATUM_ONLY",
+    "threshold_frozen_before_results": true,
+    "rule": "unsafe_pruning_A4_lt_A3 AND ((deletion_rate_A4_eq_0 AND retention_inflation_A4_gt_0.25) OR authorized_exclusion_count_A4_eq_0_across_evaluable_cells)"
+  },
+  "entry_pins": [
+    {"pin_id": "X1-PKT", "path": "08-writing/vesta-x1-independent-block-incompleteness-census-review-packet-v0.1-20260803.md", "sha256": "914972922e46a668202165021d0d9f94da818b10ebcba5173ca6f3d59a3f5fed"},
+    {"pin_id": "X1-GOV", "path": "09-experiments/governance/gate2-vesta-x1-independent-block-incompleteness-census-v0.1.json", "sha256": "6c791e9713560c245a20c3a880354c8d2ba4196b415cbe7daa76d629bfe12cee"},
+    {"pin_id": "X1-SUM", "path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/sha256sums.json", "sha256": "34a4be4a56e73bbdd3f639a7a0b2471ea179cc45f412a0bc261dac56ef4399fa"},
+    {"pin_id": "X1-QUAL", "path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/qualifying_block_register.json", "sha256": "fc3f8bf6f54c48b809e9cf41eabf7139deac7916dc9c3461e12fa57caa6cc6f6"},
+    {"pin_id": "X1-MASK", "path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/masking_operator_registry.json", "sha256": "1ad9dafabe21e07688d4f29c6a499ce22bfb153887bc0a5773de6f90d1248f87"},
+    {"pin_id": "X1-ND", "path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/non_degeneracy_probe_report.json", "sha256": "c90f9f774a1aa7db6c7cf1363bc0253e8a10dd957a53e084cd8db6f457f2e7ec"},
+    {"pin_id": "X1-GATE", "path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/x1_gate_decision.json", "sha256": "2e3159db4927d87f3e9e7c5804edfecd7a3ec394fa907dc43e54762914a9a329"},
+    {"pin_id": "E4X-PKT", "path": "08-writing/vesta-e4-truth-grounded-execution-review-packet-v0.1-20260803.md", "sha256": "a2c7cbd3598896e6c99ebecaee43069bf63c6450ffe3fc5526e5c92d4594c3b3"},
+    {"pin_id": "E4X-GOV", "path": "09-experiments/governance/gate2-vesta-e4-truth-grounded-execution-v0.1.json", "sha256": "22d8c2b3721d8ddc56c87f4fddf83a2fc3c6febfff04a44b43848bc78e09758b"},
+    {"pin_id": "E4X-ADJ", "path": "09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/trq_machine_adjudication.json", "sha256": "c93a587d2a3fdd206c9c73119bc6ae2f529e140b3b8830b1a697a8dda8a0cace"},
+    {"pin_id": "E2-PKT", "path": "08-writing/vesta-e2-comparative-execution-review-packet-v0.1-20260803.md", "sha256": "f3785d9d6c67bee6da75c12f6c167ceb55564cce9a691fac46ddb1e390707d85"},
+    {"pin_id": "E2-SUM", "path": "09-experiments/results/VESTA_E2_COMPARATIVE_EXECUTION_v0.1/sha256sums.json", "sha256": "401b7dba818bde572adaddbaadd61a817cfb0ead78beff127370dd50ad60192e"},
+    {"pin_id": "SCIENCE-CONTRACT", "path": "08-writing/研究考察报告v0.2.md", "sha256": "6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ],
+  "mask_freeze_receipt_path": "09-experiments/results/VESTA_X1_INDEPENDENT_BLOCK_INCOMPLETENESS_CENSUS_v0.1/masking_registry_freeze_receipt.json"
+}

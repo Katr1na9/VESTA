@@ -1,0 +1,1 @@
+{"declared_only_not_executed":true,"ordered_steps":["seal_raw_bytes","isolation_and_identity_audit","materialize_candidates","enumerate_all_rule_instances","qualification_review","confirmatory_execution_applicability_sat_card_shrink"],"schema_version":"vesta.sds3.post-ri.post-capture-order.v0.1"}

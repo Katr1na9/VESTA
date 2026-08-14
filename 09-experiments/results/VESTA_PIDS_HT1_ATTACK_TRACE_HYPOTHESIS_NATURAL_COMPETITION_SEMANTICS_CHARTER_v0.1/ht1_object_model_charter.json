@@ -1,0 +1,1 @@
+{"objects":["EvidenceGraph","DetectorArtifacts","SelectedSubgraph","InvestigationQuestion","InvestigationSlot","TraceHypothesis","HypothesisSupportWitness","PairwiseHypothesisRelation","NaturalCompetitionSet","GroundTruthEvaluation","ComparisonEligibilityRecord"],"selected_subgraph_supported_hypothesis_count":"ZERO_ONE_OR_MANY","status":"FROZEN"}

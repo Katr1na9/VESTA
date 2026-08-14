@@ -1,0 +1,10 @@
+{
+  "ne2_r2_historical_gate_preserved": true,
+  "ne2_r2_stack_ready": true,
+  "nv2_r1_phase0_environment_reaffirmation_requestable": true,
+  "nv2_r1_runtime_authorized_by_this_result": false,
+  "readiness_layers_equated": false,
+  "schema_version": "vesta-pids-ne3-readiness-separation-v0.1",
+  "status": "PASS",
+  "track_n_orthrus_ingest_surface_ready": true
+}

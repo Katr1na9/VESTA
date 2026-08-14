@@ -1,0 +1,119 @@
+{
+  "schema_version": "vesta.r41.compositional-authority-semantics.v0.1",
+  "work_order": "vesta-r41-compositional-authority-semantics-v0.1",
+  "system_name": "VESTA",
+  "date_frozen": "2026-08-03",
+  "freeze_only": true,
+  "results_observed_before_freeze": false,
+  "r4_implemented": false,
+  "p31_equals_r4": false,
+  "claim_ledger": {
+    "immutable": true,
+    "E4": "NO_FACTUAL_GAIN_VS_A3_ON_FRIENDLY_COMPLETE_WORLD",
+    "X3": "CASE_B_TERMINAL_FOR_M_CRITICAL_EDGE_SYSTEMATIC_DROP",
+    "X4": "WHOLE_CERTIFICATE_REJECT_REVOKE_RESTORE_ON_COMPLETE_SCOPES",
+    "P31": "SELECTIVE_STRUCTURE_FEASIBLE_ON_C04_C06_C11_C12_NOT_R4_IMPLEMENTED",
+    "SUPERIORITY_AUTHORIZED": false
+  },
+  "build_ledger": {
+    "sequence": ["R4.1", "R4.2", "R4.3", "LATER_P3.2_OR_P3.3"],
+    "R1_parallel_allowed": true,
+    "build_success_enters_claim_only_via_new_work_order_and_reviewer_accept": true,
+    "negative_results_do_not_cancel_build_goals": true
+  },
+  "gamma_schema": {
+    "$id": "vesta.r41.gamma-scope.v0.1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "gamma_id",
+      "evidence_partition",
+      "query_and_domain",
+      "completeness_obligation",
+      "witness_schema",
+      "authority_state",
+      "dependent_decisions"
+    ],
+    "properties": {
+      "gamma_id": {"type": "string", "minLength": 1},
+      "evidence_partition": {"type": "object", "required": ["partition_id", "commitment_sha256"]},
+      "query_and_domain": {"type": "object", "required": ["query_id", "finite_domain_commitment_sha256"]},
+      "completeness_obligation": {"type": "object", "required": ["obligation_id", "scope_local"]},
+      "witness_schema": {"type": "object", "required": ["schema_id", "witness_commitment_sha256", "verifier_id"]},
+      "authority_state": {"enum": ["AUTHORIZED", "NONE", "REVOKED"]},
+      "dependent_decisions": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+    }
+  },
+  "authority_mapping": {
+    "codomain": ["AUTHORIZED", "NONE", "REVOKED"],
+    "domain": "REGISTERED_GAMMA_SCOPES",
+    "granularity": "PER_GAMMA_MAPPING",
+    "global_authority_switch": false,
+    "default_for_unverified_scope": "NONE",
+    "authorized_transition": "NONE_TO_AUTHORIZED_ONLY_AFTER_SCOPE_LOCAL_WITNESS_AND_INDEPENDENT_VERIFIER_ACCEPT",
+    "invalidated_transition": "AUTHORIZED_TO_REVOKED_FOR_SAME_GAMMA_ONLY",
+    "cross_scope_inheritance": "FORBIDDEN"
+  },
+  "local_propagation_rules": {
+    "operation": "Invalidate(gamma_i)",
+    "certificate_effect": "REVOKE_ONLY_CERTIFICATES_BOUND_TO_GAMMA_I",
+    "decision_effect": "RESTORE_ONLY_DECISIONS_DEPENDING_ON_GAMMA_I",
+    "unrelated_scope_effect": "PRESERVE_UNRELATED_VALID_GAMMA_J",
+    "global_retain_all_on_any_failure": false,
+    "cross_scope_witness_transfer": false,
+    "witness_splice": false,
+    "partition_mix": false,
+    "dependency_binding_rule": "A_DECISION_MAY_BIND_ONLY_TO_EXPLICIT_GAMMA_IDS_RECORDED_AT_ISSUE_TIME"
+  },
+  "exit_criteria": [
+    {"id": "R4-E1", "definition": "Same archive registers multiple independent gamma_i", "critical": false, "satisfied_in_r41": false},
+    {"id": "R4-E2", "definition": "Each gamma_i has independent witness and verifier judgment", "critical": false, "satisfied_in_r41": false},
+    {"id": "R4-E3", "definition": "Failure of gamma_SAT does not cascade-revoke gamma_UNSAT", "critical": true, "satisfied_in_r41": false},
+    {"id": "R4-E4", "definition": "When gamma_UNSAT is valid, authorized exclusion may still issue", "critical": false, "satisfied_in_r41": false},
+    {"id": "R4-E5", "definition": "Revocation restores only dependents of the failed gamma", "critical": true, "satisfied_in_r41": false},
+    {"id": "R4-E6", "definition": "No any-scope-fail global retain-all degradation", "critical": true, "satisfied_in_r41": false},
+    {"id": "R4-E7", "definition": "No cross-scope witness transfer, splice, or authority leak", "critical": false, "satisfied_in_r41": false}
+  ],
+  "antipattern_registry": [
+    "GLOBAL_SWITCH_DISGUISED_AS_MULTI_LABEL",
+    "SHARED_SINGLE_BC_FOR_ALL_GAMMAS",
+    "CASCADE_REVOKE_ALL_ON_ANY_FAIL",
+    "WITNESS_SPLICE_OR_PARTITION_MIX",
+    "P31_STRUCTURE_CLAIMED_AS_R4_IMPLEMENTATION"
+  ],
+  "hard_boundaries": {
+    "COMPARATIVE_ARMS_EXECUTED": false,
+    "A3_A4_READ_OR_RUN": false,
+    "P32_EXECUTED": false,
+    "EFFECT_METRICS_COMPUTED": false,
+    "EFFECT_CLAIMED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "CRITICAL_EDGE_REOPENED": false,
+    "CLAIM_LEDGER_REWRITTEN": false,
+    "R42_RESULTS_READ": false,
+    "R43_RESULTS_READ": false,
+    "R11_RESULTS_READ": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "entry_pins": [
+    {"pin_id":"X3-PKT","path":"08-writing/vesta-x3-decision-consequence-execution-review-packet-v0.1-20260803.md","sha256":"54b180106e813fe36098d074d88cbd77015f27d6755b16baa91b58659a538911"},
+    {"pin_id":"X3-GOV","path":"09-experiments/governance/gate2-vesta-x3-decision-consequence-execution-v0.1.json","sha256":"c761d14cd59739db5ce8c85377e2e2803ed22a0035f86ff3d8f46dfcdd98a488"},
+    {"pin_id":"X3-SUM","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/sha256sums.json","sha256":"4b981476b7375bd12cb812b22929764608876b15c7f122a4f0c9ce380db0f7f8"},
+    {"pin_id":"X3-CASE-B","path":"09-experiments/results/VESTA_X3_DECISION_CONSEQUENCE_EXECUTION_v0.1/scientific_case_register.json","sha256":"3db213dd99fdfe882f5c12f2cb5bea678fe10b25a331e97d9e41e81a02706507"},
+    {"pin_id":"X4-PKT","path":"08-writing/vesta-x4-adversarial-witness-revocation-review-packet-v0.1-20260803.md","sha256":"ea7f4b229b966bc91d5a69a33a0ffdff784df805b8470fa873e4295b6d3dc524"},
+    {"pin_id":"X4-GOV","path":"09-experiments/governance/gate2-vesta-x4-adversarial-witness-revocation-v0.1.json","sha256":"2185526770744b665fe1847c24db656f31795dc2eaa8c6bd551c4dd9954cad0c"},
+    {"pin_id":"X4-SUM","path":"09-experiments/results/VESTA_X4_ADVERSARIAL_WITNESS_REVOCATION_v0.1/sha256sums.json","sha256":"6b415ab51181b91f43ba76ac38153398bceb9a8f7b9f03ddca0ed52995ec4ba8"},
+    {"pin_id":"P31-PKT","path":"08-writing/vesta-p31-selective-completeness-census-review-packet-v0.1-20260803.md","sha256":"e839a4991c9aa5a3eb99274e28d87c6e35c3c80e5e266e0106968c6c191da287"},
+    {"pin_id":"P31-GOV","path":"09-experiments/governance/gate2-vesta-p31-selective-completeness-census-v0.1.json","sha256":"53af85432de85b52f944f7e26e4d8aac86075e3433ed8ce8d614c680c84c3f8d"},
+    {"pin_id":"P31-SUM","path":"09-experiments/results/VESTA_P31_SELECTIVE_COMPLETENESS_CENSUS_v0.1/sha256sums.json","sha256":"3b32f275304e151f5b337fb5aa0ebfea4954c8e07a8c5ebb57571362b568c727"},
+    {"pin_id":"M0-PKT","path":"08-writing/vesta-m0-phase2-terminal-route-m-freeze-review-packet-v0.1-20260803.md","sha256":"7e3b0b2ef84711d65c817c07c9b38cb5cb92d7e4c4d08a4ebe8ef95d5d05cd57"},
+    {"pin_id":"M0-GOV","path":"09-experiments/governance/gate2-vesta-m0-phase2-terminal-route-m-freeze-v0.1.json","sha256":"80101beea2d4c660b97774140d9f83d0efe7131b335cfd12c3d2a99966aba49e"},
+    {"pin_id":"M0-SUM","path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/sha256sums.json","sha256":"4d6fd1a68d8341d7b833bf2a78e14fdca57137c644a731479500fb45338e2c33"},
+    {"pin_id":"M0-CLOSED","path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/closed_question_register.json","sha256":"fb39e66ab22fc04316e60b072a4ca596ff589bda54e0c3505eab4deef955bff0"},
+    {"pin_id":"M0-CEILING","path":"09-experiments/results/VESTA_M0_PHASE2_TERMINAL_ROUTE_M_FREEZE_v0.1/route_m_claim_ceiling.json","sha256":"462a86ff44e04d496eb7bb35465f06c8cb3c2f6a7263ce7952f95992fc64e4e8"},
+    {"pin_id":"E4-PKT","path":"08-writing/vesta-e4-truth-grounded-execution-review-packet-v0.1-20260803.md","sha256":"a2c7cbd3598896e6c99ebecaee43069bf63c6450ffe3fc5526e5c92d4594c3b3"},
+    {"pin_id":"E4-GOV","path":"09-experiments/governance/gate2-vesta-e4-truth-grounded-execution-v0.1.json","sha256":"22d8c2b3721d8ddc56c87f4fddf83a2fc3c6febfff04a44b43848bc78e09758b"},
+    {"pin_id":"E4-SUM","path":"09-experiments/results/VESTA_E4_TRUTH_GROUNDED_EXECUTION_v0.1/sha256sums.json","sha256":"ea94a4faeab26098a011ac6c687407a6b63584c24ce3a707129c0bfd461976b2"},
+    {"pin_id":"SCIENCE-CONTRACT","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ]
+}

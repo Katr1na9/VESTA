@@ -1,0 +1,1 @@
+{"source_types":["SYNTHETIC","SOURCE_CONTRACT_FIXTURE"],"top_level_fields":["run_id","contract_version","system_id","input_provenance","shared_reconstruction_input","evidence_graph","detector_artifacts","visibility_contract","mechanism_configuration","charter_hashes"],"unknown_field":"REJECT_UNKNOWN_INPUT_FIELD"}

@@ -1,0 +1,1 @@
+{"accepted":false,"error_code":"INVALID_REQUESTED_OPERATIONS","field_path":"$.requested_operations","input_sha256_after":"fa2b6919cdc04b9b2b77426d653a6f84163b746c58559f4ba66b8877077a8c69","input_sha256_before":"fa2b6919cdc04b9b2b77426d653a6f84163b746c58559f4ba66b8877077a8c69","message":"INVALID_REQUESTED_OPERATIONS","output":null,"repair_attempted":false}

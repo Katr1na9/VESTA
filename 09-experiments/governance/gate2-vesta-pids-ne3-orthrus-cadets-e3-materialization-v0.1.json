@@ -1,0 +1,23 @@
+{
+  "cadets_e3_db_populated": true,
+  "data_bind_path": "/data",
+  "git": "no stage/commit/push/PR",
+  "n_evaluator_paired_runtime_invocations": 0,
+  "n_track_n_comparison_runtime_invocations": 0,
+  "n_track_o_runtime_invocations": 0,
+  "nb1_preserved": true,
+  "ne2_r2_preserved": true,
+  "nv2_r1_phase0_environment_reaffirmation_requestable": true,
+  "nv2_r1_runtime_authorized_by_this_result": false,
+  "orthrus_source_unchanged": true,
+  "postgres_hostname_resolves": true,
+  "raw_extract_bytes": 38337204163,
+  "schema_version": "vesta-pids-ne3-gate-decision-v0.1",
+  "security_localhost_only": true,
+  "success_criterion": "SUCCESS-A",
+  "superiority_authorized": false,
+  "to1_preserved": true,
+  "track_n_orthrus_ingest_surface_ready": true,
+  "vesta_pids_ne3_gate": "PASS_ORTHRUS_CADETS_E3_RAW_DATA_POSTGRES_DB_MATERIALIZED",
+  "work_order": "vesta-pids-ne3-orthrus-cadets-e3-raw-data-postgres-db-materialization-v0.1"
+}

@@ -1,0 +1,1 @@
+{"combined_process_contamination":{"cause":"HT2_ALREADY_IMPORTED_BEFORE_HI4F_I_IMPORT_ABSENCE_TEST","failed":1,"passed":220},"incremental_green":{"passed":8},"initial_red":{"cause":"MODULE_NOT_IMPLEMENTED","collection_errors":6},"isolated_final":{"failed":0,"passed":221},"status":"RED_GREEN_RECORDED"}

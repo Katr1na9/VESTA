@@ -1,0 +1,1 @@
+{"authority_profile":"MULTI_CAUSAL_ROUTE","expected_outcome_is_external_metadata_only":true,"fixture_id":"J14_noncompetition_no_backflow","runtime_result_observed":false,"semantic_intent":["HISTORICAL_NONCOMPETITION_INTENT","NO_BACKFLOW"],"verdict":"PRESERVED"}

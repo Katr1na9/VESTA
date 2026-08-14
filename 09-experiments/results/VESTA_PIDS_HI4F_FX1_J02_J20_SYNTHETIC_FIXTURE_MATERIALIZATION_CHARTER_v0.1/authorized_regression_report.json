@@ -1,0 +1,1 @@
+{"combined_process_import_pollution_run_excluded":{"failed":1,"passed":127,"reason":"pytest sys.modules cross-suite contamination"},"isolated_suites":{"C1":{"passed":19},"HT2":{"passed":51},"R1":{"passed":18},"TRACK_F":{"passed":40}},"status":"PASS","total_passed":128}

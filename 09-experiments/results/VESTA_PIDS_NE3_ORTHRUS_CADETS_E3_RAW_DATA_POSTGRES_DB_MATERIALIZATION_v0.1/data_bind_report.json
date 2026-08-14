@@ -1,0 +1,9 @@
+{
+  "binding_type": "symbolic_link",
+  "orthrus_raw_dir": "/data/",
+  "path": "/data",
+  "raw_member_count": 10,
+  "resolved_target": "/opt/vesta-cadets-e3-raw-v0.1",
+  "schema_version": "vesta-pids-ne3-data-bind-report-v0.1",
+  "status": "PASS"
+}

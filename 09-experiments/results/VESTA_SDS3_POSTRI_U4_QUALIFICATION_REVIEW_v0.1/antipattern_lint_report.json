@@ -1,0 +1,1 @@
+{"checks":{"candidate":true,"ceiling":true,"diagnostic_noncontamination":true,"instances":true,"lineage":true,"no_applicability":true,"no_auto_exec":true,"no_rematerialization":true,"no_sat_shrink":true,"no_sds":true,"pins":true,"scope_binding":true},"n_checks":12,"n_pass":12,"pass":true,"schema_version":"vesta.sds3.postri-qr.antipattern-lint.v0.1"}

@@ -1,0 +1,1 @@
+{"conditions":["all entry pins match","RQ1-RQ6 frozen","B9 and B10 arms frozen","access metrics ablations cost and retention frozen","results_observed_before_freeze=false","independent lint passes","no comparative result fields"],"formal_comparative_runs_executed":false,"schema_version":"vesta.e1.success-criterion.v0.1","selected":"SUCCESS-A"}

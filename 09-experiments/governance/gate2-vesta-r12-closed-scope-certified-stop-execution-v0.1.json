@@ -1,0 +1,64 @@
+{
+  "schema_version": "vesta.r12.closed-scope-certified-stop-execution.v0.1",
+  "work_order": "vesta-r12-closed-scope-certified-stop-execution-v0.1",
+  "system_name": "VESTA",
+  "date_executed": "2026-08-04",
+  "owner_execution_authorization_declared_by_work_order": true,
+  "r11_reviewer_accept_declared_by_work_order": true,
+  "p33_reviewer_accept_negative_result_declared_by_work_order": true,
+  "candidate_card_count": 16,
+  "candidate_card_set_mutation_allowed": false,
+  "hard_predicates": [
+    "base_SAT",
+    "support_SAT",
+    "all_registered_alternatives_UNSAT",
+    "candidate_domain_exhaustive_or_solver_complete",
+    "bc_obligation_discharged",
+    "exactly_one_certified_candidate",
+    "no_UNKNOWN_no_timeout_no_scope_violation",
+    "independent_verifier_ACCEPT"
+  ],
+  "primary_failure_code_order": [
+    "BASE_UNSAT",
+    "SUPPORT_UNSAT",
+    "ALTERNATIVE_REMAINS_SAT",
+    "DOMAIN_NOT_EXHAUSTIVE",
+    "BC_NOT_DISCHARGED",
+    "MULTIPLE_CANDIDATES",
+    "UNKNOWN",
+    "TIMEOUT",
+    "SCOPE_MISMATCH",
+    "VERIFIER_REJECT",
+    "PIN_DRIFT",
+    "NOT_EVALUABLE"
+  ],
+  "entry_pins": [
+    {"pin_id":"R11-PKT","path":"08-writing/vesta-r11-closed-scope-sufficiency-census-review-packet-v0.1-20260803.md","sha256":"97c238fe48f1704a120a82aea514010a0ade38a1974feebf0e6ad540952ae12e"},
+    {"pin_id":"R11-GOV","path":"09-experiments/governance/gate2-vesta-r11-closed-scope-sufficiency-census-v0.1.json","sha256":"5d36876ee7d56020dc20d21e63001c24922994f6ebfb094c97f5be9d58d8105c"},
+    {"pin_id":"R11-SUM","path":"09-experiments/results/VESTA_R11_CLOSED_SCOPE_SUFFICIENCY_CENSUS_v0.1/sha256sums.json","sha256":"6938bcc7c51ca09ec6ac3a95b029004dac8afd508d63399ad49344234c757555"},
+    {"pin_id":"R11-GATE","path":"09-experiments/results/VESTA_R11_CLOSED_SCOPE_SUFFICIENCY_CENSUS_v0.1/gate_report.json","sha256":"81ce928d701811b5d9513d7e8f15811596739429dfd9212cc75b7253fd99b268"},
+    {"pin_id":"R11-CARDS","path":"09-experiments/results/VESTA_R11_CLOSED_SCOPE_SUFFICIENCY_CENSUS_v0.1/closed_scope_candidate_cards.jsonl","sha256":"3c4d74fff889490659e038bcb592159360d57dc7f12b55f5440cd6f4c94ff47b"},
+    {"pin_id":"R11-EVAL","path":"09-experiments/scripts/vesta_r11_independent_evaluator.py","sha256":"31c705b608e1c55b236bc67996d8f6ea3059372dc1128cbe4d7a70c9459bc48e"},
+    {"pin_id":"P33-GOV","path":"09-experiments/governance/gate2-vesta-p33-selective-completeness-decision-effect-execution-v0.1.json","sha256":"3be38da859baf34bbe2f1b5a51c228f2a76a2513ee4b9349cbbaac71acc3c5c7"},
+    {"pin_id":"P33-SUM","path":"09-experiments/results/VESTA_P33_SELECTIVE_COMPLETENESS_DECISION_EFFECT_EXECUTION_v0.1/sha256sums.json","sha256":"ce29e96442559e59235219617c7033ee4f9f20c291f43d6f1753e751401bc85a"},
+    {"pin_id":"P33-GATE","path":"09-experiments/results/VESTA_P33_SELECTIVE_COMPLETENESS_DECISION_EFFECT_EXECUTION_v0.1/p33_gate_decision.json","sha256":"cf441e8afadb90501f40e7069ccb470b3aa6177dbee5b3bc0940007ba219564e"}
+  ],
+  "r11_inherited_pin_set": {
+    "path": "09-experiments/governance/gate2-vesta-r11-closed-scope-sufficiency-census-v0.1.json",
+    "field": "entry_pins",
+    "expected_count": 42
+  },
+  "claim_fences": {
+    "P33_UNSAFE_IMPROVEMENT_CLAIM_UNCHANGED_FAIL": true,
+    "X3_CASE_B_UNCHANGED": true,
+    "E4_NEGATIVES_UNCHANGED": true,
+    "R4_MECHANISM_NOT_RELITIGATED": true,
+    "FULL_TRACE_STOP_CLAIMED": false,
+    "TRACE_COMPOSITION_AUTHORIZED": false,
+    "INDEPENDENT_ATTACK_INFLATION": false,
+    "U_LINE_STARTED": false,
+    "R21_STARTED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "COMMIT_PUSH_PR": false
+  }
+}

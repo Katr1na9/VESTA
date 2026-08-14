@@ -1,0 +1,1 @@
+{"interfaces":["validate_track_f_input","instantiate_focal_triggers","emit_raw_slots","propose_dependency_traces","build_selected_subgraph","emit_raw_hypotheses","prepare_ht2_batch_input","run_track_f_core"],"status":"IMPLEMENTED"}

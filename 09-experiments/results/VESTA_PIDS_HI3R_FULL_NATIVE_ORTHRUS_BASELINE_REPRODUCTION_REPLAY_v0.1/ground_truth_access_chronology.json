@@ -1,0 +1,1 @@
+{"GROUND_TRUTH_EVALUATOR_ONLY_READ_PERFORMED":false,"GROUND_TRUTH_READ_BEFORE_NATIVE_OUTPUT_SEAL":false,"GROUND_TRUTH_READ_BEFORE_SHARED_OUTPUT_SEAL":false,"evaluator_start_time":null,"native_output_seal_time":null,"reason":"S1-S8 not reached","schema_version":"vesta.pids.hi3r.gt-chronology.v0.1","shared_output_seal_time":null,"status":"PASS_NO_SEMANTIC_ACCESS"}

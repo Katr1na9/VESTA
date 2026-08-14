@@ -1,0 +1,22 @@
+{
+  "schema_version": "vesta.r22.byte-backreference-rules.v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "query_rules": {
+    "Q.ANCHOR_EVENT_UUID": "resolve the registered anchor UUID to the pinned raw edge index and verify the sealed seed-terminal binding",
+    "Q.DIRECT_EVENT_UUID_SET": "resolve the anchor event or at least one non-anchor direct seed-terminal event in the frozen window",
+    "Q.DEPENDENCY_RELATION": "rebuild direct/via relation from source_entity_uuid, destination_entity_uuid, timestamp_nanos, and max_depth",
+    "Q.VIA_MEDIATOR_SET": "resolve a registered two-edge mediator witness when the pair contains the via value",
+    "other_query_predicates": "resolve directly from the pinned B.9 unit definition and raw edge fields"
+  },
+  "component_rules": {
+    "C.REQUIRED_CLAIM_ID_SET": "every listed claim ID must occur in the pinned evidence_claims file",
+    "C.SOURCE_POINTER_SET": "every artifact_id::record_id must occur in the pinned claim row",
+    "C.STAGE": "stage must match the pinned cti_nodes row",
+    "C.DEPENDENCY_RELATION": "every relation must match a pinned cti_edges row incident to the candidate",
+    "claim_and_binding_predicates": "claim_type, source_type, subject, and object values must match the pinned claim rows"
+  },
+  "P2_true_rule": "all exclusive predicate values required by both pair members resolve under the applicable rules",
+  "P2_false_rule": "at least one required separating value has no resolvable byte on any pinned surface relevant to the sealed scope",
+  "absence_is_open_outside_pinned_scope": true
+}

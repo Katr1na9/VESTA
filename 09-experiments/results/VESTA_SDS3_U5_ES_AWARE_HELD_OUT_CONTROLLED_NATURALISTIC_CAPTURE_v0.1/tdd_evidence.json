@@ -1,0 +1,1 @@
+{"green":{"pass":true,"returncode":0,"tests":11},"method":"RED_THEN_GREEN","red":{"expected_failure":"FileNotFoundError: vesta_sds3_u5_es_aware_held_out_controlled_naturalistic_capture.py","recorded_before_implementation":true,"returncode":1,"tests":0},"schema_version":"vesta.sds3.u5-capture.tdd.v0.1"}

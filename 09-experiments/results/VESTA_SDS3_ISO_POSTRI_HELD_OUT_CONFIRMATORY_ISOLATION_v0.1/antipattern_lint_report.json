@@ -1,0 +1,1 @@
+{"checks":{"declared_timestamp_conflict_visible":true,"diagnostic_file_times_do_not_override":true,"historical_ctrl_not_promoted":true,"no_authorization":true,"no_candidates_instances_or_effects":true,"pins_match":true,"raw_identity_immutable":true,"timeline_failure_prevents_registration":true},"pass":true,"schema_version":"vesta.sds3.iso-postri.antipattern-lint.v0.1"}

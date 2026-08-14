@@ -1,0 +1,1 @@
+{"byte_exact":true,"method":"DUAL_DETERMINISTIC_METADATA_REPLAY_OVER_SINGLE_SEALED_RAW_CAPTURE","recapture_performed":false,"run1_digest":"8825918dedfafad62b6daa7bf63013430ef2fc5ac3e0ff541f7c592ea68212b6","run2_digest":"8825918dedfafad62b6daa7bf63013430ef2fc5ac3e0ff541f7c592ea68212b6","schema_version":"vesta.sds3.u4.replay.v0.1","status":"MATCH"}

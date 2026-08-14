@@ -1,0 +1,1 @@
+{"checks":{"full_visibility":true,"no_pair_query_pooling":true,"outcome_blind":true,"primary_endpoint_card_shrink_unevaluated":true,"scope_contract_reminder_frozen_nonexecuting":true,"selection_rule_unchanged":true},"n_checks":6,"n_pass":6,"pass":true,"schema_version":"vesta.sds3.isolation-v02-charter-obedience.v0.1"}

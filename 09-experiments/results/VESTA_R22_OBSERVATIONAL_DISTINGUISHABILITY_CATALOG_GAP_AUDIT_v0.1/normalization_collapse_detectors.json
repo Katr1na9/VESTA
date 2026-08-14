@@ -1,0 +1,27 @@
+{
+  "schema_version": "vesta.r22.normalization-collapse-detectors.v0.1",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "detectors": [
+    {
+      "detector_id": "CARD_UNION_AGGREGATION",
+      "applies_to": "COMPONENT_LEVEL_READY",
+      "fires_when": "pair-exclusive bytes resolve, frozen actions map the predicates, every relevant action retains one shared outcome partition, and observation summaries contain only card-level unions/histograms without candidate-keyed projections",
+      "sets_P4": true
+    },
+    {
+      "detector_id": "CONCURRENT_WITNESS_TIE_NOT_COLLAPSE",
+      "applies_to": "QUERY_LEVEL_READY",
+      "fires_when": "anchor_support=true and other_direct_count>0 are separately retained by a frozen action while both pair values remain SAT",
+      "sets_P4": false,
+      "supports_observational_equivalence_diagnosis": true
+    },
+    {
+      "detector_id": "HASH_ONLY_WITHOUT_MEMBER_MAPPING",
+      "applies_to": "ANY",
+      "fires_when": "an action exposes only a digest for a multi-member set and no pinned member mapping can be reconstructed",
+      "sets_P4": true
+    }
+  ],
+  "same_remaining_sat_set_alone_is_not_sufficient_for_P4": true
+}

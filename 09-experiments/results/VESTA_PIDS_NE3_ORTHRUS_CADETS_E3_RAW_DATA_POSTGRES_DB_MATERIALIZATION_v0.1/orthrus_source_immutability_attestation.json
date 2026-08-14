@@ -1,0 +1,12 @@
+{
+  "accepted_manifest_sha256": "12567f008e2eb19e9da9819089541319eb3631630759fd8a3f903aca6d8cf714",
+  "commit": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+  "crlf_normalization_wrote_source_tree": false,
+  "gt_stripping_applied": false,
+  "manifested_files": 65,
+  "post_mismatch": 0,
+  "pre_mismatch": 0,
+  "schema_version": "vesta-pids-ne3-orthrus-source-immutability-v0.1",
+  "semantic_patch_count": 0,
+  "status": "MATCH"
+}

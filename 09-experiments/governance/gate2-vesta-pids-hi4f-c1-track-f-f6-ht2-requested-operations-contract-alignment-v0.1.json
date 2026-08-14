@@ -1,0 +1,157 @@
+{
+  "schema_version": "vesta.pids.hi4f-c1.governance.v0.1",
+  "work_order": "vesta-pids-hi4f-c1-track-f-f6-ht2-requested-operations-contract-alignment-v0.1",
+  "authorized_for_this_work_order_only": true,
+  "governance_frozen_at": "2026-08-07",
+  "entry_evidence_inspected_before_freeze": true,
+  "alignment_outputs_observed_before_freeze": false,
+  "fixture_outcomes_observed_before_freeze": false,
+  "derived_batches_observed_before_freeze": false,
+  "replay_outcomes_observed_before_freeze": false,
+  "downstream_decisions_observed_before_freeze": false,
+  "deterministic": true,
+  "historical_hi4f_t_immutable": true,
+  "original_f6_batch_immutable": true,
+  "track_f_core_stack_immutable": true,
+  "ht2_stack_immutable": true,
+  "ht1_semantics_immutable": true,
+  "alignment_layer_only": true,
+  "entry_validation": {
+    "direct_pins": 20,
+    "direct_mismatch": 0,
+    "manifest_counts": [149, 210, 140, 118, 80, 53, 59],
+    "manifest_missing": 0,
+    "manifest_mismatch": 0,
+    "original_f6_batch_sha256": "fa2b6919cdc04b9b2b77426d653a6f84163b746c58559f4ba66b8877077a8c69",
+    "git_status_entries": 701,
+    "git_status_sha256": "7e3949583d772c9b0d46c592206ce2ecde66526bca345edf490222024c59721b",
+    "preexisting_dirty_tree_preserved": true
+  },
+  "conceptual_objects": [
+    "OriginalTrackFF6Batch",
+    "AlignedHT2Request",
+    "HT2RuntimeOutput"
+  ],
+  "hard_inequalities": [
+    "OriginalTrackFF6Batch != AlignedHT2Request",
+    "AlignedHT2Request != HT2RuntimeOutput",
+    "operation-name translation != semantic hypothesis repair",
+    "integration profile expansion != Track F reconstruction decision",
+    "derived batch != historical F6 batch"
+  ],
+  "canonical_ht2_operations": [
+    "COMPILE_SLOTS",
+    "COMPILE_HYPOTHESES",
+    "CLASSIFY_PAIRS",
+    "BUILD_COMPETITION_SETS"
+  ],
+  "canonical_ht2_operation_source": "09-experiments/scripts/vesta_pids_ht2/constants.py::REQUESTED_OPERATIONS",
+  "legacy_track_f_operations": [
+    "COMPILE_INVESTIGATION_SLOTS",
+    "COMPILE_TRACE_HYPOTHESES"
+  ],
+  "alignment_rules": [
+    {
+      "mapping_rule_id": "C1-MAP-001",
+      "source_identifier": "COMPILE_INVESTIGATION_SLOTS",
+      "canonical_identifier": "COMPILE_SLOTS",
+      "match_mode": "EXACT"
+    },
+    {
+      "mapping_rule_id": "C1-MAP-002",
+      "source_identifier": "COMPILE_TRACE_HYPOTHESES",
+      "canonical_identifier": "COMPILE_HYPOTHESES",
+      "match_mode": "EXACT"
+    }
+  ],
+  "full_integration_profile": {
+    "profile_id": "TRACK_F_HT2_FULL_SYNTHETIC_INTEGRATION_v1",
+    "canonical_operations": [
+      "COMPILE_SLOTS",
+      "COMPILE_HYPOTHESES",
+      "CLASSIFY_PAIRS",
+      "BUILD_COMPETITION_SETS"
+    ],
+    "operation_ownership": {
+      "COMPILE_SLOTS": "PRODUCER_DECLARED_OPERATION",
+      "COMPILE_HYPOTHESES": "PRODUCER_DECLARED_OPERATION",
+      "CLASSIFY_PAIRS": "INTEGRATION_PROFILE_OPERATION",
+      "BUILD_COMPETITION_SETS": "INTEGRATION_PROFILE_OPERATION"
+    }
+  },
+  "canonical_operation_order": [
+    "COMPILE_SLOTS",
+    "COMPILE_HYPOTHESES",
+    "CLASSIFY_PAIRS",
+    "BUILD_COMPETITION_SETS"
+  ],
+  "duplicate_policy": "DEDUPLICATE_BY_CANONICAL_OPERATION_IDENTITY_BEFORE_SERIALIZATION",
+  "unknown_operation_policy": "FAIL_CLOSED_UNREGISTERED_OPERATION_IDENTIFIER",
+  "alignment_metadata_location": "EXTERNAL_INTEGRATION_PROVENANCE_NOT_HT2_BATCH_FIELD",
+  "permitted_batch_mutation_paths": ["$.requested_operations"],
+  "state_machine": [
+    "ALIGNMENT_READY",
+    "ALIGNMENT_APPLIED",
+    "BLOCKED_UNREGISTERED_OPERATION",
+    "BLOCKED_UNKNOWN_INTEGRATION_PROFILE",
+    "BLOCKED_CANONICAL_OPERATION_UNAVAILABLE",
+    "BLOCKED_SEMANTIC_PAYLOAD_MUTATION",
+    "INVALID_SOURCE_BATCH"
+  ],
+  "fixture_ids": [
+    "K01_historical_blocker",
+    "K02_direct_legacy_mapping",
+    "K03_full_integration_profile",
+    "K04_operation_permutation",
+    "K05_duplicate_legacy_operation",
+    "K06_duplicate_profile_overlap",
+    "K07_unknown_legacy_operation",
+    "K08_unknown_profile",
+    "K09_nonoperation_mutation",
+    "K10_raw_hypothesis_mutation",
+    "K11_authority_registry_mutation",
+    "K12_profile_without_pair_classification",
+    "K13_profile_without_competition_sets",
+    "K14_unknown_ht2_operation",
+    "K15_original_f6_immutability",
+    "K16_byte_replay"
+  ],
+  "hard_fences": {
+    "track_f_f0_f5_change": "FORBIDDEN",
+    "track_f_f6_historical_output_rewrite": "FORBIDDEN",
+    "ht2_contract_change": "FORBIDDEN",
+    "ht2_code_change": "FORBIDDEN",
+    "silent_operation_translation": "FORBIDDEN",
+    "unregistered_operation_translation": "FORBIDDEN",
+    "result_conditioned_operation_selection": "FORBIDDEN",
+    "metric_conditioned_operation_selection": "FORBIDDEN",
+    "ht2_runtime_success_integration_run": "FORBIDDEN",
+    "f7_success_seal": "FORBIDDEN",
+    "f8_execution": "FORBIDDEN",
+    "natural_data_access": "FORBIDDEN",
+    "cadets_e3_access": "FORBIDDEN",
+    "ground_truth_access": "FORBIDDEN",
+    "u5_access": "FORBIDDEN",
+    "vesta_policy_implementation": "FORBIDDEN",
+    "ha1_implementation": "FORBIDDEN",
+    "hm1_implementation": "FORBIDDEN",
+    "hb_execution": "FORBIDDEN",
+    "superiority_claim": "FORBIDDEN"
+  },
+  "downstream_authorization": {
+    "hi4f_t_r1_requestable_on_success_a": true,
+    "hi4f_t_r1_authorized_by_this_result": false,
+    "natural_input_readiness_requestable": false,
+    "natural_audit_requestable": false,
+    "ha1_requestable": false,
+    "hm1_requestable": false,
+    "hb_requestable": false,
+    "authority_witness_authorized": false,
+    "u6_authorized": false
+  },
+  "git_policy": {
+    "commit": false,
+    "push": false,
+    "pull_request": false
+  }
+}

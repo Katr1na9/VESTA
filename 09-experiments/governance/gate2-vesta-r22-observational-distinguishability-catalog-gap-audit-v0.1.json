@@ -1,0 +1,77 @@
+{
+  "schema_version": "vesta.r22.observational-distinguishability-catalog-gap-audit.v0.1",
+  "work_order": "vesta-r22-observational-distinguishability-catalog-gap-audit-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-04",
+  "results_observed_before_freeze": false,
+  "diagnostic_only": true,
+  "r21_pair_count": 47,
+  "r21_actionable_pair_count": 0,
+  "r21_direct_pins": [
+    {"pin_id":"R21-PKT","path":"08-writing/vesta-r21-actionable-counterexample-mindiff-census-review-packet-v0.1-20260804.md","sha256":"313164c0b4644fa8c0d2a5f2350b551b6639485b02a1543bc9ef0bdba81d6162"},
+    {"pin_id":"R21-GOV","path":"09-experiments/governance/gate2-vesta-r21-actionable-counterexample-mindiff-census-v0.1.json","sha256":"3fd214076da83d8fb71c9185abc062cd4de4698904a8b477b02c01dd67831841"},
+    {"pin_id":"R21-SUM","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/sha256sums.json","sha256":"8972f5b3c76476f9d01423f051cc6f9f9a1d3a8bd2115110626c6b49fe7e424a"},
+    {"pin_id":"R21-GATE","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/r21_gate_decision.json","sha256":"f896971e636a8366395f57b124c027d7ab16aeb9dcfe41aca89b1a61b2224a6e"},
+    {"pin_id":"R21-MD","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/per_card_mindiff.jsonl","sha256":"fb44db7f66857201383d9388d9aa62868a4ae1a64f9976c0c67712fed8102c65"},
+    {"pin_id":"R21-CE","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/per_card_ce_pairs.jsonl","sha256":"966dddadc88546ffe919c7b4810b617b50e4d0902401dbcf42037b5d6bb0172b"},
+    {"pin_id":"R21-ACT","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/per_card_action_map.jsonl","sha256":"c29353b693ffe94bb67b877b45aeb4ac683a6296ce54f2b65f98d0337bf9bcda"},
+    {"pin_id":"R21-PRED","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/per_card_actionability_predicates.jsonl","sha256":"0b38089ac4d10f6992e5db671685d2d0ba15aa4305c525d5442ce3100d5ddf69"},
+    {"pin_id":"R21-CAT","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/action_catalog.json","sha256":"e4bd86aa3844b7a8cf25d481d986912b1d687d1c63eb67b2998b82089a1c6009"},
+    {"pin_id":"R21-COST","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/cost_model.json","sha256":"2ebb18f1ab284d1c9769ac90b61281364effbcd6dad6461d584857d85d3da6bc"},
+    {"pin_id":"R21-VOC","path":"09-experiments/results/VESTA_R21_ACTIONABLE_COUNTEREXAMPLE_MINDIFF_CENSUS_v0.1/observable_predicate_vocabulary.json","sha256":"7fb83749efe6bb2deccfc1146a3f52b29bcf0965ca346d1a681dfbadeafe2314"},
+    {"pin_id":"R21-EXE","path":"09-experiments/scripts/vesta_r21_actionable_counterexample_mindiff_census.py","sha256":"ccf95a919afec9d58cda0137f26fafc52f5b0308f8af9a36fe9c502199e1647c"},
+    {"pin_id":"R21-AUD","path":"09-experiments/scripts/vesta_r21_independent_auditor.py","sha256":"9640204c240c7e140b7b5e0e25808456695943ec01027f2574572e5860b029b6"}
+  ],
+  "inherited_pin_rule": {
+    "source_governance": "09-experiments/governance/gate2-vesta-r21-actionable-counterexample-mindiff-census-v0.1.json",
+    "validate_r12_direct_pins": true,
+    "validate_nested_inherited_pin_sets": true,
+    "expected_inherited_pin_rows": 59
+  },
+  "layer_law": {
+    "relation": "DELTA_STRUCT_SUPERSET_DELTA_OBSERVABLE_SUPERSET_DELTA_ACTIONABLE",
+    "n_struct_expected": 47,
+    "n_actionable_expected": 0,
+    "actionable_drift_is_protocol_fail": true
+  },
+  "pair_label_priority": [
+    "UNRESOLVABLE_UNDER_FROZEN_CORPUS",
+    "OBSERVATIONALLY_EQUIVALENT_UNDER_FROZEN_VOCABULARY",
+    "DISTINGUISHABLE_BUT_INFEASIBLE",
+    "DISTINGUISHING_EVIDENCE_EXISTS_BUT_CATALOG_MISSING",
+    "DISTINGUISHING_ACTION_FEASIBLE_WITH_COST"
+  ],
+  "diagnostic_rules": {
+    "query_concurrent_witness_tie": "anchor and non-anchor direct witnesses are separately retained by current observation summaries, yet both sealed conclusions remain compatible; P4=false and the pair is observationally tied under frozen semantics",
+    "component_card_union_collapse": "candidate-specific claim, stage, source-pointer, binding, and dependency bytes exist, but current card-level union/histogram materializations erase candidate association; P4=true",
+    "p5_draft_rule": "P5 may be true only if no higher-priority label applies and a new action draft supplies exact pin paths, deterministic outcome cells, numeric cost, and a passing truth-blind lint",
+    "no_candidate_merge": true,
+    "no_observational_quotient_applied": true
+  },
+  "route_thresholds": {
+    "R2E": 24,
+    "R2A": 24,
+    "NEW_CAPTURE": 24,
+    "all_route_hints_are_non_authorizing": true
+  },
+  "frozen_protocol_files": [
+    "09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/observation_cell_schema.json",
+    "09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/byte_backreference_rules.json",
+    "09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/normalization_collapse_detectors.json",
+    "09-experiments/results/VESTA_R22_OBSERVATIONAL_DISTINGUISHABILITY_CATALOG_GAP_AUDIT_v0.1/proposed_action_draft_schema.json"
+  ],
+  "claim_fences": {
+    "R12_FAIL_UNCHANGED": true,
+    "R21_FAIL_NO_ACTIONABLE_DISTINCTION_UNCHANGED": true,
+    "P33_FAIL_UNCHANGED": true,
+    "R2E_AUTHORIZED_BY_THIS_RESULT": false,
+    "R2A_AUTHORIZED_BY_THIS_RESULT": false,
+    "R23_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_STARTED": false,
+    "R3_STARTED": false,
+    "U_LINE_STARTED": false,
+    "SUPERIORITY_AUTHORIZED": false,
+    "COMMIT_PUSH_PR": false
+  }
+}

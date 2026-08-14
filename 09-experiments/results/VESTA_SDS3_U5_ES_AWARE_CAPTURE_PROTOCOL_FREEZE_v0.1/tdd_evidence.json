@@ -1,0 +1,1 @@
+{"green":{"pass":true,"returncode":0,"tests":14},"method":"RED_THEN_GREEN","red":{"expected_failure":"FileNotFoundError: vesta_sds3_u5_es_aware_capture_protocol_freeze.py","recorded_before_implementation":true,"returncode":1,"tests":0},"schema_version":"vesta.sds3.u5.tdd.v0.1"}

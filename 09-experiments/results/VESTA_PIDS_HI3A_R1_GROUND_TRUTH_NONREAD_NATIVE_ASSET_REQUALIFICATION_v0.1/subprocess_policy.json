@@ -1,0 +1,1 @@
+{"allowed":"LOCAL_GIT_METADATA_ONLY","ground_truth_forbidden_executables":["cat","findstr","get-content","grep","head","less","more","rg","select-string","strings","tail","type"],"native_execution":"FORBIDDEN","network":"FORBIDDEN","schema_version":"vesta.pids.hi3a-r1.subprocess-policy.v0.1"}

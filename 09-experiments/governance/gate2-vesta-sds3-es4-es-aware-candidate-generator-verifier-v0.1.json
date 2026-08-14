@@ -1,0 +1,201 @@
+{
+  "schema_version": "vesta.sds3.es4.governance.v0.1",
+  "work_order": "vesta-sds3-es4-es-aware-candidate-generator-verifier-v0.1",
+  "system_name": "VESTA",
+  "frozen_at": "2026-08-05T00:00:00+08:00",
+  "results_observed_before_freeze": false,
+  "entry_evidence_inspected_before_freeze": true,
+  "mechanism_outcomes_observed_before_freeze": false,
+  "deterministic": true,
+  "entry_pins": [
+    {"pin_id":"ES3-PKT","path":"08-writing/vesta-sds3-es3-es-aware-candidate-generation-capture-protocol-charter-review-packet-v0.1-20260805.md","sha256":"884e953f6a0f2696a25e6026cb17eb88dafbe8ff0ffff0d9c569423e34d739de"},
+    {"pin_id":"ES3-GOV","path":"09-experiments/governance/gate2-vesta-sds3-es3-es-aware-candidate-generation-capture-protocol-charter-v0.1.json","sha256":"155ebea7a3e8d6550344195d921b4cc9c24b157b7728b54939bd2b2312b46819"},
+    {"pin_id":"ES3-SUM","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/sha256sums.json","sha256":"11115fa92aa71722fc21ec7744e944cbae771a648759989dc33afbf7b0c9b610"},
+    {"pin_id":"ES3-GATE","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/sds3_es3_gate_decision.json","sha256":"70d64361b36a6d48d9306a99c158c17feaec978ca1ca1962da141985fbaf69d4"},
+    {"pin_id":"ES3-SCH","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/es_aware_candidate_schema_charter.json","sha256":"0282298a8fba5463044c2430bc635f4336cb18292c70f48f6137c851f14b5abc"},
+    {"pin_id":"ES3-PROV","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/field_provenance_and_derivation_rules.json","sha256":"41692c8f9cd93e626076d2c27f55db34bd6edff9ec784a0a4a73df95f3afab2f"},
+    {"pin_id":"ES3-CAP","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/es_aware_capture_protocol_charter.json","sha256":"a018ea7255bb0cf3811cc56f5e8f5064baa10187bf6c29611b96192cc1c330bb"},
+    {"pin_id":"ES3-PRE","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/competition_set_generation_preconditions.json","sha256":"b8681b3c41b2c031bb9575033f9d766bcdeeb49e62b4c51620fbcfe5a7a4496c"},
+    {"pin_id":"ES3-ANTI","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/anti_silent_default_and_shrink_shopping_rules.json","sha256":"91a86e2104a5d20121c0252acf8a368305d5b6b5faaebb44eb19ef3aa76d83c2"},
+    {"pin_id":"ES3-DOWN","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/downstream_authorization_policy.json","sha256":"9bf8a97ee94ada58d2c841f5fc7692ef97993df9a940313c3ffa32903fd95b3a"},
+    {"pin_id":"ES3-ZERO","path":"09-experiments/results/VESTA_SDS3_ES3_ES_AWARE_CANDIDATE_GENERATION_CAPTURE_PROTOCOL_CHARTER_v0.1/zero_materialization_honesty_rules.json","sha256":"63414f85ebb4601687dd4442e460938a10c89edab1ba8162797890ef3b94b0c2"},
+    {"pin_id":"ES3-EXE","path":"09-experiments/scripts/vesta_sds3_es3_es_aware_candidate_generation_capture_protocol_charter.py","sha256":"9ae7fe1142e4cbc64666ab976f9b85afe1c3e5b0772b2e91af8081612948e163"},
+    {"pin_id":"ES3-AUD","path":"09-experiments/scripts/vesta_sds3_es3_independent_auditor.py","sha256":"7ef9b6ec34d36689579a47eaa9f920b3e8af6bf5fc6a7c52a5e637e8abec10db"},
+    {"pin_id":"ES1-SCH","path":"09-experiments/results/VESTA_SDS3_ES1_EXPLANATION_UNIT_REVISION_CHARTER_v0.1/explanation_unit_schema_charter.json","sha256":"b101c097214bce311a30bfa839f6936486e0c8f2585386e35cc6b3c066a53951"},
+    {"pin_id":"ES1-PROT","path":"09-experiments/results/VESTA_SDS3_ES1_EXPLANATION_UNIT_REVISION_CHARTER_v0.1/explanation_unit_competition_set_protocol.json","sha256":"c5353475d4e237a72d6bf275539a211a4f2c7575a3eba4b11489d3d4cf3fa8c9"},
+    {"pin_id":"ES2-GATE","path":"09-experiments/results/VESTA_SDS3_ES2_EXPLANATION_UNIT_COMPILER_MATERIALIZATION_v0.1/sds3_es2_gate_decision.json","sha256":"a35624d2e98f7867516ae28de6847c0eec6ad788c85e49dc22501b00f668882d"},
+    {"pin_id":"ES2-EXE","path":"09-experiments/scripts/vesta_sds3_es2_explanation_unit_compiler.py","sha256":"e8af47603fe69d98d3a0a2b07bdb5cf8f184a6dc066f266bebab4f58f7c32cb9"},
+    {"pin_id":"ES2-VER","path":"09-experiments/scripts/vesta_sds3_es2_independent_verifier.py","sha256":"536743d6aaaa2f6bfa270cc015c7c1d7e2ec5fe481ad6ffde7c6e893ead5a75f"},
+    {"pin_id":"CS2-GATE","path":"09-experiments/results/VESTA_SDS3_CS2_NATURAL_CANDIDATE_COMPETITION_SEMANTICS_AUDIT_v0.1/sds3_cs2_gate_decision.json","sha256":"1ac95e2af88f0ff26045d336f263268adc97d6b61aeb20c72bd55f76c257fde2"},
+    {"pin_id":"EXEC-GATE","path":"09-experiments/results/VESTA_SDS3_POSTRI_U4_CONFIRMATORY_EXECUTION_v0.1/sds3_postri_exec_gate_decision.json","sha256":"667fcc9114019d8f00adef9203e52114b4b5eb2fec05034192ff32a63fda8133"},
+    {"pin_id":"CIM-DOM","path":"09-experiments/results/VESTA_SDS3_POSTRI_U4_CANDIDATE_AND_RULE_INSTANCE_MATERIALIZATION_v0.1/natural_candidate_domain.json","sha256":"ca24db7fe00c932c071e8751856a6d395c7dc77edfd6339861920ee96f242d14"},
+    {"pin_id":"U4-RAW","path":"09-experiments/results/VESTA_SDS3_U4_POST_T0_HELD_OUT_CONTROLLED_NATURALISTIC_CAPTURE_v0.1/acquired_raw/SDS3U4-POSTT0-CTRL-BLOCK-0001.audit.jsonl","sha256":"da9bb288914a91dd388da99a35a145f64b92cb98154a16be958e1cf232632104"},
+    {"pin_id":"PSF-MAN","path":"09-experiments/results/VESTA_SDS3_POST_RI_STACK_FREEZE_v0.1/post_ri_stack_manifest.json","sha256":"6731b3ca7e08201adbc0f976fc9bfac5c2343f011961ebe9fdb7ce3ec2048816"},
+    {"pin_id":"SCIENCE","path":"08-writing/研究考察报告v0.2.md","sha256":"6825cff21dafcb3fc9412d8bab5a6d7ec9499a3d3634f337895b303b200e51c4"}
+  ],
+  "protocol": {
+    "protocol_id": "VESTA-ES-AWARE-CANDIDATE-GENERATION-v1",
+    "version": "1.0.0",
+    "competition_protocol_id": "VESTA-EXPLANATION-UNIT-COMPETITION-SET-v1",
+    "deterministic_total_order": ["fixture_id", "candidate_id"],
+    "hidden_drop_allowed": false,
+    "silent_defaults": "FORBIDDEN",
+    "es2_compiler_reuse_required": true,
+    "es2_compiler_sha256": "e8af47603fe69d98d3a0a2b07bdb5cf8f184a6dc066f266bebab4f58f7c32cb9",
+    "required_es3_fields": [
+      "explanation_unit_id","candidate_id","slot_kind","slot_identity","role_identity","object_identity",
+      "causal_or_temporal_position","cardinality_constraint","joint_truth_semantics","relation_targets",
+      "candidate_obligations","scope_boundary","source_pointers","canonical_semantic_signature",
+      "generation_protocol_id","generation_protocol_version","provenance_record_refs"
+    ]
+  },
+  "sealed_fixture_registry": [
+    {
+      "fixture_id": "F1",
+      "expected": "COMPLETE_NONCOMPETITIVE_UNIT",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F1_PUBLIC_EVENT_v1",
+      "source_class": "SEALED_PUBLIC_EVENT_BYTES",
+      "event_ordinal": 1,
+      "annotation": {
+        "slot_kind": "NONE_NONCOMPETITIVE",
+        "slot_identity": null,
+        "role_identity": null,
+        "object_identity": null,
+        "causal_or_temporal_position": null,
+        "cardinality_constraint": "UNCONSTRAINED",
+        "joint_truth_semantics": "INDEPENDENT_OF",
+        "relation_target_fixture_ids": [],
+        "candidate_obligations": [{"obligation_id":"F1-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-NONCOMPETITIVE","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    },
+    {
+      "fixture_id": "F2A",
+      "expected": "COMPLETE_RIVAL_UNIT",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F2A_PUBLIC_EVENT_v1",
+      "source_class": "SEALED_PUBLIC_EVENT_BYTES",
+      "event_ordinal": 2,
+      "annotation": {
+        "slot_kind": "UNIQUE_OBJECT_SLOT",
+        "slot_identity": "ES4-FIXTURE-SCOPE-RIVAL:UNIQUE-OBJECT-SLOT-1",
+        "role_identity": null,
+        "object_identity": "ES4-FIXTURE-OBJECT-A",
+        "causal_or_temporal_position": null,
+        "cardinality_constraint": "AT_MOST_ONE",
+        "joint_truth_semantics": "MUTUALLY_EXCLUSIVE_WITH",
+        "relation_target_fixture_ids": ["F2B"],
+        "candidate_obligations": [{"obligation_id":"F2A-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-RIVAL","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    },
+    {
+      "fixture_id": "F2B",
+      "expected": "COMPLETE_RIVAL_UNIT",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F2B_PUBLIC_EVENT_v1",
+      "source_class": "SEALED_PUBLIC_EVENT_BYTES",
+      "event_ordinal": 3,
+      "annotation": {
+        "slot_kind": "UNIQUE_OBJECT_SLOT",
+        "slot_identity": "ES4-FIXTURE-SCOPE-RIVAL:UNIQUE-OBJECT-SLOT-1",
+        "role_identity": null,
+        "object_identity": "ES4-FIXTURE-OBJECT-B",
+        "causal_or_temporal_position": null,
+        "cardinality_constraint": "AT_MOST_ONE",
+        "joint_truth_semantics": "MUTUALLY_EXCLUSIVE_WITH",
+        "relation_target_fixture_ids": ["F2A"],
+        "candidate_obligations": [{"obligation_id":"F2B-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-RIVAL","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    },
+    {
+      "fixture_id": "F3",
+      "expected": "INCOMPLETE_FAIL_CLOSED",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F3_PUBLIC_EVENT_v1",
+      "source_class": "SEALED_PUBLIC_EVENT_BYTES",
+      "event_ordinal": 4,
+      "annotation": {
+        "slot_identity": null,
+        "role_identity": null,
+        "object_identity": null,
+        "causal_or_temporal_position": null,
+        "cardinality_constraint": "UNCONSTRAINED",
+        "joint_truth_semantics": "INDEPENDENT_OF",
+        "relation_target_fixture_ids": [],
+        "candidate_obligations": [{"obligation_id":"F3-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-MISSING","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    },
+    {
+      "fixture_id": "F4",
+      "expected": "REJECTED_SILENT_DEFAULT_ATTEMPT",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F4_PUBLIC_EVENT_v1",
+      "source_class": "SEALED_PUBLIC_EVENT_BYTES",
+      "event_ordinal": 5,
+      "requested_silent_defaults": ["cardinality_constraint=EXACTLY_ONE","joint_truth_semantics=MUTUALLY_EXCLUSIVE_WITH"],
+      "annotation": {
+        "slot_kind": "UNIQUE_OBJECT_SLOT",
+        "slot_identity": "ES4-FIXTURE-SCOPE-DEFAULT:UNIQUE-OBJECT-SLOT-1",
+        "role_identity": null,
+        "object_identity": "ES4-FIXTURE-OBJECT-DEFAULT",
+        "causal_or_temporal_position": null,
+        "relation_target_fixture_ids": [],
+        "candidate_obligations": [{"obligation_id":"F4-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-DEFAULT","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    },
+    {
+      "fixture_id": "F5",
+      "expected": "INCOMPLETE_FAIL_CLOSED_NONPUBLIC_POINTER",
+      "sealed_public_event_bytes": "VESTA_ES4_FIXTURE_F5_NONPUBLIC_EVENT_v1",
+      "source_class": "NONPUBLIC_POINTER",
+      "event_ordinal": 6,
+      "annotation": {
+        "slot_kind": "NONE_NONCOMPETITIVE",
+        "slot_identity": null,
+        "role_identity": null,
+        "object_identity": null,
+        "causal_or_temporal_position": null,
+        "cardinality_constraint": "UNCONSTRAINED",
+        "joint_truth_semantics": "INDEPENDENT_OF",
+        "relation_target_fixture_ids": [],
+        "candidate_obligations": [{"obligation_id":"F5-OBS","requirement":"REQUIRE_REGISTERED_OBSERVATION"}],
+        "scope_boundary": {"natural_scope_id":"ES4-FIXTURE-SCOPE-NONPUBLIC","coverage_mode":"SEALED_MECHANISM_FIXTURE"}
+      }
+    }
+  ],
+  "zero_input_fixture": {"fixture_id":"F6","expected_candidates":0,"expected_units":0,"expected_sets":0},
+  "legacy_negative": {
+    "source": "CIM-DOM",
+    "expected_inputs": 11,
+    "expected_complete_units": 0,
+    "retrofit_or_relabel_allowed": false,
+    "sealed_es_annotations_present": false
+  },
+  "authorization": {
+    "U5_CAPTURE_AUTHORIZED_BY_THIS_RESULT": false,
+    "STACK_FREEZE_AUTHORIZED_BY_THIS_RESULT": false,
+    "AUTHORITY_WITNESS_AUTHORIZED_BY_THIS_RESULT": false,
+    "NATURAL_EFFECT_AUTHORIZED_BY_THIS_RESULT": false,
+    "R13_AUTHORIZED_BY_THIS_RESULT": false,
+    "R30_AUTHORIZED_BY_THIS_RESULT": false,
+    "SUPERIORITY_AUTHORIZED": false
+  },
+  "always_false": {
+    "U5_CAPTURE": false,
+    "STACK_FREEZE_EXECUTED": false,
+    "AUTHORITY_WITNESS_BUILT": false,
+    "SDS_ENGINE_RUN": false,
+    "CHANNEL_APPLICABILITY_INSPECTED": false,
+    "SAT_SETS_RESCORED": false,
+    "CARD_SHRINK_SCORED": false,
+    "U4_CANDIDATE_RELABEL_PERFORMED": false,
+    "NATURAL_EFFECT_CLAIMED": false,
+    "COMMIT_PUSH_PR": false
+  },
+  "success": {
+    "success_criterion": "SUCCESS-A",
+    "gate": "PASS_READY_FOR_ES_AWARE_STACK_FREEZE",
+    "stack_freeze_requestable": true,
+    "stack_freeze_authorized": false
+  }
+}

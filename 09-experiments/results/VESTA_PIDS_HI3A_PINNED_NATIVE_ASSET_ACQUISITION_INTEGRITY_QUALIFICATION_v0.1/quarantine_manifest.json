@@ -1,0 +1,1 @@
+{"schema_version":"vesta.pids.hi3a.quarantine-manifest.v0.1","quarantine_path":"09-experiments/external/.hi3a_quarantine","rows":[{"asset_id":"HI3_PREEXISTING_ORTHRUS_RESIDUE","path":"ORTHRUS_incomplete_git_residue_from_HI3","bytes":27368,"file_count":19,"reason":"INVALID_OR_MISSING_HEAD","counts_as_qualified":false}],"checksum_mismatch_assets":0}

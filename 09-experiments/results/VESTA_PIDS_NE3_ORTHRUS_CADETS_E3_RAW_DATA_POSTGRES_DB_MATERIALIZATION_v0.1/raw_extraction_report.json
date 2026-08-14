@@ -1,0 +1,28 @@
+{
+  "archive_count": 3,
+  "archives": [
+    {
+      "name": "ta1-cadets-e3-official.json.tar.gz",
+      "sha256": "e2a81cb467a3097ba09ebea60db47b2250bd2bb9413b562ed397a41fc871911e",
+      "status": "MATCH"
+    },
+    {
+      "name": "ta1-cadets-e3-official-1.json.tar.gz",
+      "sha256": "fb5258950521fc0fec6f503480ee690cc779dffd19793cf87e1d62c461f9686e",
+      "status": "MATCH"
+    },
+    {
+      "name": "ta1-cadets-e3-official-2.json.tar.gz",
+      "sha256": "8d2f090d372cfb0d21bfb72dba6824884ce7870b5c8d24df34e9081b9b09c793",
+      "status": "MATCH"
+    }
+  ],
+  "corpus_shopping": false,
+  "member_count": 10,
+  "partial_corpus_claimed_full": false,
+  "raw_member_bytes": 38337204163,
+  "raw_root": "/opt/vesta-cadets-e3-raw-v0.1",
+  "raw_root_du_bytes": 38337208259,
+  "schema_version": "vesta-pids-ne3-raw-extraction-report-v0.1",
+  "status": "PASS"
+}

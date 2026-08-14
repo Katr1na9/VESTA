@@ -1,0 +1,1 @@
+{"case":"MUTATE_RAW_HYPOTHESIS","contract_diagnostic_only":true,"detail":{"detail":"","error_code":"SEMANTIC_PAYLOAD_MUTATION","field_path":"$.raw_hypotheses"},"expected":"SEMANTIC_PAYLOAD_MUTATION","f7_integrated_output_sealed":false,"fixture_id":"K10_raw_hypothesis_mutation","ht2_runtime_invoked":false,"natural_data":false,"observed":"SEMANTIC_PAYLOAD_MUTATION","passed":true}

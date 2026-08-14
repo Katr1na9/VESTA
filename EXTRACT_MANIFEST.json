@@ -1,0 +1,14 @@
+{
+  "source_workspace": "C:\\Users\\35393\\Desktop\\workspace\\Project05-Zotero",
+  "extract_globs": [
+    "08-writing/vesta*",
+    "08-writing/project05-gate2-vesta*",
+    "09-experiments/results/VESTA*",
+    "09-experiments/scripts/vesta*",
+    "09-experiments/tests/test_vesta*",
+    "09-experiments/governance/gate2-vesta*",
+    "docs/superpowers/specs/*vesta*",
+    "docs/superpowers/plans/*vesta*"
+  ],
+  "note": "Curated VESTA extract; historical Project05 non-VESTA assets omitted."
+}

@@ -1,0 +1,1 @@
+{"objects":["focal triggers","slots","graph identities","neighbors","trace proposals","witnesses","hypotheses","selected-subgraph nodes/edges","HT2 inputs"],"official_orthrus":false,"primary_key":["canonical identity","timestamp","event/edge type"],"schema_version":"vesta.pids.hi4f.v0.1","status":"FROZEN","system_id":"ORTHRUS-DERIVED-GT-BLIND-COMPARATOR"}

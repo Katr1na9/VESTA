@@ -1,0 +1,12 @@
+{
+  "schema_version": "vesta.m0.gate-report.v0.1",
+  "work_order": "vesta-m0-phase2-terminal-route-m-freeze-v0.1",
+  "all_registers_frozen": true,
+  "entry_pins_match": true,
+  "dual_replay_match": true,
+  "lint_pass": true,
+  "phase1_through_x3_immutable": true,
+  "parallel_fence_pass": true,
+  "effect_superiority_authorized": false,
+  "success_criterion": "SUCCESS-A"
+}

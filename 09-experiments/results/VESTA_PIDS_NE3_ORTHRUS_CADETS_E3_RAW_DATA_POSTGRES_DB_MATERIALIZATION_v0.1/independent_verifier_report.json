@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "actual": "8abeb6f19e0baf338923c996e109872cef873862027fd45b94abc9ffd4bbbedd",
+      "expected": "8abeb6f19e0baf338923c996e109872cef873862027fd45b94abc9ffd4bbbedd",
+      "match": true,
+      "name": "materialization_plan_sha256"
+    },
+    {
+      "actual": "e2a81cb467a3097ba09ebea60db47b2250bd2bb9413b562ed397a41fc871911e",
+      "expected": "e2a81cb467a3097ba09ebea60db47b2250bd2bb9413b562ed397a41fc871911e",
+      "match": true,
+      "name": "archive_sha256:ta1-cadets-e3-official.json.tar.gz"
+    },
+    {
+      "actual": "fb5258950521fc0fec6f503480ee690cc779dffd19793cf87e1d62c461f9686e",
+      "expected": "fb5258950521fc0fec6f503480ee690cc779dffd19793cf87e1d62c461f9686e",
+      "match": true,
+      "name": "archive_sha256:ta1-cadets-e3-official-1.json.tar.gz"
+    },
+    {
+      "actual": "8d2f090d372cfb0d21bfb72dba6824884ce7870b5c8d24df34e9081b9b09c793",
+      "expected": "8d2f090d372cfb0d21bfb72dba6824884ce7870b5c8d24df34e9081b9b09c793",
+      "match": true,
+      "name": "archive_sha256:ta1-cadets-e3-official-2.json.tar.gz"
+    },
+    {
+      "actual": "12567f008e2eb19e9da9819089541319eb3631630759fd8a3f903aca6d8cf714",
+      "expected": "12567f008e2eb19e9da9819089541319eb3631630759fd8a3f903aca6d8cf714",
+      "match": true,
+      "name": "orthrus_source_manifest_sha256"
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "match": true,
+      "name": "orthrus_source_manifest_mismatches"
+    },
+    {
+      "actual": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+      "expected": "e7f25dfee1ddd182a955b88f8a90a8cbd4a8e543",
+      "match": true,
+      "name": "orthrus_commit"
+    },
+    {
+      "actual": 10,
+      "expected": 10,
+      "match": true,
+      "name": "raw_member_count"
+    },
+    {
+      "actual": 38337204163,
+      "expected": 38337204163,
+      "match": true,
+      "name": "raw_member_bytes"
+    },
+    {
+      "actual": "/opt/vesta-cadets-e3-raw-v0.1",
+      "expected": "/opt/vesta-cadets-e3-raw-v0.1",
+      "match": true,
+      "name": "data_bind_target"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "match": true,
+      "name": "postgres_hostname_has_localhost"
+    },
+    {
+      "actual": "localhost",
+      "expected": "localhost",
+      "match": true,
+      "name": "postgres_listen_addresses"
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "match": true,
+      "name": "postgres_nonlocal_sockets"
+    },
+    {
+      "actual": "cadets_e3|postgres",
+      "expected": "cadets_e3|postgres",
+      "match": true,
+      "name": "pinned_credential_smoke"
+    },
+    {
+      "actual": [
+        224146,
+        316878,
+        2143601,
+        36484667
+      ],
+      "expected": [
+        224146,
+        316878,
+        2143601,
+        36484667
+      ],
+      "match": true,
+      "name": "database_table_counts"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "match": true,
+      "name": "database_populated_nonzero_bytes"
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "match": true,
+      "name": "forbidden_comparison_processes"
+    }
+  ],
+  "database_bytes": 11558841691,
+  "database_table_counts": {
+    "event_table": 36484667,
+    "file_node_table": 316878,
+    "netflow_node_table": 2143601,
+    "subject_node_table": 224146
+  },
+  "paired_evaluator_runtime_invocations": 0,
+  "raw_extract_bytes": 38337204163,
+  "schema_version": "vesta-pids-ne3-independent-verifier-v0.1",
+  "status": "MATCH",
+  "superiority_authorized": false,
+  "track_n_comparison_runtime_invocations": 0,
+  "track_o_runtime_invocations": 0
+}

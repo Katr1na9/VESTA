@@ -1,0 +1,19 @@
+WSL_CONF
+[boot]
+systemd=true
+
+[network]
+generateHosts=false
+HOSTS_TAIL
+127.0.1.1	HPC-Laptop.localdomain	HPC-Laptop
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+
+
+
+127.0.0.1 postgres # VESTA-NE3 official ORTHRUS hostname binding

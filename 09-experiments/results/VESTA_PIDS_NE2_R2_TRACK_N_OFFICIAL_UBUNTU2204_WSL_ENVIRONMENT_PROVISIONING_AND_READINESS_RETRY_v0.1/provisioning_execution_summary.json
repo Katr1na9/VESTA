@@ -1,0 +1,1 @@
+{"alternate_target_attempted":false,"comparison_runtime_invocations":0,"elevation_used":false,"network_install_performed":true,"phase_a":"PASS_OFFICIAL_UBUNTU2204_WSL2_TARGET_PROVISIONED","phase_b":"PASS_ALL_11_TARGET_SIDE_REQUIREMENTS","status":"PASS","target":"Ubuntu-22.04","wsl_version":2}

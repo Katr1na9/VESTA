@@ -1,0 +1,1 @@
+{"checks":{"acquisition_clean":true,"new_raw":true,"new_unit":true,"no_authorization":true,"no_effect_evaluation":true,"no_noncontinuation":true,"pins_match":true,"protocol_freeze_complete":true,"raw_sealed":true,"single_attempt":true,"timeline_strict":true,"u3_unused":true},"n_checks":12,"n_pass":12,"pass":true,"schema_version":"vesta.sds3.u4.antipattern-lint.v0.1"}

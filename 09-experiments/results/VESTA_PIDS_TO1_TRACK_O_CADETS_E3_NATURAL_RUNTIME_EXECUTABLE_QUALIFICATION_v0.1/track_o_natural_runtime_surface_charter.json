@@ -1,0 +1,128 @@
+{
+  "work_order": "vesta-pids-to1-track-o-cadets-e3-natural-runtime-executable-qualification-v0.1",
+  "schema_version": "vesta.pids.to1.track-o-natural-runtime-surface.v0.1",
+  "freeze_status": "FROZEN_AFTER_CONTAINER_DISCOVERY_BEFORE_NATURAL_RECORD_OBSERVATION",
+  "results_observed_before_freeze": false,
+  "natural_records_observed_before_freeze": false,
+  "container_structure_observed_before_freeze": true,
+  "system_id": "VESTA-ORACLE-ASSISTED",
+  "runtime_identity": "VESTA_OWN_NATURAL_DIRECT_DEPENDENCY_RECONSTRUCTION",
+  "qualification_scope": "TRACK_O_SELF_QUALIFICATION_ONLY",
+  "unit": {
+    "unit_id": "NB1-CADETS-E3-OFFICIAL-TEST-SPLIT-01",
+    "capture_id": "CADETS_E3",
+    "selection_rule": "WHOLE_PINNED_ORTHRUS_OFFICIAL_TEST_SPLIT_NO_FAVORABLE_SUBSET",
+    "member_graph_partitions": [
+      "graph_6",
+      "graph_11",
+      "graph_12",
+      "graph_13"
+    ],
+    "require_every_partition": true,
+    "allow_subset": false,
+    "shared_raw_asset_ids": [
+      "A5_CADETS_E3_01",
+      "A5_CADETS_E3_05",
+      "A5_CADETS_E3_03"
+    ]
+  },
+  "natural_input_policy": {
+    "archive_format": "TAR_GZIP",
+    "archive_selection": "ALL_THREE_PINNED_SHARED_RAW_JSON_CAPTURE_ASSETS",
+    "member_selection": "ALL_REGULAR_MEMBERS_WITHOUT_FILTERING",
+    "observed_container_member_count": 10,
+    "record_format": "UTF8_NEWLINE_DELIMITED_JSON",
+    "full_archive_and_member_stream_required": true,
+    "partition_assignment": "EVENT_TIMESTAMP_NANOS_IN_FROZEN_NB1_UTC_MEMBER_TIME_WINDOW",
+    "non_event_records": "PARSED_AND_COUNTED_BUT_NOT_RECONSTRUCTION_ELIGIBLE",
+    "events_outside_registered_windows": "PARSED_AND_COUNTED_BUT_NOT_ASSIGNED_TO_QUALIFICATION_UNIT",
+    "malformed_json_policy": "FAIL_CLOSED",
+    "duplicate_partition_member_policy": "FAIL_CLOSED",
+    "missing_partition_policy": "FAIL_CLOSED",
+    "synthetic_or_contract_only_input_policy": "REJECT",
+    "op3_fixture_input_policy": "REJECT_AS_NATURAL"
+  },
+  "shared_observable_mapping": [
+    {
+      "cdm_source": "Event.uuid",
+      "track_o_target": "provenance_event.event_uuid"
+    },
+    {
+      "cdm_source": "Event.timestampNanos",
+      "track_o_target": "provenance_event.timestamp_nanos"
+    },
+    {
+      "cdm_source": "Event.type",
+      "track_o_target": "provenance_event.event_type"
+    },
+    {
+      "cdm_source": "Event.subject.uuid",
+      "track_o_target": "provenance_edge.subject_uuid"
+    },
+    {
+      "cdm_source": "Event.predicateObject",
+      "track_o_target": "provenance_edge.object_uuid"
+    }
+  ],
+  "canonical_identity_policy": {
+    "uuid_normalization": "LOWERCASE_CANONICAL_UUID_NO_PID_OR_PATH_HEURISTIC_JOIN",
+    "event_key": [
+      "timestamp_nanos",
+      "event_uuid"
+    ],
+    "tie_break": "CANONICAL_JSON_SHA256",
+    "missing_required_event_field": "NOT_RECONSTRUCTION_ELIGIBLE_BUT_COUNTED_AS_PARSED_RECORD"
+  },
+  "mechanism": {
+    "input_scan": "PARSE_EVERY_RECORD_OF_EVERY_REGISTERED_PARTITION",
+    "candidate_rule": "ALL_EVENTS_WITH_EVENT_UUID_TIMESTAMP_TYPE_SUBJECT_UUID_AND_OBJECT_UUID",
+    "selection_rule": "CANONICAL_MINIMUM_BY_TIMESTAMP_EVENT_UUID_THEN_RECORD_SHA256_PER_PARTITION",
+    "selection_depends_on_gt": false,
+    "selection_depends_on_evaluator": false,
+    "selection_depends_on_track_n": false,
+    "output_cardinality": "ONE_DIRECT_DEPENDENCY_TRACE_PER_REGISTERED_PARTITION",
+    "output_field_families": [
+      "selected_subgraph.nodes",
+      "selected_subgraph.edges",
+      "entry_claims",
+      "impact_claims",
+      "ordered_trace_steps",
+      "track_o_status",
+      "output_seal"
+    ],
+    "empty_partition_policy": "FAIL_CLOSED"
+  },
+  "op1_gt_policy": {
+    "n_items_available": 5,
+    "n_items_consumed": 0,
+    "consumption_rule": "NO_OP1_GT_ITEM_REQUIRED_OR_CONSUMED_BY_THIS_FROZEN_MECHANISM",
+    "earlier_or_extra_gt": "FORBIDDEN",
+    "availability_not_equated_with_consumption": true,
+    "visibility_contract_rewritten": false
+  },
+  "component_use": {
+    "op2_materializer": "NOT_USED_SYNTHETIC_ONLY_CONTRACT",
+    "ht2": "NOT_USED_DIRECT_NB1_OUTPUT_SURFACE",
+    "op3": "NOT_USED_AS_NATURAL_INPUT_OR_RUNTIME",
+    "track_n": "NOT_INVOKED",
+    "paired_evaluator": "NOT_INVOKED"
+  },
+  "replay": {
+    "runs_required": 2,
+    "same_full_unit_required": true,
+    "semantic_output_digest_match_required": true,
+    "runtime_duration_excluded_from_semantic_digest": true
+  },
+  "claim_ceiling": {
+    "natural_runtime_executable_if_success": true,
+    "natural_e2e_qualified_if_success": true,
+    "attack_quality_claim": false,
+    "n_vs_o_result": false,
+    "superiority": false,
+    "production_claim": false
+  },
+  "nv2_status": "PAUSED",
+  "track_n_comparison_runtime_invocations": 0,
+  "paired_evaluator_runtime_invocations": 0,
+  "status": "FROZEN"
+}

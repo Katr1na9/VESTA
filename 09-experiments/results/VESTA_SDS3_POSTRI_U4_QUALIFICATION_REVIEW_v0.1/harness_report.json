@@ -1,0 +1,1 @@
+{"checks":{"QR-CAND-1":"PASS","QR-CEIL-1":"PASS","QR-DIAG-1":"PASS","QR-DOM-1":"PASS","QR-ENTRY-1":"PASS","QR-FENCE-1":"PASS","QR-INST-1":"PASS","QR-LINEAGE-1":"PASS","QR-NOREMAT-1":"PASS","QR-OWNER-1":"PASS","QR-SCOPE-1":"PASS","QR-VER-1":"PASS"},"n_checks":12,"n_pass":12,"pass":true,"schema_version":"vesta.sds3.postri-qr.harness.v0.1"}

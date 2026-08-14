@@ -1,0 +1,1 @@
+{"authority_profile":"EXCLUSIVE_CAUSAL_ROUTE","expected_outcome_is_external_metadata_only":true,"fixture_id":"J10_explicit_alias_lineage","runtime_result_observed":false,"semantic_intent":["EXPLICIT_REGISTERED_ALIAS","NO_HEURISTIC_ALIAS"],"verdict":"PRESERVED"}
